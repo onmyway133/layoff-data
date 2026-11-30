@@ -1,0 +1,19 @@
+{
+  "name": "Kroger",
+  "industry": "Grocery retail",
+  "events": [
+    {
+      "id": "kroger-2026-10-12",
+      "date": "2026-10-12",
+      "headcount": 3000,
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:5129b46d33afccac7515",
+      "sources": [
+        {
+          "url": "https://s202.q4cdn.com/463742399/files/doc_events/2026/Oct/20/CORRECTED-TRANSCRIPT-The-Kroger-Co-KR-US-Investor-Day-20-October-2026-9-00-AM-ET.pdf"
+        }
+      ]
+    }
+  ]
+}

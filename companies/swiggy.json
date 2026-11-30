@@ -1,0 +1,23 @@
+{
+  "name": "Swiggy",
+  "industry": "Quick commerce and food delivery",
+  "events": [
+    {
+      "id": "swiggy-2026-11-26",
+      "date": "2026-11-26",
+      "headcount": 340,
+      "country": "India",
+      "reason": "other",
+      "externalId": "ailayoffs:1e9a1d8dcecea2a68579",
+      "sources": [
+        {
+          "url": "https://www.financialexpress.com/business/industry-swiggys-instamart-lays-off-340-amid-ai-push-shift-to-inventory-model-4395160/",
+          "title": "Swiggy’s Instamart lays off 340 amid AI push, shift to inventory model",
+          "description": "Swiggy Instamart Layoffs, 340 Job Cuts: Swiggy's quick commerce arm restructures to cut duplication and speed up decisions as it begins moving to an inventory model this quarter",
+          "image": "https://images.financialexpressdigital.com/2026/11/Swiggy-Instamart-lays-off-340.jpg",
+          "siteName": "The Financial Express"
+        }
+      ]
+    }
+  ]
+}
