@@ -1,0 +1,21 @@
+{
+  "name": "ASR Nederland",
+  "industry": "Insurance",
+  "events": [
+    {
+      "id": "asr-nederland-2026-12-01",
+      "date": "2026-12-01",
+      "headcount": 1000,
+      "country": "Netherlands",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:02edc2d1282ae83f2138",
+      "sources": [
+        {
+          "url": "https://www.asrnl.com/news-and-press/press/asr-presents-evolution-strategy",
+          "title": "a.s.r. presents Evolution+ strategy and ambitions 2027-2029 | a.s.r.",
+          "description": "At its Capital Markets Day today, a.s.r. presents Evolution+: our strategy and targets for the 2027-2029 plan period, setting higher ambitions for growth and p"
+        }
+      ]
+    }
+  ]
+}

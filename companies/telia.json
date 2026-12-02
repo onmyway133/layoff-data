@@ -5,6 +5,23 @@
   "icon": "telia.png",
   "events": [
     {
+      "id": "telia-2026-12-02",
+      "date": "2026-12-02",
+      "headcount": 315,
+      "country": "Finland",
+      "reason": "restructuring",
+      "externalId": "curated:d969e9db15d0f227c493",
+      "sources": [
+        {
+          "url": "https://www.lightreading.com/operations/eurobites-deutsche-telekom-completes-double-deal-in-poland",
+          "title": "Eurobites: Deutsche Telekom completes double-deal in Poland",
+          "description": "Also in today's EMEA regional roundup: UK government plans more joined-up approach to cloud services; Telia confirms job cuts in Finland; and more.",
+          "image": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltfddc7f39db2370a8/6508a19791612007d2908c4b/Deutsche_Telekom_logo_on_flags_and_building.jpeg?disable=upscale&width=1200&height=630&fit=crop",
+          "siteName": "Light Reading"
+        }
+      ]
+    },
+    {
       "id": "f3afb44e-31c4-47cd-823c-14073e292765",
       "date": "2026-10-12",
       "headcount": 900,
