@@ -6,6 +6,22 @@
   "icon": "cisco.png",
   "events": [
     {
+      "id": "cisco-2026-11-20",
+      "date": "2026-11-20",
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:8578669b44e365a6950f",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/vc174f5ek",
+          "title": "Cisco's latest layoffs could affect hundreds as workforce reduction continues | CTech",
+          "description": "The company says the latest round involves less than 1% of its 82,400 employees, but has not disclosed the exact number. Its headcount has fallen nearly 9% in two years, even as revenue surged 24% in its latest quarter.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2023/09/21/SJ3lOatJa/SJ3lOatJa_0_16_1000_563_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    },
+    {
       "id": "f9466f5c-bc86-4ee6-926c-78a74a1387a8",
       "date": "2026-05-13",
       "headcount": 4000,

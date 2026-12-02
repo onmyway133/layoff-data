@@ -6,6 +6,29 @@
   "icon": "amazon.png",
   "events": [
     {
+      "id": "amazon-2026-12-01",
+      "date": "2026-12-01",
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:e44d0ad3a021372a5f53",
+      "sources": [
+        {
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/amazon-cuts-white-collar-jobs-across-units-as-company-hosts-flashy-aws-show",
+          "title": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show",
+          "description": "LAS ⁠VEGAS, Dec 1 (Reuters) - Amazon cut jobs on Tuesday ⁠across a broad swath of units, including books, ‌Kindle, Amazon Business and human resources, amid its weeklong glitzy Amazon Web Services cloud computing show in Las Vegas.",
+          "image": "https://apicms.thestar.com.my/uploads/images/2026/12/02/4241646.jpg",
+          "siteName": "The Star"
+        },
+        {
+          "url": "https://thenextweb.com/news/amazon-job-cuts-books-kindle-hr-reinvent",
+          "title": "Amazon job cuts hit fewer than 1,000 in books, Kindle and HR",
+          "description": "‘We’ve made the difficult decision to eliminate a relatively small number of roles,’ Amazon said of its latest job cuts, which Reuters put under 1,000.",
+          "image": "https://media.thenextweb.com/2026/10/amazon-kindle-back-logo-dark-desk.jpg",
+          "siteName": "TNW | Amazon"
+        }
+      ]
+    },
+    {
       "id": "amazon-2026-10-28",
       "date": "2026-10-28",
       "headcount": 250,

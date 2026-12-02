@@ -5,6 +5,24 @@
   "icon": "playtika-holding-corp.png",
   "events": [
     {
+      "id": "playtika-holding-corp-2026-12-02",
+      "date": "2026-12-02",
+      "headcount": 375,
+      "percent": 15,
+      "country": "Israel",
+      "reason": "restructuring",
+      "externalId": "curated:ae7e186d288503c45843",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/jvh0ft127",
+          "title": "Playtika to cut another 15% of workforce as AI reshapes operations | CTech",
+          "description": "CEO Robert Antokol told employees that almost everyone at the company is now using AI daily, as Playtika moves toward smaller teams. The new cuts come less than a year after the company eliminated around 500 jobs in a previous 15% reduction.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2020/12/19/1045092/1045092_0_0_1200_676_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    },
+    {
       "id": "47db7b35-394d-4c9d-b895-a7c92848b4d3",
       "date": "2026-01-14",
       "headcount": 476,

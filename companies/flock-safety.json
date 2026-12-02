@@ -5,20 +5,27 @@
   "icon": "flock-safety.png",
   "events": [
     {
-      "id": "296b86fc-aa9a-4b30-9a2e-48aafba06cc9",
-      "date": "2026-10-08",
-      "headcount": 270,
-      "percent": 18,
+      "id": "flock-safety-2026-12-02",
+      "date": "2026-12-02",
+      "headcount": 350,
+      "percent": 28,
       "country": "United States",
-      "reason": "other",
-      "externalId": "curated:75868a7c832ed6ece40d",
+      "reason": "restructuring",
+      "externalId": "curated:286c5efb73c301d262fd",
       "sources": [
         {
-          "url": "https://www.devdiscourse.com/article/international/3989419-exclusive-ai-surveillance-startup-flock-safety-to-cut-several-hundred-jobs-amid-backlash-sources-say",
-          "title": "EXCLUSIVE-AI surveillance startup Flock Safety to cut several hundred jobs amid backlash, sources say | International",
-          "description": "Read more about EXCLUSIVE-AI surveillance startup Flock Safety to cut several hundred jobs amid backlash, sources say on Devdiscourse",
-          "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/25_06_2019_19_11_55_1876187.jpg&width=920&format=jpeg",
-          "siteName": "Devdiscourse"
+          "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+          "title": "Flock to lay off 28% of its staff | TechCrunch",
+          "description": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/10/55589673156_64963eb090_o.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        },
+        {
+          "url": "https://www.cbsnews.com/atlanta/news/flock-safety-staff-layoffs-atlanta-license-plate-reader-backlash/",
+          "title": "Flock Safety laying off more than a quarter of staff amid growing backlash to license plate readers",
+          "description": "Flock Safety is cutting more than a quarter of its staff after what its founders described as the \"most challenging\" year they've faced.",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/09/27/20e89231-7514-4287-8382-0d450934cc34/thumbnail/1200x630/ff080f3bb3dc18740312b56cdbcb39e2/9f6c43c2147b5de8e6b5d5269083bab4.jpg",
+          "siteName": "CBS News"
         }
       ]
     }
