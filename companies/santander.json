@@ -1,0 +1,23 @@
+{
+  "name": "Santander",
+  "industry": "Banking",
+  "events": [
+    {
+      "id": "santander-2026-09-17",
+      "date": "2026-09-17",
+      "headcount": 2308,
+      "country": "Spain",
+      "reason": "other",
+      "externalId": "ailayoffs:f5e2ae9bd4e1f8360a44",
+      "sources": [
+        {
+          "url": "https://www.bloomberglinea.com.br/2026/12/02/santander-planeja-cortar-ate-1176-postos-de-trabalho-na-espanha-devido-a-automacao/",
+          "title": "Santander planeja cortar até 1.176 postos de trabalho na Espanha devido à automação",
+          "description": "Redução de postos no país faz parte de uma rodada de cortes já divulgada anteriormente na unidade global de tecnologia e operações",
+          "image": "https://www.bloomberglinea.com/resizer/v2/IRDGOTRW7RDMVCYXZI6MRJB4SY.jpeg?auth=d5c1d7ddcb8d9db209fa5bfaa5f9a13427fcbbcd6ec79b4e928a82840fecf94f&width=1200&height=630&quality=80&smart=true",
+          "siteName": "Bloomberg Línea Brasil"
+        }
+      ]
+    }
+  ]
+}
