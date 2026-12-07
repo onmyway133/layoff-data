@@ -1,0 +1,23 @@
+{
+  "name": "Netskope",
+  "industry": "Cybersecurity (cloud security and networking software)",
+  "events": [
+    {
+      "id": "netskope-2026-09-02",
+      "date": "2026-09-02",
+      "headcount": 164,
+      "percent": 5,
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:dcf261b61473dd82256d",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/netskope-inc-ntsk-q2-2027-050052318.html"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/netskope-inc-class-common-stock-123000390.html"
+        }
+      ]
+    }
+  ]
+}
