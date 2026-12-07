@@ -1,0 +1,19 @@
+{
+  "name": "TEGNA",
+  "industry": "Local television broadcasting",
+  "events": [
+    {
+      "id": "tegna-2026-11-25",
+      "date": "2026-11-25",
+      "headcount": 177,
+      "country": "United States",
+      "reason": "other",
+      "externalId": "ailayoffs:ac31d947461bf860b495",
+      "sources": [
+        {
+          "url": "https://www.courtlistener.com/docket/72515406/354/in-re-nexstar-tegna-merger-litigation/"
+        }
+      ]
+    }
+  ]
+}
