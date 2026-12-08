@@ -14,7 +14,7 @@ const root = resolve(process.argv[2] ?? '.')
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 // Scope: only layoffs of more than this many people are listed (layoff-tracker's
 // HEADCOUNT_THRESHOLD; the schema says the same with `exclusiveMinimum`).
-const HEADCOUNT_THRESHOLD = 100
+const HEADCOUNT_THRESHOLD = 50
 
 const errors = []
 const add = (file, message) => errors.push({ file, message })

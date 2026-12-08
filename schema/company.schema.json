@@ -38,7 +38,7 @@
           },
           "headcount": {
             "type": "integer",
-            "exclusiveMinimum": 100,
+            "exclusiveMinimum": 50,
             "maximum": 9007199254740991
           },
           "percent": {
