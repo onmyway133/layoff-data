@@ -1,0 +1,40 @@
+{
+  "name": "BenchSci",
+  "industry": "AI software for drug discovery",
+  "domain": "benchsci.com",
+  "icon": "benchsci.png",
+  "events": [
+    {
+      "id": "benchsci-2025-08-12",
+      "date": "2025-08-12",
+      "headcount": 83,
+      "percent": 23,
+      "country": "Canada",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:09fa2816e4d5438cdc0f",
+      "sources": [
+        {
+          "url": "https://nowtoronto.com/news/can-ai-replace-canadian-workers/"
+        }
+      ]
+    },
+    {
+      "id": "benchsci-2024-01-08",
+      "date": "2024-01-08",
+      "headcount": 70,
+      "percent": 17,
+      "country": "Canada",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:928c0f39d395e0715057",
+      "sources": [
+        {
+          "url": "https://betakit.com/benchsci-trims-headcount-citing-generative-ai-economic-conditions/",
+          "title": "BenchSci trims headcount citing generative AI, economic conditions",
+          "description": "Toronto-based AI and biomedical startup BenchSci has reduced its headcount as the startup looks to adapt to the impact of generative AI in the field of drug discovery.",
+          "image": "https://cdn.betakit.com/wp-content/uploads/2023/10/Untitled-design-2-1.jpg",
+          "siteName": "BetaKit"
+        }
+      ]
+    }
+  ]
+}

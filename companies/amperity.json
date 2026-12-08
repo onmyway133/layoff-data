@@ -1,0 +1,18 @@
+{
+  "name": "Amperity",
+  "industry": "Customer data software",
+  "events": [
+    {
+      "id": "amperity-2026-06-25",
+      "date": "2026-06-25",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:4c65b1f540c422df128c",
+      "sources": [
+        {
+          "url": "https://www.geekwire.com/2026/amperity-hit-with-layoffs-as-ai-changes-the-shape-of-the-customer-data-startup-and-how-it-operates/"
+        }
+      ]
+    }
+  ]
+}

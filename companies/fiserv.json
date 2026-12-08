@@ -20,6 +20,19 @@
           "siteName": "People Matters"
         }
       ]
+    },
+    {
+      "id": "fiserv-2026-09-14",
+      "date": "2026-09-14",
+      "headcount": 98,
+      "country": "United States",
+      "reason": "other",
+      "externalId": "curated:381b07b93ee3cb041022",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-n-j-financial-services-180050715.html"
+        }
+      ]
     }
   ]
 }

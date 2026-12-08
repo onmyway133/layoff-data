@@ -1,0 +1,23 @@
+{
+  "name": "Crypto.com",
+  "industry": "Cryptocurrency exchange (fintech)",
+  "events": [
+    {
+      "id": "crypto-com-2026-03-19",
+      "date": "2026-03-19",
+      "percent": 12,
+      "country": "Singapore",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:95f6bc79b1daa786ea10",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/03/19/crypto-com-layoffs-12percent-ai-job-loss.html",
+          "title": "Crypto.com lays off 12% of workforce as latest company to cite AI in job cuts",
+          "description": "CEO Kris Marszalek said the layoffs were in \"roles that do not adapt in our new world\" as the company integrates enterprise-wide AI.",
+          "image": "https://image.cnbcfm.com/api/v1/image/108280256-1773926447374-gettyimages-1760803561-omarques_02112023_ILLUS_TECH-1.jpeg?v=1773926470&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
+    }
+  ]
+}

@@ -6,6 +6,22 @@
   "icon": "shopify.png",
   "events": [
     {
+      "id": "shopify-2026-01-21",
+      "date": "2026-01-21",
+      "country": "Canada",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:6c253343327280eda841",
+      "sources": [
+        {
+          "url": "https://betakit.com/shopify-makes-more-job-cuts-this-time-targeting-partnerships-division/",
+          "title": "Shopify makes more job cuts, this time targeting partnerships team | BetaKit",
+          "description": "This is the second round of layoffs Shopify had made in three months, and marks a “new chapter” for Shopify partners.",
+          "image": "https://cdn.betakit.com/wp-content/uploads/2026/01/image1.png",
+          "siteName": "BetaKit"
+        }
+      ]
+    },
+    {
       "id": "2ad653e9-b2ac-407f-b2f3-20b3643ceb75",
       "date": "2022-07-26",
       "headcount": 1000,

@@ -16,6 +16,22 @@
           "url": "https://finance.yahoo.com/technology/articles/servicenow-cuts-nearly-300-jobs-100000472.html"
         }
       ]
+    },
+    {
+      "id": "servicenow-2026-06-11",
+      "date": "2026-06-11",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:dcbdc5bd52b490a2f75c",
+      "sources": [
+        {
+          "url": "https://www.salesforceben.com/servicenow-lays-off-hundreds-of-staff-and-hails-real-ai-efficiencies-within-business/",
+          "title": "ServiceNow Lays Off Hundreds of Staff and Hails ‘Real AI Efficiencies’ Within Business",
+          "description": "ServiceNow is laying off hundreds of employees following initial rumours of staff being let go had been circulating on LinkedIn and Reddit.",
+          "image": "https://www.salesforceben.com/wp-content/uploads/2026/06/ServiceNow-Lays-Off-Hundreds-of-Staff-and-Hails-%E2%80%98Real-AI-Efficiencies-Within-Business.webp",
+          "siteName": "Salesforce Ben"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "name": "Verily",
+  "industry": "Health tech (Alphabet)",
+  "events": [
+    {
+      "id": "verily-2025-08-25",
+      "date": "2025-08-25",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:cff64f03cc7d7818b601",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2025/08/26/verily-is-closing-its-medical-device-program-as-alphabet-shifts-more-resources-to-ai/",
+          "title": "Verily is closing its medical device program as Alphabet shifts more resources to AI | TechCrunch",
+          "description": "Alphabet's life sciences arm Verily laid off staff and eliminated its entire devices program as AI and data infrastructure take center stage.",
+          "image": "https://techcrunch.com/wp-content/uploads/2020/04/GettyImages-94098912.jpg?resize=1200,796",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

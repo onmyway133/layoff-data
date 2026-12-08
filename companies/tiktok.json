@@ -39,6 +39,22 @@
       ]
     },
     {
+      "id": "tiktok-2025-08-22",
+      "date": "2025-08-22",
+      "country": "United Kingdom",
+      "reason": "other",
+      "externalId": "ailayoffs:b42b8a3697f23cdf554d",
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/live-news/20250822-tiktok-s-uk-content-moderation-jobs-at-risk-in-ai-shift",
+          "title": "TikTok's UK content moderation jobs at risk in AI shift",
+          "description": "Social media platform TikTok announced on Friday it will restructure its UK trust and safety operations, putting several hundred jobs at risk as it shifts to AI-assisted content moderation.",
+          "image": "https://s.france24.com/media/display/99f8a93a-e6c1-11ee-9116-005056bf30b7/w:1280/p:16x9/img-default-F24.jpg",
+          "siteName": "France 24"
+        }
+      ]
+    },
+    {
       "id": "5bd3c450-ef79-4871-8361-162f6ec03450",
       "date": "2025-07-17",
       "headcount": 150,
