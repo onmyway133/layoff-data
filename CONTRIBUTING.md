@@ -10,8 +10,8 @@ Not comfortable editing JSON? Open an issue with the
 ## What belongs here
 
 Layoffs at tech companies and startups, reported by the press. One event is
-one announced round of cuts. We list layoffs of more than 100 people: an event
-with a `headcount` of 100 or fewer is refused by the check.
+one announced round of cuts. We list layoffs of more than 50 people: an event
+with a `headcount` of 50 or fewer is refused by the check.
 
 - **Tech companies only.** Software, internet, hardware, semiconductors,
   telecom, games, fintech, e-commerce and IT services companies. Banks,
