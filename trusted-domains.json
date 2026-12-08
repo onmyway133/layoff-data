@@ -370,6 +370,16 @@
     "region": "France"
   },
   {
+    "domain": "challenges.fr",
+    "label": "Challenges",
+    "region": "France"
+  },
+  {
+    "domain": "lemagit.fr",
+    "label": "LeMagIT",
+    "region": "France"
+  },
+  {
     "domain": "businessinsider.de",
     "label": "Business Insider Deutschland",
     "region": "Germany"
@@ -437,6 +447,11 @@
   {
     "domain": "wiwo.de",
     "label": "WirtschaftsWoche",
+    "region": "Germany"
+  },
+  {
+    "domain": "computerwoche.de",
+    "label": "Computerwoche",
     "region": "Germany"
   },
   {
@@ -1245,6 +1260,11 @@
     "region": "United Kingdom"
   },
   {
+    "domain": "techmonitor.ai",
+    "label": "Tech Monitor",
+    "region": "United Kingdom"
+  },
+  {
     "domain": "404media.co",
     "label": "404 Media",
     "region": "United States"
@@ -1477,6 +1497,21 @@
   {
     "domain": "zdnet.com",
     "label": "ZDNET",
+    "region": "United States"
+  },
+  {
+    "domain": "computerworld.com",
+    "label": "Computerworld",
+    "region": "United States"
+  },
+  {
+    "domain": "geekwire.com",
+    "label": "GeekWire",
+    "region": "United States"
+  },
+  {
+    "domain": "seattletimes.com",
+    "label": "The Seattle Times",
     "region": "United States"
   },
   {
