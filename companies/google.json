@@ -6,6 +6,105 @@
   "icon": "google.png",
   "events": [
     {
+      "id": "google-2026-08-05",
+      "date": "2026-08-05",
+      "headcount": 52,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:6266980d9690ba8051df",
+      "sources": [
+        {
+          "url": "https://www.ibtimes.com/tech-layoffs-2026-already-beat-last-years-total-google-zillow-tiktok-cut-hundreds-3806211",
+          "title": "Tech Layoffs in 2026 Already Beat Last Year's Total as Google, Zillow and TikTok Cut Hundreds",
+          "description": "Tech layoffs in 2026 have already surpassed last year's total by August, with major cuts from Zillow, TikTok, Etsy, and Google, highlighting restructuring trends in the industry",
+          "image": "https://d.ibtimes.com/en/full/4651972/amazon-employees-supporters-gather-during-walk-out-protest.jpg",
+          "siteName": "International Business Times"
+        }
+      ]
+    },
+    {
+      "id": "google-2026-06-04",
+      "date": "2026-06-04",
+      "country": "United States",
+      "reason": "other",
+      "externalId": "ailayoffs:a9e6cde6876fce47f1d0",
+      "sources": [
+        {
+          "url": "https://www.peoplematters.in/amp/news/strategic-hr/google-cuts-jobs-across-cloud-division-amid-ai-investment-push-50115",
+          "title": "Google cuts jobs across Cloud division amid AI investment push",
+          "description": "Workforce reductions in Google Cloud, including parts of its cybersecurity operations, come as technology companies continue redirecting resources towards artificial intelligence initiatives."
+        }
+      ]
+    },
+    {
+      "id": "google-2025-09-29",
+      "date": "2025-09-29",
+      "headcount": 100,
+      "country": "United States",
+      "reason": "other",
+      "externalId": "ailayoffs:81d6de65162f33013dc5",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2025/10/01/google-cloud-unit-layoffs.html",
+          "title": "Google cuts more than 100 design-related roles in cloud unit",
+          "description": "The latest layoffs come as Google accelerates cuts to focus spending on artificial intelligence infrastructure.",
+          "image": "https://image.cnbcfm.com/api/v1/image/106865514-1617896998844-gettyimages-1135936636-GOOGLE_CLOUD_CONFERENCE.jpeg?v=1759340284&w=1920&h=1080",
+          "siteName": "CNBC"
+        },
+        {
+          "url": "https://www.peoplematters.in/news/strategic-hr/google-lays-off-100-staff-from-cloud-design-and-research-teams-46646",
+          "title": "Google lays off 100+ staff from cloud design and research teams",
+          "description": "Layoffs hit cloud design and research teams; restructuring extends across multiple divisions.",
+          "image": "https://asset.peoplematters.in/images/9d6a1ee5-1588-418b-b55a-a26c6abdd275.jpg",
+          "siteName": "People Matters"
+        }
+      ]
+    },
+    {
+      "id": "google-2025-02-26",
+      "date": "2025-02-26",
+      "headcount": 100,
+      "country": "United States",
+      "reason": "other",
+      "externalId": "ailayoffs:afd8283c91f036751144",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/news/alphabet-google-cuts-employees-cloud-185459876.html"
+        }
+      ]
+    },
+    {
+      "id": "google-2024-04-17",
+      "date": "2024-04-17",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:79ad32f484eed2c02bf8",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2024/04/17/google-restructures-finance-team-as-a-part-of-ai-shift-cfo-tells-employees-in-memo.html",
+          "title": "Google restructures finance team as part of AI shift, CFO tells employees in memo",
+          "description": "Google Chief Financial Officer Ruth Porat wrote to employees that the finance teams would be restructured, a move that will include relocations and layoffs.",
+          "image": "https://image.cnbcfm.com/api/v1/image/105692453-15481741968742i3a0206.jpg?v=1713381746&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "google-2024-01-10",
+      "date": "2024-01-10",
+      "country": "United States",
+      "reason": "other",
+      "externalId": "ailayoffs:f49f2103700250535e42",
+      "sources": [
+        {
+          "url": "https://www.semafor.com/article/01/10/2024/google-lays-off-hundreds-working-on-its-voice-activated-assistant",
+          "title": "Google lays off hundreds working on its voice-activated assistant",
+          "description": "The tech giant is already working to reimagine the software with newer artificial intelligence technologies.",
+          "image": "https://img.semafor.com/538fa4dd0f81474d7af36d5ecf2d58f23ceb11d0-4127x2750.png?rect=0,292,4127,2167&w=1200&h=630&q=75&auto=format"
+        }
+      ]
+    },
+    {
       "id": "ef5bb83c-aa89-4bba-937b-bcfab2f5fa14",
       "date": "2023-01-20",
       "headcount": 12000,

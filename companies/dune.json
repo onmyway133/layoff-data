@@ -1,0 +1,19 @@
+{
+  "name": "Dune",
+  "industry": "crypto data and analytics",
+  "events": [
+    {
+      "id": "dune-2026-05-14",
+      "date": "2026-05-14",
+      "percent": 25,
+      "country": "Norway",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:55d91b06350a46a177c7",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/dune-analytics-slashes-25-workforce-122402203.html"
+        }
+      ]
+    }
+  ]
+}

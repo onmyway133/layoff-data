@@ -1,0 +1,24 @@
+{
+  "name": "Axonius",
+  "industry": "Cybersecurity (asset intelligence software)",
+  "events": [
+    {
+      "id": "axonius-2026-11-09",
+      "date": "2026-11-09",
+      "headcount": 66,
+      "percent": 9,
+      "country": "Israel",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:84f1930b27d4fd8fd2fa",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/9upwifo24",
+          "title": "Cyber unicorn Axonius cuts 22% of its Israeli development workforce in AI-driven restructuring | CTech",
+          "description": "The cybersecurity company expects 66 employees to leave globally, including 46 workers summoned to hearings in Israel. CEO Joe Diamond says the engineering organization is being reshaped around a new AI-driven approach to software development.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/05/20/BkyGSSikGx/BkyGSSikGx_0_117_3000_1689_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    }
+  ]
+}

@@ -5,6 +5,21 @@
   "icon": "block-square.png",
   "events": [
     {
+      "id": "block-square-2026-11-05",
+      "date": "2026-11-05",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:f7e56c4480f9248b5552",
+      "sources": [
+        {
+          "url": "https://www.storyboard18.com/brand-marketing/block-layoffs-jack-dorseys-company-plans-fresh-job-cuts-months-after-eliminating-4000-jobs-114181.htm",
+          "title": "Block layoffs: Jack Dorsey's company plans fresh job cuts months after eliminating 4,000 jobs",
+          "description": "The latest restructuring follows Block's strong third-quarter performance, with gross profit rising 22% year-on-year to $3.24 billion and its full-year outlook receiving an upgrade.",
+          "image": "https://images.storyboard18.com/storyboard18/2026/11/Visuals-Page-2026-11-06T112548.681-2026-11-67c7e05a0ab5d5b66d9c11c85d569e98-1019x573.jpg"
+        }
+      ]
+    },
+    {
       "id": "8efa7841-7120-4298-af7b-ec4f49625d5f",
       "date": "2026-02-26",
       "headcount": 4000,

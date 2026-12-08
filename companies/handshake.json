@@ -1,0 +1,22 @@
+{
+  "name": "Handshake",
+  "industry": "Online recruiting (early-career network)",
+  "domain": "joinhandshake.com",
+  "icon": "handshake.jpg",
+  "events": [
+    {
+      "id": "handshake-2025-10-14",
+      "date": "2025-10-14",
+      "headcount": 100,
+      "percent": 15,
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:c3244222b9a4c17ffebc",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/news/san-francisco-career-startup-handshake-013205072.html"
+        }
+      ]
+    }
+  ]
+}

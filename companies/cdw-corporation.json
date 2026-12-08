@@ -1,0 +1,21 @@
+{
+  "name": "CDW Corporation",
+  "industry": "IT solutions / Value-added reseller",
+  "events": [
+    {
+      "id": "cdw-corporation-2026-07-16",
+      "date": "2026-07-16",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:f9e6d882c0b2d60d9c42",
+      "sources": [
+        {
+          "url": "https://www.crn.com/news/channel-news/2026/cdw-cuts-jobs-as-ai-cost-cutting-drive-takes-hold",
+          "title": "CDW Cuts Jobs As AI Cost-Cutting Drive Takes Hold",
+          "description": "CDW has initiated a new round of layoffs, a move that comes after the solution provider said it is using AI to increase efficiency.",
+          "image": "https://www.crn.com/news/channel-news/2026/media_1b3848808e8f9edcdcd3ee5b4eb382643b99d7db3.jpg?width=1200&format=pjpg&optimize=medium"
+        }
+      ]
+    }
+  ]
+}

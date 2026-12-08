@@ -1,0 +1,22 @@
+{
+  "name": "Fi Money",
+  "industry": "Fintech (neobanking)",
+  "events": [
+    {
+      "id": "fi-money-2026-02-06",
+      "date": "2026-02-06",
+      "country": "India",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:917c4d4ad34d772a7ce1",
+      "sources": [
+        {
+          "url": "https://inc42.com/buzz/cash-strapped-fi-money-pivots-to-ai-led-b2b-play/",
+          "title": "Cash-Strapped Fi Money Pivots To AI-Led B2B Play",
+          "description": "Cash-strapped neobank Fi Money is shutting some consumer products and cutting roles as it pivots from a B2C neobanking model to building AI-led enterprise and startup tech solutions",
+          "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/07/Artboard-2.jpg",
+          "siteName": "Inc42 Media"
+        }
+      ]
+    }
+  ]
+}

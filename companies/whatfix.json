@@ -1,0 +1,26 @@
+{
+  "name": "Whatfix",
+  "industry": "Enterprise software (digital adoption)",
+  "domain": "whatfix.com",
+  "icon": "whatfix.png",
+  "events": [
+    {
+      "id": "whatfix-2025-12-09",
+      "date": "2025-12-09",
+      "headcount": 60,
+      "percent": 6,
+      "country": "India",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:78b5252b8991dc5aa15a",
+      "sources": [
+        {
+          "url": "https://entrackr.com/news/softbank-backed-whatfix-lays-off-6-of-workforce-10895381",
+          "title": "SoftBank-backed Whatfix lays off 6% of workforce",
+          "description": "Software-as-a-service (SaaS) company Whatfix has laid off 6% of its workforce. This will be the first layoff activity in the Bengaluru-based firm. News",
+          "image": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2025/12/09/whatfix-2025-12-09-15-50-52.webp",
+          "siteName": "Entrackr"
+        }
+      ]
+    }
+  ]
+}

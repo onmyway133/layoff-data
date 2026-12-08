@@ -1,0 +1,22 @@
+{
+  "name": "Rapyd",
+  "industry": "Fintech (payments)",
+  "events": [
+    {
+      "id": "rapyd-2026-05-28",
+      "date": "2026-05-28",
+      "country": "Israel",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:b57a2dbb3b629a5f1e35",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/h1r00jfrgzl",
+          "title": "“We are restructuring Rapyd”: fintech unicorn begins layoffs amid AI shift | CTech",
+          "description": "CEO says company is building a “unified, AI-driven organization” to scale and grow profitably.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2022/02/01/1167650/1167650_0_0_2500_1408_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    }
+  ]
+}
