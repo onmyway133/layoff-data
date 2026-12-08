@@ -1,0 +1,26 @@
+{
+  "name": "ThredUp",
+  "industry": "E-commerce / online resale",
+  "events": [
+    {
+      "id": "thredup-2024-05-06",
+      "date": "2024-05-06",
+      "percent": 20,
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:8874cf0a6f8d1753c31d",
+      "sources": [
+        {
+          "url": "https://fashionunited.com/executive/management/threadup-narrows-losses-in-q1-sales-rise/2024050759743",
+          "title": "ThreadUp narrows losses in Q1, sales rise",
+          "description": "Online resale platform ThredUp reported first quarter revenue of 79.6 million dollars, an increase of 5 percent year-over-year.",
+          "image": "https://r.fashionunited.com/_eQx1xS1mYoGVU_aUKb0a8q5Rpzx1iSiCUJip_o1LHk/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjQvMDUvMDcvdGhyZWFkdXAtemlkZmsyM2ktMjAyNC0wNS0wNy5qcGVn.jpeg",
+          "siteName": "FashionUnited"
+        },
+        {
+          "url": "https://investing.com/news/stock-market-news/earnings-call-thredup-reports-growth-and-eyes-aidriven-future-93CH-3423310"
+        }
+      ]
+    }
+  ]
+}

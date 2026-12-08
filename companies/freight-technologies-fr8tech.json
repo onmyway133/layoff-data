@@ -1,0 +1,21 @@
+{
+  "name": "Freight Technologies (Fr8Tech)",
+  "industry": "Freight logistics software and brokerage",
+  "events": [
+    {
+      "id": "freight-technologies-fr8tech-2026-07-15",
+      "date": "2026-07-15",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:3f4cfeb7ff372215ad7b",
+      "sources": [
+        {
+          "url": "https://dealroom.co/news/139160-freight-technologies-raises-1-2m-as-it-pivots-to-ai-native-software/",
+          "title": "Freight Technologies raises $1.2M as it pivots to AI-native software | Dealroom News",
+          "description": "Freight Technologies (Nasdaq: FRGT), the Houston-based logistics company known as Fr8Tech, has raised $1.2 million through the sale of 1,200,000 Series C preferred shares to an institutional investor. The company…",
+          "image": "https://sg-imgs.dealroom.co/b464c28c48df604356a0f434d354c6a9.jpeg?cs=origin&w=1200&h=630&fit=crop&crop=faces%2Ccenter&q=85"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Bragg Gaming Group",
+  "industry": "iGaming / Online gambling technology",
+  "events": [
+    {
+      "id": "bragg-gaming-group-2026-07-09",
+      "date": "2026-07-09",
+      "percent": 19,
+      "country": "Canada",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:b5bb44cb86a88c4a7b0a",
+      "sources": [
+        {
+          "url": "https://www.casino.org/news/bragg-gaming-group-cuts-19-of-global-workforce/",
+          "title": "Bragg Gaming Group Cuts 19% of Global Workforce",
+          "description": "Bragg Gaming Group is cutting 19% of its global workforce, targeting annual savings as it restructures amid leadership changes, client losses.",
+          "image": "https://www.casino.org/news/wp-content/uploads/2025/08/Bragg_Gaming_Group_BRAGG_GAMING_REPORTS_FOURTH_QUARTER_AND_FULL.jpg",
+          "siteName": "Casino.org"
+        },
+        {
+          "url": "https://next.io/news/people/bragg-cuts-another-19pc-global-workforce/"
+        }
+      ]
+    },
+    {
+      "id": "bragg-gaming-group-2026-01-08",
+      "date": "2026-01-08",
+      "headcount": 64,
+      "percent": 12,
+      "country": "Canada",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:0bc805ffd99a4a253752",
+      "sources": [
+        {
+          "url": "https://igamingbusiness.com/strategy/management/bragg-gaming-cut-12-percent-workforce/",
+          "title": "Bragg Gaming Group to cut 12% of global workforce",
+          "description": "Bragg Gaming Group has announced it will reduce its global workforce by approximately 12% as part of a wider strategic restructuring effort.",
+          "image": "https://igamingbusiness.com/wp-content/uploads/2022/04/meeting-2548826_1920-scaled.jpg",
+          "siteName": "iGB"
+        },
+        {
+          "url": "https://www.casino.org/news/canadian-gaming-bragg-staff-reductions/",
+          "title": "Bragg Announces Staff Reduction, Part of Strategic Restructuring",
+          "description": "In Canadian gaming news, Bragg Gaming Group announces a 12% reduction in its global workforce, as well as an extension of a deal with Entain.",
+          "image": "https://www.casino.org/news/wp-content/uploads/2025/02/Bragg-Gaming-Group.jpg",
+          "siteName": "Casino.org"
+        },
+        {
+          "url": "https://www.gamblingnews.com/news/bragg-gaming-group-prepares-to-reduce-12-of-workforce-in-q1/",
+          "title": "Bragg Gaming Group Prepares to Reduce 12% of Workforce in Q1",
+          "description": "The Toronto-based provider of iGaming solutions and content has outlined plans to reduce costs while incurring short-term expenditures related to",
+          "image": "https://www.gamblingnews.com/wp-content/uploads/2023/02/layoffs-people-business.jpeg",
+          "siteName": "GamblingNews"
+        }
+      ]
+    }
+  ]
+}

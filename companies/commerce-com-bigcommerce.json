@@ -1,0 +1,22 @@
+{
+  "name": "Commerce.com (BigCommerce)",
+  "industry": "E-commerce software",
+  "events": [
+    {
+      "id": "commerce-com-bigcommerce-2026-09-10",
+      "date": "2026-09-10",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:c6f265ac3bd1ded22729",
+      "sources": [
+        {
+          "url": "https://distributionstrategy.com/2026/09/commerce-expands-ai-product-data-tools-as-it-sharpens-b2b-strategy/",
+          "title": "Commerce Expands AI Product Data Tools as It Sharpens B2B Strategy - Distribution Strategy Group",
+          "description": "For Commerce, the strategy increasingly connects product data enrichment, distribution of that information across digital channels and the use of AI in product discovery and purchasing.",
+          "image": "https://distributionstrategy.com/wp-content/uploads/2026/08/AdobeStock_1981162857-1024x572.jpeg",
+          "siteName": "Distribution Strategy Group"
+        }
+      ]
+    }
+  ]
+}

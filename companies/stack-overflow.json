@@ -1,0 +1,33 @@
+{
+  "name": "Stack Overflow",
+  "industry": "Developer / Software",
+  "events": [
+    {
+      "id": "stack-overflow-2023-10-16",
+      "date": "2023-10-16",
+      "percent": 28,
+      "country": "United States",
+      "reason": "other",
+      "externalId": "ailayoffs:f0736230d2f8f8aae7ed",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/10/17/stack-overflow-cuts-28-of-its-staff",
+          "title": "Stack Overflow cuts 28% of its staff | TechCrunch",
+          "description": "Developer community site Stack Overflow has laid off 28% of its staff, the Prosus-owned company announced Monday.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/10/3281da8e0c2332be9228c95317c493fe508c5a65-2400x1260-1.webp",
+          "siteName": "TechCrunch"
+        },
+        {
+          "url": "https://venturebeat.com/business/stack-overflow-confirms-layoffs-affecting-28-of-workforce"
+        },
+        {
+          "url": "https://gizmodo.com/stack-overflow-lays-off-staff-1850930759",
+          "title": "Stack Overflow Lays Off 28% of Staff to Stay on Its 'Path to Profitability'",
+          "description": "CEO Prashanth Chandrasekar says layoffs would primarily affect the company's go-to-market team.",
+          "image": "https://gizmodo.com/app/uploads/2023/10/f2edca59b2b45d1e9d1c6fedabe016a0.jpg",
+          "siteName": "Gizmodo"
+        }
+      ]
+    }
+  ]
+}

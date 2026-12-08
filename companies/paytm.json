@@ -24,6 +24,36 @@
       ]
     },
     {
+      "id": "paytm-2024-05-22",
+      "date": "2024-05-22",
+      "country": "India",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:a8b0df13196e2b72699a",
+      "sources": [
+        {
+          "url": "https://businesstoday.in/technology/news/story/tech-layoffs-paytm-may-remove-5000-6300-employees-says-report-430718-2024-05-24",
+          "title": "Tech Layoffs: Paytm may remove 5,000 6,300 employees, says report - BusinessToday",
+          "description": "In FY23, the company had an average of 32,798 employees on payroll, with 29,503 actively working, and an average cost per employee of Rs 7.87 lakh",
+          "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202405/665015df3fed9-paytms-key-focus-would-be-leveraging-significant-consumer-opportunities-in-embedded-insurance-and-w-224039548-16x9.jpg",
+          "siteName": "Business Today"
+        },
+        {
+          "url": "https://inc42.com/buzz/5000-layoffs-expected-at-paytm-amid-push-for-efficiency-report",
+          "title": "5,000+ Layoffs Expected At Paytm Amid Push For Efficiency: Report",
+          "description": "Paytm is considering trimming employee costs, potentially cutting around 15-20% of its workforce in the current fiscal year",
+          "image": "https://inc42.com/cdn-cgi/image/quality=75/https://asset.inc42.com/2023/12/times-internet-layoffs-social-.png",
+          "siteName": "Inc42 Media"
+        },
+        {
+          "url": "https://techcrunch.com/2024/05/21/paytm-counts-costs-of-regulatory-clampdown-as-losses-swell",
+          "title": "Paytm warns of job cuts as losses swell after RBI clampdown | TechCrunch",
+          "description": "Paytm, a leading financial services firm in India, said its net loss widened in the fourth quarter as it grappled with a regulatory clampdown.",
+          "image": "https://techcrunch.com/wp-content/uploads/2018/08/GettyImages-646462292.jpg?w=1024",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
       "id": "04d25ac1-7ee8-4ba5-a249-18acec564bfa",
       "date": "2023-12-25",
       "headcount": 1000,
