@@ -1,0 +1,25 @@
+{
+  "name": "Pentera",
+  "industry": "Cybersecurity software",
+  "domain": "pentera.io",
+  "icon": "pentera.png",
+  "events": [
+    {
+      "id": "pentera-2026-08-17",
+      "date": "2026-08-17",
+      "headcount": 60,
+      "country": "Israel",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:c4556e5ab8945533ee17",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/cri3dnoqo",
+          "title": "Pentera lays off another 60 employees in second round of cuts in four months | CTech",
+          "description": "The latest cuts affect about 60 employees, including 30 in Israel, bringing the total number of layoffs since April to roughly 100, or 20% of Pentera’s workforce, even as the company continues hiring for AI-related positions.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/03/12/BkMEWMWJnke/BkMEWMWJnke_156_0_1729_973_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    }
+  ]
+}

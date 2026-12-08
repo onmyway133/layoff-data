@@ -1,0 +1,22 @@
+{
+  "name": "Firebolt",
+  "industry": "Data infrastructure software (cloud data warehouse)",
+  "events": [
+    {
+      "id": "firebolt-2026-02-20",
+      "date": "2026-02-20",
+      "country": "Israel",
+      "reason": "other",
+      "externalId": "ailayoffs:d26769640bd1e4991d67",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/r1cj0csuwl",
+          "title": "Unicorn Firebolt slashes workforce as AI reshapes operations | CTech",
+          "description": "Data warehouse company cuts dozens despite holding more than $100m in cash.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2021/06/24/1096438/1096438_0_161_5568_3135_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    }
+  ]
+}

@@ -24,6 +24,22 @@
           "url": "https://www.euronews.com/2026/09/03/uber-cuts-10-of-global-workforce-in-biggest-layoffs-since-the-pandemic"
         }
       ]
+    },
+    {
+      "id": "uber-2026-07-22",
+      "date": "2026-07-22",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:8d3a93e79d8cca531167",
+      "sources": [
+        {
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/07/24/uber-cuts-10-of-customer-service-jobs-to-embrace-ai",
+          "title": "Uber cuts 10% of customer service jobs to 'embrace' AI",
+          "description": "Uber Technologies Inc said it has cut 10% of jobs within its customer service operations as part of a broader effort to simplify its ranks and \"embrace artificial intelligence.\"",
+          "image": "https://apicms.thestar.com.my/uploads/images/2026/07/23/4024660.jpg",
+          "siteName": "The Star"
+        }
+      ]
     }
   ]
 }

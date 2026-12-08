@@ -29,6 +29,22 @@
       ]
     },
     {
+      "id": "verizon-2026-05-07",
+      "date": "2026-05-07",
+      "country": "United States",
+      "reason": "other",
+      "externalId": "ailayoffs:db8e7875452a2d06fe8e",
+      "sources": [
+        {
+          "url": "https://www.aol.com/finance/verizon-ceo-cuts-chase-layoffs-213700175.html",
+          "title": "Verizon CEO cuts to the chase on new layoffs and AI future - AOL",
+          "description": "The leaner era of Verizon Communications has entered a new phase of targeted reductions. On May 7, the company confirmed a new round of workforce cuts that will affect hundreds of employees. This move arrives less than six months after the company completed a massive 13,000-person reduction, the ...",
+          "image": "https://hermes.media.static.aol.com/media/2026/05/12/f2caaaa6-9a78-3d04-abbf-0b51e5bb0a23/4782d464-8b3f-45a4-976c-b0697bec520d.jpg",
+          "siteName": "AOL.com"
+        }
+      ]
+    },
+    {
       "id": "6cde457a-ea5d-471f-a4f8-a4a1a6ee113e",
       "date": "2025-11-20",
       "headcount": 13000,

@@ -44,6 +44,21 @@
           "siteName": "TechCrunch"
         }
       ]
+    },
+    {
+      "id": "bird-messagebird-2024-02-29",
+      "date": "2024-02-29",
+      "headcount": 90,
+      "percent": 20,
+      "country": "Netherlands",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:0873b86fb09bc3d10dee",
+      "sources": [
+        {
+          "url": "https://www.deondernemer.nl/innovatie/techbedrijf-vervangt-binnen-7-minuten-90-mensen-door-ai-maak-me-zorgen-om-de-mensheid~3baf01b",
+          "title": "DPG Media Privacy Gate"
+        }
+      ]
     }
   ]
 }

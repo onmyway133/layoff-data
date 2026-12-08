@@ -1,0 +1,22 @@
+{
+  "name": "Life360",
+  "industry": "Consumer software (family safety and location app)",
+  "events": [
+    {
+      "id": "life360-2026-04-10",
+      "date": "2026-04-10",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:efe787663f276ad61db4",
+      "sources": [
+        {
+          "url": "https://www.nine.com.au/australia-news/life360-culls-jobs-in-restructure-to-ainative-company-20260410-p5zmyk.html",
+          "title": "'Difficult tradeoffs': ASX-listed Life360 culls jobs in AI restructuring",
+          "description": "Life360 has become the latest tech company to cull jobs in favour of growing adoption of artificial intelligence, with chief executive Lauren Antonoff admitting \"the roles people play are shifting\".",
+          "image": "https://static.ffx.io/images/$zoom_1%2C$multiply_1%2C$ratio_1.777778%2C$width_805%2C$x_0%2C$y_0/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/7a9964b99ea4cfdc25c16ba5d78ad0990e689261",
+          "siteName": "Nine.com.au"
+        }
+      ]
+    }
+  ]
+}
