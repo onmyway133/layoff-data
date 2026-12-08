@@ -1,0 +1,24 @@
+{
+  "name": "Snap Inc.",
+  "industry": "Internet / social media",
+  "events": [
+    {
+      "id": "snap-inc-2024-02-05",
+      "date": "2024-02-05",
+      "headcount": 500,
+      "percent": 10,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:793feb5443d35c4247f3",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/amp/2024/02/05/snap-to-lay-off-10percent-of-global-workforce-around-500-employees.html",
+          "title": "Snap to lay off 10% of global workforce, around 500 employees",
+          "description": "The Snapchat owner said it will cut 10% of its staff, the latest round of big tech layoffs even as stocks soar.",
+          "image": "https://image.cnbcfm.com/api/v1/image/107366991-17067120152024-01-31t143623z_814806987_rc22t5axcldn_rtrmadp_0_usa-tech-exploitation.jpeg?v=1706712055",
+          "siteName": "CNBC"
+        }
+      ]
+    }
+  ]
+}

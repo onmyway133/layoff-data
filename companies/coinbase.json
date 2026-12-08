@@ -38,6 +38,24 @@
       ]
     },
     {
+      "id": "coinbase-2023-01-10",
+      "date": "2023-01-10",
+      "headcount": 950,
+      "percent": 20,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:7f595346f2017c71792a",
+      "sources": [
+        {
+          "url": "https://fortune.com/2023/01/10/coinbase-just-announced-laying-off-25-of-its-staff-broader-cuts-crypto-industry/",
+          "title": "Coinbase just announced it was laying off 25% of its staff amid broader cuts in the crypto industry | Fortune",
+          "description": "The exchange reached a $100 million settlement over compliance violations with regulators last week.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2023/01/GettyImages-1182943846-e1673359749604.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
+    },
+    {
       "id": "ccb84bc5-5eae-4669-a0f7-c8d04887d05c",
       "date": "2022-06-14",
       "headcount": 1100,

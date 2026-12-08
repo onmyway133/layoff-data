@@ -1,0 +1,24 @@
+{
+  "name": "UiPath",
+  "industry": "Software (automation)",
+  "events": [
+    {
+      "id": "uipath-2024-07-09",
+      "date": "2024-07-09",
+      "headcount": 420,
+      "percent": 10,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:61c85ed0da699cb9c13c",
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/business/business-news/uipath-lay-10-workforce-companywide-restructuring-rcna160993",
+          "title": "UiPath to lay off 10% of workforce in companywide restructuring",
+          "description": "Most of the layoffs will be implemented by the end of the first quarter of fiscal 2026, the company said. That quarter ends next April.",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2024-07/240709-uipath-mn-1515-fa8e82.jpg",
+          "siteName": "NBC News"
+        }
+      ]
+    }
+  ]
+}

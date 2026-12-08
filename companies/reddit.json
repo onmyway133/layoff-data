@@ -1,0 +1,24 @@
+{
+  "name": "Reddit",
+  "industry": "Social media / internet",
+  "events": [
+    {
+      "id": "reddit-2023-06-06",
+      "date": "2023-06-06",
+      "headcount": 90,
+      "percent": 5,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:f8dc0caf1bf33000083e",
+      "sources": [
+        {
+          "url": "https://fortune.com/2023/06/06/reddit-layoffs-job-cuts-stalle-ipo/",
+          "title": "Reddit joins the tech layoff trend by cutting workers amid a stalled IPO | Fortune",
+          "description": "The online forum operator is eliminating around 90 full-time roles, according to a memo sent to staff by Chief Executive Officer Steve Huffman.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2023/06/GettyImages-1454496437-e1686090249931.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
+    }
+  ]
+}

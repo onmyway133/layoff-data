@@ -23,6 +23,42 @@
           "url": "https://mynorthwest.com/local/bungie-layoffs-bellevue/4251470"
         }
       ]
+    },
+    {
+      "id": "bungie-2024-07-31",
+      "date": "2024-07-31",
+      "headcount": 220,
+      "percent": 17,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:117c0513b50037c8bc73",
+      "sources": [
+        {
+          "url": "https://gamedeveloper.com/business/destiny-developer-bungie-cutting-220-jobs-after-exceeding-financial-safety-margins-",
+          "title": "Destiny developer Bungie cutting 220 jobs after exceeding 'financial safety margins'",
+          "description": "Bungie also plans to integrate over 100 employees into Sony Interactive Entertainment and PlayStation Studios to help 'save a great deal of talent.'",
+          "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt15d6933a15a9ff6a/66aa5be1739577a06419fddc/Destiny_Header.png?disable=upscale&width=1200&height=630&fit=crop",
+          "siteName": "Game Developer"
+        }
+      ]
+    },
+    {
+      "id": "bungie-2023-10-30",
+      "date": "2023-10-30",
+      "headcount": 100,
+      "percent": 8,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:4d3621d357cca48147de",
+      "sources": [
+        {
+          "url": "https://www.videogameschronicle.com/news/bungies-layoffs-reportedly-amounted-to-around-100-staff/",
+          "title": "Bungie’s layoffs reportedly amounted to around 100 staff | VGC",
+          "description": "Staff who were due to get shares for staying at Bungie will also lose them…",
+          "image": "https://www.videogameschronicle.com/files/2022/01/PlayStation_Bungie_1920x1080.webp",
+          "siteName": "VGC"
+        }
+      ]
     }
   ]
 }

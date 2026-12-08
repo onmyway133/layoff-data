@@ -1,0 +1,24 @@
+{
+  "name": "Snyk",
+  "industry": "Cybersecurity software",
+  "events": [
+    {
+      "id": "snyk-2022-10-24",
+      "date": "2022-10-24",
+      "headcount": 198,
+      "percent": 14,
+      "country": "United Kingdom",
+      "reason": "market_downturn",
+      "externalId": "curated:59f290dd2ca1ac5587e2",
+      "sources": [
+        {
+          "url": "https://siliconangle.com/2022/10/24/snyk-cut-14-workforce-latest-round-tech-industry-layoffs/",
+          "title": "Snyk to cut 14% of workforce in latest round of tech industry layoffs - SiliconANGLE",
+          "description": "Snyk to cut 14% of workforce in latest round of tech industry layoffs - SiliconANGLE",
+          "image": "https://images.siliconangle.com/blogs.dir/1/files/2021/12/snyk.png",
+          "siteName": "SiliconANGLE"
+        }
+      ]
+    }
+  ]
+}

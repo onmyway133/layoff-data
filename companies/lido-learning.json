@@ -1,0 +1,28 @@
+{
+  "name": "Lido Learning",
+  "industry": "Edtech",
+  "events": [
+    {
+      "id": "lido-learning-2022-02-21",
+      "date": "2022-02-21",
+      "headcount": 150,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:0e9629008c1dc3f4dd2d",
+      "sources": [
+        {
+          "url": "https://inc42.com/buzz/edtech-startup-lido-lays-off-over-150-employees-just-5-months-after-raising-10-mn",
+          "title": "Edtech Startup Lido Lays Off Over 150 Employees, Just 5 Months After Raising $10 Mn",
+          "description": "Inc42 has learned from several employees and sources that Lido Learning is facing financial constraints to continue its day-to-day operations",
+          "image": "https://inc42.com/wp-content/uploads/2022/02/lido-learning-2-social.jpg",
+          "siteName": "Inc42 Media"
+        },
+        {
+          "url": "https://yourstory.com/2022/02/ronnie-screwvala-mukesh-bansal-edtech-startup-lido-learning-shutting-down",
+          "title": "Ronnie Screwvala, Mukesh Bansal-backed edtech startup Lido Learning shuts shop",
+          "description": "Edtech startup Lido Learning’s employees and vendors have been complaining about due payments and salary delays on social media."
+        }
+      ]
+    }
+  ]
+}

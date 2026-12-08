@@ -1,0 +1,23 @@
+{
+  "name": "GitHub",
+  "industry": "Software",
+  "events": [
+    {
+      "id": "github-2023-03-27",
+      "date": "2023-03-27",
+      "headcount": 100,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:a8bf5716f5f79fe0d97a",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/03/27/github-slashes-engineering-team-in-india/",
+          "title": "GitHub slashes engineering team in India | TechCrunch",
+          "description": "GitHub, the popular developer platform owned by Microsoft, has laid off virtually its entire engineering team in India.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/07/GitHub.jpg?resize=1200,656",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

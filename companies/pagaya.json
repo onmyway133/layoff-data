@@ -1,0 +1,23 @@
+{
+  "name": "Pagaya",
+  "industry": "Fintech",
+  "events": [
+    {
+      "id": "pagaya-2024-06-05",
+      "date": "2024-06-05",
+      "headcount": 100,
+      "country": "Israel",
+      "reason": "cost_cutting",
+      "externalId": "curated:be74345de366f659c968",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/h19floaec",
+          "title": "Fintech company Pagaya cutting around 20% of workforce in second round of layoffs | CTech",
+          "description": "The Nasdaq-traded firm is laying off 100 employees in total and is continuing to reduce its presence in Israel",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2022/08/03/By7A7qwpc/By7A7qwpc_0_84_1200_676_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    }
+  ]
+}

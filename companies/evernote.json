@@ -1,0 +1,23 @@
+{
+  "name": "Evernote",
+  "industry": "Software",
+  "events": [
+    {
+      "id": "evernote-2023-02-17",
+      "date": "2023-02-17",
+      "headcount": 129,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:2169ef2eb62883975128",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/?p=2491541",
+          "title": "Bending Spoons lays off 129 Evernote staffers | TechCrunch",
+          "description": "Bending Spoons, which recently acquired Evernote, has laid off 129 staffers at the note-taking app, a spokesperson confirmed to TechCrunch.",
+          "image": "https://techcrunch.com/wp-content/uploads/2018/10/App_Icon.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

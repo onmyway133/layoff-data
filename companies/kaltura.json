@@ -1,0 +1,24 @@
+{
+  "name": "Kaltura",
+  "industry": "Software (video)",
+  "events": [
+    {
+      "id": "kaltura-2025-08-07",
+      "date": "2025-08-07",
+      "headcount": 70,
+      "percent": 10,
+      "country": "Israel",
+      "reason": "cost_cutting",
+      "externalId": "curated:2c7cc21d3188454066e4",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/6a8duhohw",
+          "title": "Kaltura cuts 10% of workforce in third round of layoffs amid profitability push | CTech",
+          "description": "Company streamlines operations despite improved revenue and first AI sales.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2024/12/22/ryaaQCSSyx/ryaaQCSSyx_0_40_1293_728_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    }
+  ]
+}

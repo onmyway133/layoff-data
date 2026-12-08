@@ -34,6 +34,24 @@
           "siteName": "iPhone in Canada | Canada’s source for Apple, telecom, tech news, and deals"
         }
       ]
+    },
+    {
+      "id": "niantic-2022-06-29",
+      "date": "2022-06-29",
+      "headcount": 85,
+      "percent": 8,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:abfbe2511883d2ab5acc",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/07/01/the-end-of-a-second-straight-month-of-layoffs-in-tech",
+          "title": "The end of a second straight month of layoffs in tech",
+          "description": "June brought another wave of layoffs in tech, with cuts impacting at least 16,000 workers.",
+          "image": "https://techcrunch.com/wp-content/uploads/2020/12/GettyImages-1212221568.jpg?w=1200",
+          "siteName": "TechCrunch"
+        }
+      ]
     }
   ]
 }

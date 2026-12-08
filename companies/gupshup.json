@@ -3,6 +3,23 @@
   "industry": "Business messaging software",
   "events": [
     {
+      "id": "gupshup-2025-09-04",
+      "date": "2025-09-04",
+      "headcount": 100,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:d408e4df4f03e6f7b148",
+      "sources": [
+        {
+          "url": "https://inc42.com/buzz/bluestones-q1-scorecard-gupshup-axes-100-jobs-more",
+          "title": "BlueStone’s Q1 Scorecard, Gupshup Axes 100 Jobs & More",
+          "description": "While BlueStone's muted Q2 guidance was tempered with expectations of a boom this festive season, here is how BlueStone fared in Q1 FY26.",
+          "image": "https://inc42.com/cdn-cgi/image/quality=75/https://asset.inc42.com/2025/09/Social-Daily-Brief-91.png",
+          "siteName": "Inc42 Media"
+        }
+      ]
+    },
+    {
       "id": "gupshup-2025-04-15",
       "date": "2025-04-15",
       "headcount": 200,

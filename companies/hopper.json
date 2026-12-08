@@ -1,0 +1,31 @@
+{
+  "name": "Hopper",
+  "industry": "Travel tech / e-commerce",
+  "events": [
+    {
+      "id": "hopper-2024-11-22",
+      "date": "2024-11-22",
+      "headcount": 60,
+      "percent": 10,
+      "country": "Canada",
+      "reason": "restructuring",
+      "externalId": "curated:aa257e2a1218a89cc7bf",
+      "sources": [
+        {
+          "url": "https://betakit.com/hopper-restructures-again-following-renewal-of-expedia-partnership/",
+          "title": "Hopper restructures again following renewal of Expedia partnership",
+          "description": "Hopper reportedly cut 10 percent of staff just over a year after its last restructuring.",
+          "image": "https://cdn.betakit.com/wp-content/uploads/2021/10/Frederic-Lalonde-2.jpg",
+          "siteName": "BetaKit"
+        },
+        {
+          "url": "https://skift.com/2024/11/22/hopper-restructures-with-job-cuts-for-the-second-time-in-a-year",
+          "title": "Hopper Restructures With Job Cuts for the Second Time in a Year",
+          "description": "Online travel agency Hopper conducted a reorganization this month, its second in a little more than a year.",
+          "image": "https://skift.com/wp-content/uploads/2023/09/Hopper-founder-and-CEO-Fred-Lalonde.jpeg",
+          "siteName": "Skift"
+        }
+      ]
+    }
+  ]
+}

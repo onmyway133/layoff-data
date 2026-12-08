@@ -1,0 +1,23 @@
+{
+  "name": "Getir",
+  "industry": "E-commerce / quick commerce",
+  "events": [
+    {
+      "id": "getir-2024-04-29",
+      "date": "2024-04-29",
+      "headcount": 6000,
+      "country": "Turkey",
+      "reason": "restructuring",
+      "externalId": "curated:c6135a119db5fbc75ffe",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/04/29/getir-getout-instant-delivery",
+          "title": "Getir pulls out of US, UK, Europe to focus on Turkey — 6,000+ jobs impacted | TechCrunch",
+          "description": "True to its business concept, Turkey's \"instant delivery\" juggernaut Getir rose quickly. Now, with the quick commerce industry in free fall, it is",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/11/getir-11-9-23.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Better.com",
+  "industry": "Fintech / digital mortgage",
+  "events": [
+    {
+      "id": "better-com-2022-03-08",
+      "date": "2022-03-08",
+      "headcount": 3000,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:ca12c0a3afaea69d50ff",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/03/08/better-com-employees-learned-of-layoffs-when-severance-checks-appeared-in-payroll-app/",
+          "title": "Better.com employees learned of layoffs when severance checks appeared in payroll app | TechCrunch",
+          "description": "The mass layoffs at digital mortgage lender Better.com have reportedly started, according to employees and other sources at the company, and affected",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/02/vishal-garg-better-com.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

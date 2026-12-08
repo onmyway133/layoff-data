@@ -1,0 +1,24 @@
+{
+  "name": "Yahoo",
+  "industry": "Internet",
+  "events": [
+    {
+      "id": "yahoo-2023-02-09",
+      "date": "2023-02-09",
+      "headcount": 1600,
+      "percent": 20,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:553252b953090334bc2d",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/amp/2023/02/09/yahoo-will-lay-off-nearly-1000-employees-by-end-of-2023.html",
+          "title": "Yahoo to lay off 20% of staff by year-end, beginning this week",
+          "description": "Yahoo will lay off more than 20% of staff, or around 1,600 workers, with the company's Yahoo for Business being slashed in half, the company said.",
+          "image": "https://image.cnbcfm.com/api/v1/image/104203853-GettyImages-503994460.jpg?v=1675970148",
+          "siteName": "CNBC"
+        }
+      ]
+    }
+  ]
+}

@@ -80,6 +80,23 @@
           "siteName": "FOX 9 Minneapolis-St. Paul"
         }
       ]
+    },
+    {
+      "id": "intel-2023-12-21",
+      "date": "2023-12-21",
+      "headcount": 311,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:e4e5c29a42ae3630e66e",
+      "sources": [
+        {
+          "url": "https://www.theregister.com/2023/12/21/intel_gifts_311_cali_workers/",
+          "title": "Intel cuts 311 workers in California",
+          "description": "Merry Xmas! Now get out",
+          "image": "https://image.theregister.com/228714.jpg?imageId=228714&panox=0&panoy=0&panow=0&panoh=0&width=1200&height=683",
+          "siteName": "theregister"
+        }
+      ]
     }
   ]
 }

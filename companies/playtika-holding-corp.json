@@ -53,6 +53,23 @@
           "siteName": "Outlook Respawn"
         }
       ]
+    },
+    {
+      "id": "playtika-holding-corp-2025-06-05",
+      "date": "2025-06-05",
+      "headcount": 90,
+      "country": "Israel",
+      "reason": "restructuring",
+      "externalId": "curated:803d5d84f9624e616b4d",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/hjhutnrggg",
+          "title": "Playtika lays off 90 employees amid slumping game revenues | CTech",
+          "description": "Declines in Best Fiends and Redecor drive latest round of job cuts.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2020/12/19/1045092/1045092_0_0_1200_676_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
     }
   ]
 }

@@ -18,6 +18,24 @@
           "siteName": "CNBC"
         }
       ]
+    },
+    {
+      "id": "crypto-com-2022-06-13",
+      "date": "2022-06-13",
+      "headcount": 260,
+      "percent": 5,
+      "country": "Singapore",
+      "reason": "market_downturn",
+      "externalId": "curated:381132481c6e6fa3ed1d",
+      "sources": [
+        {
+          "url": "https://fortune.com/2022/06/13/crypto-com-cuts-260-jobs-market-downturn/",
+          "title": "Crypto.com is cutting about 260 jobs, citing market downturn | Fortune",
+          "description": "Crypto.com is the latest crypto firm to announce layoffs, including Gemini, and Rain Financial.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2022/06/GettyImages-1238901399-e1655131741542.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
     }
   ]
 }

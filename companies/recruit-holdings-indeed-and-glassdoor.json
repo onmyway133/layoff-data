@@ -28,6 +28,24 @@
           "siteName": "HR Dive"
         }
       ]
+    },
+    {
+      "id": "recruit-holdings-indeed-and-glassdoor-2023-03-22",
+      "date": "2023-03-22",
+      "headcount": 2200,
+      "percent": 15,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:2947aa34007253006aa2",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/03/22/job-listing-platform-indeed-lays-off-2200-employees/",
+          "title": "Job listing platform Indeed lays off 2,200 employees | TechCrunch",
+          "description": "Indeed laid off 15% of employees today, CEO Chris Hyams announced in an all-hands meeting.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1244460682.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
     }
   ]
 }

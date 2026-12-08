@@ -1,0 +1,24 @@
+{
+  "name": "Clearco",
+  "industry": "Fintech",
+  "events": [
+    {
+      "id": "clearco-2022-07-29",
+      "date": "2022-07-29",
+      "headcount": 125,
+      "percent": 25,
+      "country": "Canada",
+      "reason": "cost_cutting",
+      "externalId": "curated:c9152ae2e857250a4a3f",
+      "sources": [
+        {
+          "url": "https://betakit.com/clearco-cuts-a-quarter-of-staff-amid-significant-headwinds/",
+          "title": "Clearco cuts a quarter of staff amid “significant headwinds” | BetaKit",
+          "description": "Clearco is set to lay off 125 employees, which amounts to approximately one-quarter of its team.",
+          "image": "https://cdn.betakit.com/wp-content/uploads/2022/07/52167227207_506627d63a_k-1.jpg",
+          "siteName": "BetaKit"
+        }
+      ]
+    }
+  ]
+}

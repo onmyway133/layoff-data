@@ -1,0 +1,23 @@
+{
+  "name": "Gorillas",
+  "industry": "E-commerce / quick commerce",
+  "events": [
+    {
+      "id": "gorillas-2022-05-24",
+      "date": "2022-05-24",
+      "headcount": 300,
+      "country": "Germany",
+      "reason": "cost_cutting",
+      "externalId": "curated:18716a635e64b841d7e8",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/05/24/berlins-gorillas-lays-off-300-explores-strategic-options-in-4-countries-as-funds-dry-up-for-its-3b-instant-grocery-play/",
+          "title": "Berlin's Gorillas lays off 300, exits four markets",
+          "description": "Gorillas will focus on its home market of Germany, as well as France, the Netherlands, the U.K. and the U.S., which account for 90% of its revenues.",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/03/DSC08004.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

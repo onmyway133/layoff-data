@@ -27,6 +27,40 @@
           "siteName": "Human Resources Director"
         }
       ]
+    },
+    {
+      "id": "linkedin-2023-10-16",
+      "date": "2023-10-16",
+      "headcount": 668,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:cf442537b8c260c3bff1",
+      "sources": [
+        {
+          "url": "https://fortune.com/2023/10/16/linkedin-layoffs-microsoft-tech-job-cuts-economy/",
+          "title": "LinkedIn cuts 668 jobs as a tightening job market means fewer companies are using its service for recruiting new workers | Fortune",
+          "description": "It's the second round of layoffs this year for the career networking site.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2023/10/GettyImages-1701653921-e1697475085885.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-2023-05-08",
+      "date": "2023-05-08",
+      "headcount": 716,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:823647a268c44552f23c",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/05/08/linkedin-layoffs/",
+          "title": "LinkedIn cuts 716 jobs as it phases out its China app | TechCrunch",
+          "description": "LinkedIn is cutting 716 jobs and will begin phasing out its local jobs app in China. In a letter today, LinkedIn CEO Ryan Roslanky said the decision to shutter the standalone China app, called InCareer, was because of “fierce competition and a challenging macroeconomic climate.”",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/11/GettyImages-1244671434-e1669291782949.jpg?resize=1200,676",
+          "siteName": "TechCrunch"
+        }
+      ]
     }
   ]
 }

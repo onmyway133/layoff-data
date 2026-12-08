@@ -1,0 +1,23 @@
+{
+  "name": "Wicresoft",
+  "industry": "IT services",
+  "events": [
+    {
+      "id": "wicresoft-2025-04-07",
+      "date": "2025-04-07",
+      "headcount": 2000,
+      "country": "China",
+      "reason": "restructuring",
+      "externalId": "curated:2d3e501ca54729357efb",
+      "sources": [
+        {
+          "url": "https://www.techradar.com/pro/microsofts-chinese-joint-venture-set-to-halt-operations-lay-off-staff",
+          "title": "Microsoft's Chinese joint-venture set to halt operations, lay off staff",
+          "description": "Wicresoft stops working with Microsoft",
+          "image": "https://cdn.mos.cms.futurecdn.net/YE9YUnATfPkdSe5t95PWYJ-1920-80.jpg",
+          "siteName": "TechRadar"
+        }
+      ]
+    }
+  ]
+}

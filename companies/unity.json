@@ -1,0 +1,24 @@
+{
+  "name": "Unity",
+  "industry": "Software / games",
+  "events": [
+    {
+      "id": "unity-2023-11-29",
+      "date": "2023-11-29",
+      "headcount": 265,
+      "percent": 3.8,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:1b22fb9c5594f7459806",
+      "sources": [
+        {
+          "url": "https://www.engadget.com/unity-cuts-265-jobs-as-part-of-a-company-reset-123511764.html",
+          "title": "Unity cuts 265 jobs as part of a company 'reset' - Engadget",
+          "description": "Unity Software is eliminating 3.8 percent of its global workforce and terminating an agreement with VFX company Weta as part of a 'reset.'",
+          "image": "https://www.engadget.com/engadget/unity-cuts-265-jobs-as-part-of-a-company-reset-123511764/f2e89610-6b1f-11ec-8eff-d557530558d4.jpg",
+          "siteName": "Engadget"
+        }
+      ]
+    }
+  ]
+}

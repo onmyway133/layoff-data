@@ -141,6 +141,23 @@
       ]
     },
     {
+      "id": "meta-2023-05-24",
+      "date": "2023-05-24",
+      "headcount": 6000,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:0b16249322dbbb446146",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/05/24/meta-conducts-yet-another-round-of-layoffs",
+          "title": "Meta conducts yet another round of layoffs | TechCrunch",
+          "description": "Since November, Meta has cut around 21,000 jobs, or about a quarter of its global workforce. Today Meta cut 6,000 employees.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/07/Meta-e1657103014362.jpg?resize=1200,675",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
       "id": "641bf914-c516-40ac-a66a-9e99431f9592",
       "date": "2023-03-14",
       "headcount": 10000,

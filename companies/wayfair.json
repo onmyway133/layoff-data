@@ -30,6 +30,24 @@
       ]
     },
     {
+      "id": "wayfair-2024-01-19",
+      "date": "2024-01-19",
+      "headcount": 1650,
+      "percent": 13,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:27a42db5dce9e1be3b8c",
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/business/business-news/wayfair-lay-13-workforce-affecting-1650-employees-rcna134671",
+          "title": "Wayfair to lay off 13% of workforce, affecting 1,650 employees",
+          "description": "The restructuring — the third Wayfair has implemented since summer 2022 — is expected to save the company about $280 million, it said.",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2024-01/240119-wayfair-mb-1216-83f9c0.jpg",
+          "siteName": "NBC News"
+        }
+      ]
+    },
+    {
       "id": "41a61e23-e09b-44c5-8f83-23ce8b34c71e",
       "date": "2022-08-18",
       "headcount": 870,

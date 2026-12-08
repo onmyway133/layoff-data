@@ -1,0 +1,23 @@
+{
+  "name": "OrCam",
+  "industry": "Hardware (assistive devices)",
+  "events": [
+    {
+      "id": "orcam-2024-06-03",
+      "date": "2024-06-03",
+      "headcount": 100,
+      "country": "Israel",
+      "reason": "restructuring",
+      "externalId": "curated:5154c96064015d158985",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/skd15oj4a",
+          "title": "OrCam cuts almost half of workforce in second round of layoffs in four months | CTech",
+          "description": "Amnon Shashua’s startup is laying off 100 employees, primarily in marketing and sales, four months after cutting 50 jobs",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2023/10/28/BkXvi29Ma/BkXvi29Ma_1_257_854_481_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    }
+  ]
+}

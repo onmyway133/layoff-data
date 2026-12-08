@@ -1,0 +1,23 @@
+{
+  "name": "Byju's",
+  "industry": "Edtech",
+  "events": [
+    {
+      "id": "byju-s-2024-04-02",
+      "date": "2024-04-02",
+      "headcount": 500,
+      "country": "India",
+      "reason": "restructuring",
+      "externalId": "curated:7aa52ddcb6304bec070f",
+      "sources": [
+        {
+          "url": "https://inc42.com/buzz/embattled-byjus-fires-another-500-employees-in-ongoing-restructuring-exercise",
+          "title": "Embattled BYJU’S Fires Another 500 Employees In Ongoing Restructuring Exercise",
+          "description": "Amid funding woes and a legal battle with its investors, BYJU’S has laid off 500 employees as part of its ongoing restructuring exercise",
+          "image": "https://inc42.com/wp-content/uploads/2023/11/byjus-BCCI-social-.png",
+          "siteName": "Inc42 Media"
+        }
+      ]
+    }
+  ]
+}

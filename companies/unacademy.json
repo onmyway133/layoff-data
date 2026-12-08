@@ -1,0 +1,59 @@
+{
+  "name": "Unacademy",
+  "industry": "Edtech",
+  "events": [
+    {
+      "id": "unacademy-2024-07-02",
+      "date": "2024-07-02",
+      "headcount": 250,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:897a5f634660a5954019",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/07/02/indian-edtech-unacademy-cuts-another-250-jobs",
+          "title": "Indian edtech Unacademy cuts another 250 jobs | TechCrunch",
+          "description": "Unacademy is slashing another 250 jobs in latest round of cuts as Indian edtech sector continues to struggle.",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/07/Unacademy.jpeg?resize=1200,700",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "id": "unacademy-2023-03-29",
+      "date": "2023-03-29",
+      "headcount": 350,
+      "percent": 12,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:01c18e1a5ba4fe264aa4",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/03/29/unacademy-layoffs-2023/",
+          "title": "Indian edtech Unacademy slashes another 12% of jobs | TechCrunch",
+          "description": "Unacademy has laid off 12% of its workforce, or about 350 roles, in its latest round of layoffs amid the market slowdown.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/05/Unacademy.jpeg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "id": "unacademy-2022-04-07",
+      "date": "2022-04-07",
+      "headcount": 600,
+      "percent": 10,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:1492616f0ebad0d7ed9e",
+      "sources": [
+        {
+          "url": "https://www.businesstoday.in/entrepreneurship/news/story/unacademy-lays-off-600-employees-amid-cost-cutting-exercise-329037-2022-04-07",
+          "title": "Unacademy lays off 600 employees amid cost cutting exercise - BusinessToday",
+          "description": "Sources said that those laid-off by the company mostly comprise educators/tutors and contractual employees.",
+          "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202204/ezgif.com-gif-maker-48-sixteen_nine.jpg",
+          "siteName": "Business Today"
+        }
+      ]
+    }
+  ]
+}

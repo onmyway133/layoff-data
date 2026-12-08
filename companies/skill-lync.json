@@ -1,0 +1,24 @@
+{
+  "name": "Skill-Lync",
+  "industry": "Edtech",
+  "events": [
+    {
+      "id": "skill-lync-2023-07-13",
+      "date": "2023-07-13",
+      "headcount": 225,
+      "percent": 20,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:1d5034e441c25237c43f",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/07/13/india-skill-lync-layoffs/",
+          "title": "Indian upskilling platform Skill-Lync cuts 20% jobs to 'streamline operations' | TechCrunch",
+          "description": "Skill-Lync, an Indian startup offering upskilling programs, has laid off 20% of its workforce — around 225 employees.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/07/indian-engineering-student-getty.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Arm",
+  "industry": "Semiconductors",
+  "events": [
+    {
+      "id": "arm-2023-12-18",
+      "date": "2023-12-18",
+      "headcount": 70,
+      "country": "China",
+      "reason": "restructuring",
+      "externalId": "curated:f27150ed8297ffe0bcf1",
+      "sources": [
+        {
+          "url": "https://fortune.com/asia/2023/12/18/arm-lays-off-over-70-software-engineers-in-china-and-will-relocate-some-of-the-jobs-outside-the-country-as-u-s-chip-restrictions-take-hold/",
+          "title": "Arm lays off over 70 software engineers in China and will relocate some of the jobs outside the country as U.S. chip restrictions take hold | Fortune",
+          "description": "The SoftBank-backed firm has been impacted by restrictions Washington imposed on technology exports to Chinese companies as Arm has developed some of its designs, widely used by mobile devices, in the U.S.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2023/12/GettyImages-1840016130-e1702895115913.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
+    }
+  ]
+}

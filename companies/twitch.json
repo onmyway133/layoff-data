@@ -1,0 +1,41 @@
+{
+  "name": "Twitch",
+  "industry": "Internet / streaming",
+  "events": [
+    {
+      "id": "twitch-2024-01-09",
+      "date": "2024-01-09",
+      "headcount": 500,
+      "percent": 35,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:e2568e4a89748ee2cbae",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/01/09/twitch-layoff-500-employees/?guccounter=1",
+          "title": "Twitch is laying off another 500 employees | TechCrunch",
+          "description": "Another round of layoffs is hitting Twitch. The Amazon-owned livestreaming platform will cut 35% of its staff, or roughly 500 employees, Bloomberg Twitch is laying off about 35% of its workforce, or 500 employees, as it struggles to turn a profit.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/02/GettyImages-1037023406.jpeg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "id": "twitch-2023-03-20",
+      "date": "2023-03-20",
+      "headcount": 400,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:20639628cbf6042a7c13",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/03/20/twitch-says-it-will-lay-off-400-employees/",
+          "title": "Twitch says it will lay off 400 employees | TechCrunch",
+          "description": "The layoffs were characterized as an effort to make Twitch's business more sustainable in the face of challenging economic conditions.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/02/GettyImages-1037023406.jpeg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

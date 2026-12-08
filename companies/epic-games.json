@@ -17,6 +17,24 @@
           "siteName": "GamesIndustry.biz"
         }
       ]
+    },
+    {
+      "id": "epic-games-2023-09-28",
+      "date": "2023-09-28",
+      "headcount": 870,
+      "percent": 16,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:2b4c38aa4900e87e4981",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/09/28/fortnite-maker-epic-games-is-laying-off-16-of-its-workforce/",
+          "title": "Fortnite maker Epic Games is laying off 16% of its workforce, impacting 870 people | TechCrunch",
+          "description": "Epic Games is laying off 16% percent of its employees, impacting about 870 people, the company announced on Thursday.",
+          "image": "https://techcrunch.com/wp-content/uploads/2020/08/epic-fortnite-GettyImages-1149627286.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
     }
   ]
 }

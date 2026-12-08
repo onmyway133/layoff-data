@@ -6,6 +6,24 @@
   "icon": "twilio.png",
   "events": [
     {
+      "id": "twilio-2023-12-04",
+      "date": "2023-12-04",
+      "headcount": 300,
+      "percent": 5,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:e3c238a056aaf2ff16a8",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2023/12/04/twilio-layoffs-company-to-cut-5percent-of-employees.html",
+          "title": "Twilio lays off 5% of employees in unit activists want to divest",
+          "description": "The company has been targeted by two activists who are pushing for at least the divestiture of Twilio's Data and Applications business.",
+          "image": "https://image.cnbcfm.com/api/v1/image/107342583-1701701502591-gettyimages-1786611133-SINGAPORE_FINTECH.jpeg?v=1701724703&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
+    },
+    {
       "id": "cc4cc488-33d7-4f98-a57c-0a72ae051e26",
       "date": "2023-02-13",
       "headcount": 1500,

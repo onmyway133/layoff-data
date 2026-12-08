@@ -19,6 +19,24 @@
           "siteName": "TechCrunch"
         }
       ]
+    },
+    {
+      "id": "okta-2023-02-02",
+      "date": "2023-02-02",
+      "headcount": 300,
+      "percent": 5,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:f59e05d499e10ec669c6",
+      "sources": [
+        {
+          "url": "https://siliconangle.com/2023/02/02/okta-miro-cut-staff-biggest-tech-layoffs-20-years-continue/",
+          "title": "Okta and Miro cut staff amid biggest tech layoffs in two decades - SiliconANGLE",
+          "description": "Okta and Miro cut staff amid biggest tech layoffs in two decades - SiliconANGLE",
+          "image": "https://images.siliconangle.com/blogs.dir/1/files/2023/02/layoffs3.jpeg",
+          "siteName": "SiliconANGLE"
+        }
+      ]
     }
   ]
 }

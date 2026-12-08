@@ -28,6 +28,24 @@
           "siteName": "ctech"
         }
       ]
+    },
+    {
+      "id": "amdocs-2023-07-06",
+      "date": "2023-07-06",
+      "headcount": 2000,
+      "percent": 6.5,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:1c350893422a7e0a0dd4",
+      "sources": [
+        {
+          "url": "https://en.globes.co.il/en/article-1001451707",
+          "title": "Amdocs laying off thousands",
+          "description": "About 200 of the company's 5,000-strong workforce in Israel are expected to be dismissed.",
+          "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1670963501/direct/%D7%90%D7%9E%D7%93%D7%95%D7%A7%D7%A1_%D7%A4%D7%90%D7%A8%D7%A7_2_vqla5v.jpg",
+          "siteName": "Globes"
+        }
+      ]
     }
   ]
 }

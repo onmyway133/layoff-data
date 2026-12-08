@@ -1,0 +1,24 @@
+{
+  "name": "Foursquare",
+  "industry": "Location data / software",
+  "events": [
+    {
+      "id": "foursquare-2024-05-23",
+      "date": "2024-05-23",
+      "headcount": 105,
+      "percent": 25,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:c78a3dc09f18420009eb",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/?p=2784244",
+          "title": "Foursquare just laid off 105 employees | TechCrunch",
+          "description": "Foursquare, the location-focused outfit that in 2020 merged with Factual, another location-focused outfit, is joining the parade of companies to make cuts",
+          "image": "https://techcrunch.com/wp-content/uploads/2018/05/gettyimages-458330309.jpg?resize=1200,801",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

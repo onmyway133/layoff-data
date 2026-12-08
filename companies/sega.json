@@ -1,0 +1,23 @@
+{
+  "name": "Sega",
+  "industry": "Games",
+  "events": [
+    {
+      "id": "sega-2024-03-28",
+      "date": "2024-03-28",
+      "headcount": 240,
+      "country": "United Kingdom",
+      "reason": "restructuring",
+      "externalId": "curated:7337c54788809ec2b37d",
+      "sources": [
+        {
+          "url": "https://www.theregister.com/2024/03/30/sega_layoffs_europe/",
+          "title": "Sega continues layoff streak with 240 European staff gone",
+          "description": "Gaming industry clings to 'Survive 2024'",
+          "image": "https://image.theregister.com/256155.jpg?imageId=256155&panox=0&panoy=0&panow=0&panoh=0&width=1200&height=683",
+          "siteName": "theregister"
+        }
+      ]
+    }
+  ]
+}

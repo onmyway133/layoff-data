@@ -1,0 +1,23 @@
+{
+  "name": "Infineon",
+  "industry": "Semiconductors",
+  "events": [
+    {
+      "id": "infineon-2024-08-05",
+      "date": "2024-08-05",
+      "headcount": 1400,
+      "country": "Germany",
+      "reason": "cost_cutting",
+      "externalId": "curated:de6c059c884e97640912",
+      "sources": [
+        {
+          "url": "https://www.thestar.com.my/tech/tech-news/2024/08/05/infineon-to-cut-1400-jobs-worldwide-relocate-another-1400-says-ceo",
+          "title": "Infineon to cut 1,400 jobs worldwide, relocate another 1,400, says CEO",
+          "description": "BERLIN (Reuters) - Infineon will cut 1,400 jobs worldwide and relocate a further 1,400 positions to countries with lower labour costs as part of a previously announced cost savings programme, the German chipmaker's chief executive officer said on Monday.",
+          "image": "https://apicms.thestar.com.my/uploads/images/2024/08/05/2841393.jpg",
+          "siteName": "The Star"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "OpenSea",
+  "industry": "Crypto / NFT marketplace",
+  "events": [
+    {
+      "id": "opensea-2023-11-03",
+      "date": "2023-11-03",
+      "headcount": 100,
+      "percent": 50,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:8610014930eabe67ff83",
+      "sources": [
+        {
+          "url": "https://fortune.com/crypto/2023/11/07/opensea-layoffs-50-percent-mansion-katy-perry-russell-brand-hollywood-9-million",
+          "title": "Days after laying off 50% of their staff, OpenSea executives are talking strategy at a $9 million mansion once owned by Katy Perry and Russell Brand | Fortune",
+          "description": "OpenSea’s newest vision for its NFT marketplace includes many buzzwords. What do they mean? “I wish I knew,” a source familiar with the matter told Fortune.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2023/11/GettyImages-1244478806-e1699369779776.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
+    }
+  ]
+}

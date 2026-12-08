@@ -1,0 +1,24 @@
+{
+  "name": "Bluevine",
+  "industry": "Fintech",
+  "events": [
+    {
+      "id": "bluevine-2024-12-10",
+      "date": "2024-12-10",
+      "headcount": 100,
+      "percent": 18,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:49f11869e4026cea9b4b",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/bkfccpr4kx",
+          "title": "Bluevine cuts 100 jobs in second round of layoffs in six months | CTech",
+          "description": "The fintech company is reducing its global workforce by 18%, including laying off 30 employees in Israel.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2023/02/22/HkgPa11PXCi/HkgPa11PXCi_0_228_1066_601_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    }
+  ]
+}

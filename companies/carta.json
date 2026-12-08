@@ -1,0 +1,24 @@
+{
+  "name": "Carta",
+  "industry": "Fintech software",
+  "events": [
+    {
+      "id": "carta-2023-01-11",
+      "date": "2023-01-11",
+      "headcount": 200,
+      "percent": 10,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:8ad008eeab19805ebf92",
+      "sources": [
+        {
+          "url": "https://siliconangle.com/2023/01/11/startups-flexport-carta-announce-layoffs/",
+          "title": "Startups Flexport and Carta announce layoffs - SiliconANGLE",
+          "description": "Startups Flexport and Carta announce layoffs - SiliconANGLE",
+          "image": "https://images.siliconangle.com/blogs.dir/1/files/2023/01/flexport.png",
+          "siteName": "SiliconANGLE"
+        }
+      ]
+    }
+  ]
+}

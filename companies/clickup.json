@@ -1,0 +1,24 @@
+{
+  "name": "ClickUp",
+  "industry": "Software",
+  "events": [
+    {
+      "id": "clickup-2023-07-04",
+      "date": "2023-07-04",
+      "headcount": 90,
+      "percent": 10,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:ab7ffc43414ea7724d9e",
+      "sources": [
+        {
+          "url": "https://siliconangle.com/2023/07/04/productivity-software-startup-clickup-lets-go-10-workforce/",
+          "title": "Productivity software startup ClickUp lets go 10% of its workforce - SiliconANGLE",
+          "description": "Productivity software startup ClickUp lets go 10% of its workforce - SiliconANGLE",
+          "image": "https://images.siliconangle.com/blogs.dir/1/files/2023/07/ClickUp.png",
+          "siteName": "SiliconANGLE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Cameo",
+  "industry": "Internet / consumer app",
+  "events": [
+    {
+      "id": "cameo-2023-07-18",
+      "date": "2023-07-18",
+      "headcount": 80,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:c84f32e07af7d20d2302",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/07/18/cameo-layoffs-celebrity-greeting",
+          "title": "Cameo announces more layoffs as celebrity greeting market shrinks | TechCrunch",
+          "description": "Celebrity video greetings site Cameo is reportedly downsizing again. The move reportedly leaves the startup with fewer than 50 staffers.",
+          "image": "https://techcrunch.com/wp-content/uploads/2019/06/Collage_Fotor2.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

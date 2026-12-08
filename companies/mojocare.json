@@ -1,0 +1,23 @@
+{
+  "name": "Mojocare",
+  "industry": "Healthtech",
+  "events": [
+    {
+      "id": "mojocare-2023-06-18",
+      "date": "2023-06-18",
+      "headcount": 150,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:3df070bebeed74ee702c",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/06/18/mojocare-investors-uncover-financial-irregularities-unsustainable-business-model/",
+          "title": "Mojocare investors uncover financial irregularities | TechCrunch",
+          "description": "The investors of Mojocare, which has raised about $23 million, have uncovered \"financial irregularities\" at the startup, they say.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/06/GettyImages-82657063.jpg?resize=1200,900",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

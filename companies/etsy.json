@@ -21,6 +21,24 @@
           "siteName": "Human Resources Director"
         }
       ]
+    },
+    {
+      "id": "etsy-2023-12-13",
+      "date": "2023-12-13",
+      "headcount": 225,
+      "percent": 11,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:595209861c58a868ec56",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2023/12/13/etsy-laying-off-11percent-of-staff-citing-competitive-environment.html/",
+          "title": "Etsy stock falls after company lays off 11% of its staff, citing ‘very challenging’ environment",
+          "description": "Etsy is laying off 11% of its workforce and restructuring its business amid a \"very challenging\" macro and competitive environment.",
+          "image": "https://image.cnbcfm.com/api/v1/image/106414570-1582841231596img_9307.jpg?v=1694685999&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
     }
   ]
 }

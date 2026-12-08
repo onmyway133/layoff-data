@@ -1,0 +1,24 @@
+{
+  "name": "CD Projekt Red",
+  "industry": "Games",
+  "events": [
+    {
+      "id": "cd-projekt-red-2023-07-26",
+      "date": "2023-07-26",
+      "headcount": 100,
+      "percent": 9,
+      "country": "Poland",
+      "reason": "restructuring",
+      "externalId": "curated:764c4e90e03130f63549",
+      "sources": [
+        {
+          "url": "https://gamedeveloper.com/business/cd-projekt-red-laying-off-100-workers-after-becoming-overstaffed-",
+          "title": "CD Projekt Red laying off 100 workers after becoming \"overstaffed\"",
+          "description": "The Witcher and Cyberpunk developer wants to become \"more agile and more effective.\"",
+          "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt30a6eb5b5d014aeb/650f05dac6498bb0f5fe4dc9/Witcher_Header.png?disable=upscale&width=1200&height=630&fit=crop",
+          "siteName": "Game Developer"
+        }
+      ]
+    }
+  ]
+}

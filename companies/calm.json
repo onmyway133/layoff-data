@@ -1,0 +1,24 @@
+{
+  "name": "Calm",
+  "industry": "Consumer apps",
+  "events": [
+    {
+      "id": "calm-2022-08-12",
+      "date": "2022-08-12",
+      "headcount": 90,
+      "percent": 20,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:b11a01677bf2aafa3854",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2022/08/12/meditation-app-calm-reportedly-lays-off-20percent-of-employees.html",
+          "title": "Popular meditation app maker Calm reportedly lays off 20% of employees",
+          "description": "The popular meditation startup Calm, known for its wellness app, has reportedly laid off 20% of its staff",
+          "image": "https://image.cnbcfm.com/api/v1/image/107010052-1643813208811-gettyimages-1230537434-app-illustrations062.jpeg?v=1660310834&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
+    }
+  ]
+}

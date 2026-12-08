@@ -1,0 +1,24 @@
+{
+  "name": "Gopuff",
+  "industry": "E-commerce / delivery",
+  "events": [
+    {
+      "id": "gopuff-2022-07-12",
+      "date": "2022-07-12",
+      "headcount": 1500,
+      "percent": 10,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:e3ee9680db10d2d81ca3",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2022/07/12/gopuff-cuts-10percent-of-its-global-workforce-closes-76-us-warehouses.html",
+          "title": "Delivery startup Gopuff cuts 10% of its global workforce and closes 76 U.S. warehouses",
+          "description": "Gopuff is cutting 10% of its global workforce and closing down 76 U.S. warehouses as an effort to keep profitability in a deteriorating economic environment.",
+          "image": "https://image.cnbcfm.com/api/v1/image/106926082-1628780082898-Delivery_partner_2_4x6_horizontal.jpg?v=1635774805&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
+    }
+  ]
+}

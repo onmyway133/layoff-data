@@ -1,0 +1,24 @@
+{
+  "name": "Sony",
+  "industry": "Games",
+  "events": [
+    {
+      "id": "sony-2024-02-27",
+      "date": "2024-02-27",
+      "headcount": 900,
+      "percent": 8,
+      "country": "Japan",
+      "reason": "restructuring",
+      "externalId": "curated:0d7acc62245e00136ca5",
+      "sources": [
+        {
+          "url": "https://fortune.com/2024/02/27/sony-slashes-900-jobs-playstation/",
+          "title": "Sony cuts 900 jobs in its PlayStation division | Fortune",
+          "description": "VR-focused London Studio will be shuttered.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2024/02/GettyImages-1362839160-e1709047846166.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
+    }
+  ]
+}

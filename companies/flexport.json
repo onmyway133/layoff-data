@@ -1,0 +1,49 @@
+{
+  "name": "Flexport",
+  "industry": "Logistics software",
+  "events": [
+    {
+      "id": "flexport-2023-10-12",
+      "date": "2023-10-12",
+      "headcount": 600,
+      "percent": 20,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:7e43beb40eea0231416b",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/10/16/flexport-kicks-off-restructuring-with-layoffs/",
+          "title": "Flexport kicks off restructuring with layoffs | TechCrunch",
+          "description": "Flexport founder and CEO Ryan Petersen said 20% of the company's workers would be laid off as part of a restructuring.",
+          "image": "https://techcrunch.com/wp-content/uploads/2019/09/Flexport-Warehouse.png",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "id": "flexport-2023-01-11",
+      "date": "2023-01-11",
+      "headcount": 640,
+      "percent": 20,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:bc6fbee0bc21e1a379c5",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2023/01/11/flexport-to-lay-off-20percent-of-its-global-workforce.html",
+          "title": "Flexport to lay off 20% of its global workforce",
+          "description": "Flexport, the supply chain software startup, is laying off 20% of its workforce, roughly 640 employees, as trade volumes weaken in a global economic downturn.",
+          "image": "https://image.cnbcfm.com/api/v1/image/107060727-1652441877522-gettyimages-1240443785-MILKEN_CONFERENCE_2022.jpeg?v=1697147900&w=1920&h=1080",
+          "siteName": "CNBC"
+        },
+        {
+          "url": "https://siliconangle.com/2023/01/11/startups-flexport-carta-announce-layoffs/",
+          "title": "Startups Flexport and Carta announce layoffs - SiliconANGLE",
+          "description": "Startups Flexport and Carta announce layoffs - SiliconANGLE",
+          "image": "https://images.siliconangle.com/blogs.dir/1/files/2023/01/flexport.png",
+          "siteName": "SiliconANGLE"
+        }
+      ]
+    }
+  ]
+}

@@ -68,6 +68,24 @@
           "siteName": "IT Pro"
         }
       ]
+    },
+    {
+      "id": "atlassian-2023-03-06",
+      "date": "2023-03-06",
+      "headcount": 500,
+      "percent": 5,
+      "country": "Australia",
+      "reason": "cost_cutting",
+      "externalId": "curated:4bdbd2dca27e8ad71b51",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/03/06/atlassian-cuts-5-of-its-workforce/",
+          "title": "Atlassian cuts 5% of its workforce | TechCrunch",
+          "description": "Atlassian today announced that it is cutting 5% of its global workforce -- or about 500 employees in an effort to focus on growth areas.",
+          "image": "https://techcrunch.com/wp-content/uploads/2018/04/gettyimages-500532386.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "name": "Zoom",
+  "industry": "Software",
+  "events": [
+    {
+      "id": "zoom-2023-02-07",
+      "date": "2023-02-07",
+      "headcount": 1300,
+      "percent": 15,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:7ef4616d80753f09ea22",
+      "sources": [
+        {
+          "url": "https://fortune.com/2023/02/07/zoom-layoffs-1300-jobs-cut-pandemic-hiring-spree/",
+          "title": "Zoom is the latest big tech company to announce major layoffs as it cuts 1,300 jobs after tripling workforce: 'We didn’t take as much time as we should have to thoroughly analyze our teams' | Fortune",
+          "description": "After gaining millions of users at the height of the pandemic, Zoom is now trying to reverse slowing growth by expanding its tools for business.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2023/02/GettyImages-1246346577.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
+    }
+  ]
+}

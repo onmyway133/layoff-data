@@ -35,6 +35,24 @@
           "siteName": "Engadget"
         }
       ]
+    },
+    {
+      "id": "patreon-2022-09-13",
+      "date": "2022-09-13",
+      "headcount": 80,
+      "percent": 17,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:e041cd41d7d911dff2bd",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/09/13/patreon-lays-off-17-of-staff-affecting-80-employees/",
+          "title": "Patreon lays off 17% of staff, affecting 80 employees | TechCrunch",
+          "description": "Just last week, Patreon also let go of five members of its security team. Conte wrote that those layoffs \"stemmed from a different set of reasons\" from the layoffs today.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232306726.jpg?resize=1200,801",
+          "siteName": "TechCrunch"
+        }
+      ]
     }
   ]
 }

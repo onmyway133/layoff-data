@@ -45,6 +45,23 @@
           "siteName": "TechCrunch"
         }
       ]
+    },
+    {
+      "id": "paypal-2024-06-18",
+      "date": "2024-06-18",
+      "headcount": 85,
+      "country": "Ireland",
+      "reason": "cost_cutting",
+      "externalId": "curated:2c89b15df5ceb9ee39dc",
+      "sources": [
+        {
+          "url": "https://www.irishexaminer.com/business/companies/arid-41418832.html",
+          "title": "PayPal to cut up to 85 Irish jobs in second round of layoffs this year",
+          "description": "Latest layoffs are in addition to the more than 200 jobs put at risk earlier this year",
+          "image": "https://www.irishexaminer.com/cms_media/module_img/8334/4167001_9_org_GettyImages-1973309251_1_.jpg",
+          "siteName": "Irish Examiner"
+        }
+      ]
     }
   ]
 }

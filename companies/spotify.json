@@ -30,6 +30,24 @@
       ]
     },
     {
+      "id": "spotify-2023-06-05",
+      "date": "2023-06-05",
+      "headcount": 200,
+      "percent": 2,
+      "country": "Sweden",
+      "reason": "restructuring",
+      "externalId": "curated:7ea1f661c021778d18d7",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/06/05/spotify-will-cut-200-jobs-in-its-podcast-unit/",
+          "title": "Spotify will cut 200 jobs in its podcast unit | TechCrunch",
+          "description": "Spotify plans to conduct another round of layoffs. The job cuts will affect the podcast division as part of a corporate reorganization.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/07/Spotify-e1659011282211.jpg?resize=1200,675",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
       "id": "c98d1653-28cc-4f40-a235-476dbe2130ee",
       "date": "2023-01-23",
       "headcount": 600,

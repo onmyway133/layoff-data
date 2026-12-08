@@ -34,6 +34,40 @@
           "siteName": "San Diego Union-Tribune"
         }
       ]
+    },
+    {
+      "id": "qualcomm-2024-09-19",
+      "date": "2024-09-19",
+      "headcount": 226,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:04170e6171ab2f717083",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/09/19/chipmaker-qualcomm-lays-off-hundreds-of-workers-in-san-diego/",
+          "title": "Chipmaker Qualcomm lays off hundreds of workers in San Diego | TechCrunch",
+          "description": "This is the chipmaker's second round of layoffs over the past year, while the company recorded billions in revenue.",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/09/qualcomm-layoff-san-diego.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "id": "qualcomm-2023-10-12",
+      "date": "2023-10-12",
+      "headcount": 1258,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:a86f1c0cf76236b767d0",
+      "sources": [
+        {
+          "url": "https://fortune.com/2023/10/12/qualcomm-layoffs-california-cost-cutting-chips/",
+          "title": "Qualcomm to slash 1,260 jobs in California amid tumbling revenue and a slumping phone market in China | Fortune",
+          "description": "Chief Executive Officer Cristiano Amon is trying to drive Qualcomm’s products into new areas.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2023/10/GettyImages-1258942304-e1697143561860.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
     }
   ]
 }

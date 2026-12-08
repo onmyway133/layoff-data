@@ -1,0 +1,24 @@
+{
+  "name": "Toast",
+  "industry": "Software / fintech",
+  "events": [
+    {
+      "id": "toast-2024-02-15",
+      "date": "2024-02-15",
+      "headcount": 550,
+      "percent": 10,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:8016b2e214dd7cef5afd",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2024/02/15/toast-will-reduce-workforce-by-10percent-as-growth-slows.html",
+          "title": "Toast will lay off 10% of its workforce, about 550 employees, as growth slows",
+          "description": "Toast said it would lay off 550 employees, resulting in $45 million to $55 million charges, mostly in the first quarter.",
+          "image": "https://image.cnbcfm.com/api/v1/image/107374522-17080353122021-09-22t171605z_325597920_rc24vp9fymsa_rtrmadp_0_toast-ipo.jpeg?v=1768916258&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
+    }
+  ]
+}

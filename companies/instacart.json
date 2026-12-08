@@ -1,0 +1,24 @@
+{
+  "name": "Instacart",
+  "industry": "E-commerce / grocery delivery",
+  "events": [
+    {
+      "id": "instacart-2024-02-13",
+      "date": "2024-02-13",
+      "headcount": 250,
+      "percent": 7,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:dc56e315db40b81a7c9b",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/02/13/instacart-lays-off-250-employees-or-7-of-its-workforce-to-reshape-company/",
+          "title": "Instacart lays off 250 employees, or 7% of its workforce, to 'reshape' company | TechCrunch",
+          "description": "Instacart announced today that it's laying off around 250 employees, or roughly 7% of the company's global workforce.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/09/instacart-logo.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

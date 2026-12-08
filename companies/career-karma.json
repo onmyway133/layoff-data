@@ -1,0 +1,23 @@
+{
+  "name": "Career Karma",
+  "industry": "Education technology",
+  "events": [
+    {
+      "id": "career-karma-2022-07-28",
+      "date": "2022-07-28",
+      "headcount": 60,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:8f17bdfde1d2645aad88",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/07/28/career-karma-conducts-layoffs-as-tech-jobs-face-a-massive-stress-test",
+          "title": "Career Karma conducts layoffs as tech jobs face stress test",
+          "description": "Learning navigation platform Career Karma has laid off 60 people across its United States and global teams. A third of staff was let go.",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/08/GettyImages-173504445-1.jpg?resize=1200,880",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}
