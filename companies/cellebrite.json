@@ -1,0 +1,31 @@
+{
+  "name": "Cellebrite",
+  "industry": "Digital forensics software",
+  "events": [
+    {
+      "id": "cellebrite-2026-11-16",
+      "date": "2026-11-16",
+      "headcount": 85,
+      "percent": 7,
+      "country": "Israel",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:ae216943ab64a6160b08",
+      "sources": [
+        {
+          "url": "https://www.hrkatha.com/news/cellebrite-cuts-85-jobs-is-india-team-impacted/",
+          "title": "Cellebrite cuts 85 jobs. Is India team impacted?",
+          "description": "Digital intelligence firm trims 7% of its global workforce to free up resources for AI and software development, while maintaining strong revenue growth",
+          "image": "https://www.hrkatha.com/wp-content/uploads/2026/11/Agilisium-1.png",
+          "siteName": "HR Katha"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/c7953589s",
+          "title": "Cellebrite to lay off dozens of employees amid management shake-up | CTech",
+          "description": "The Nasdaq-listed Israeli cyber intelligence company employs approximately 1,200 people worldwide and is reorganizing its operations following a series of executive changes and a broader strategic shift.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/08/13/H1B9jXiUGl/H1B9jXiUGl_0_0_840_473_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    }
+  ]
+}

@@ -26,6 +26,36 @@
           "siteName": "MarketScreener"
         }
       ]
+    },
+    {
+      "id": "tripadvisor-2025-11-06",
+      "date": "2025-11-06",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:60b572ca8ebe6aee1359",
+      "sources": [
+        {
+          "url": "https://skift.com/2025/11/05/layoffs-hit-20-of-tripadvisor-viator-and-administrative-staff-scoop/",
+          "title": "Layoffs Hit 20% of Tripadvisor, Viator and Administrative Staff: Scoop",
+          "description": "Tripadvisor layoffs impacted a combined 20% of staff at the Tripadvisor brand, Viator experiences, and other staff functions.",
+          "image": "https://skift.com/wp-content/uploads/2025/11/Matt-Goldberg.jpg?resize=1024,683",
+          "siteName": "Skift"
+        },
+        {
+          "url": "https://skift.com/2025/11/06/tripadvisor-pivots-to-experiences-led-strategy-unifies-team/",
+          "title": "Tripadvisor Pivots to 'Experiences-Led' Strategy, Unifies Team",
+          "description": "Tripadvisor announced it is resetting its operating model to \"an experiences-led growth strategy.\"",
+          "image": "https://skift.com/wp-content/uploads/2025/11/viator-tour-colosseum.jpg?resize=1024,683",
+          "siteName": "Skift"
+        },
+        {
+          "url": "https://www.peoplematters.in/news/strategic-hr/tripadvisor-announces-layoffs-amid-operational-merger-with-viator-47069",
+          "title": "Tripadvisor announces layoffs amid operational merger with Viator",
+          "description": "Travel platform realigns operations, merging key divisions and cutting roles as part of strategic overhaul.",
+          "image": "https://asset.peoplematters.in/images/2d31efc6-9cb2-41f1-b185-f993a31469b2.jpg",
+          "siteName": "People Matters"
+        }
+      ]
     }
   ]
 }

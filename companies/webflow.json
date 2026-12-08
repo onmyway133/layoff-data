@@ -1,0 +1,29 @@
+{
+  "name": "Webflow",
+  "industry": "Website-building software (SaaS)",
+  "events": [
+    {
+      "id": "webflow-2026-05-27",
+      "date": "2026-05-27",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:e7346519ebd330ec82fb",
+      "sources": [
+        {
+          "url": "https://www.ibtimes.co.uk/webflow-layoffs-ai-transition-1799370",
+          "title": "Sudden Lockout, No Warning: Webflow Worker on Foreign Work Permit Asks CEO, 'Do I Still Have a Job?'",
+          "description": "Webflow's AI shift prompts layoffs and controversy over notification methods. CEO Linda Tong addresses the impact, echoing industry trends at Amazon and Meta.",
+          "image": "https://d.ibtimes.co.uk/en/full/1809744/laid-off-employee-voiced-frustration-over-being-locked-out.png",
+          "siteName": "International Business Times UK"
+        },
+        {
+          "url": "https://americanbazaaronline.com/2026/05/29/webflow-layoffs-employee-says-laptop-access-was-cut-481804/",
+          "title": "Webflow layoffs: Employee says laptop access was cut before notification",
+          "description": "Webflow layoffs trigger backlash after employee loses laptop access before notification, highlighting concerns over AI-driven restructuring.",
+          "image": "https://americanbazaaronline.com/wp-content/uploads/2026/05/Webflow.png",
+          "siteName": "The American Bazaar"
+        }
+      ]
+    }
+  ]
+}

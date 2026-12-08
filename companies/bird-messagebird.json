@@ -5,6 +5,30 @@
   "icon": "bird-messagebird.png",
   "events": [
     {
+      "id": "bird-messagebird-2026-05-11",
+      "date": "2026-05-11",
+      "percent": 20,
+      "country": "Netherlands",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:c531d61e20cf075cac40",
+      "sources": [
+        {
+          "url": "https://www.bright.nl/nieuws/2087918/nederlands-techbedrijf-vervangt-mensen-door-ai-en-ontslaat-20-personeel.html",
+          "title": "Nederlands techbedrijf vervangt mensen door AI en ontslaat 20% personeel",
+          "description": "Het Nederlandse techbedrijf Bird schrapt opnieuw banen. Dit keer verdwijnt 20 procent van het Europese personeel. Opvallend: ceo Robert Vis noemt AI expliciet als een van de redenen voor de ontslagronde.",
+          "image": "https://webp.br.cdn.pxr.nl/news/2026/05/11/1b8dbd257ab7ff3efb80cdcf23e5f0c40934be70.jpg?width=1200",
+          "siteName": "bright.nl"
+        },
+        {
+          "url": "https://brusselssignal.eu/2026/05/dutch-unicorn-bird-slashes-european-workforce-as-ceo-decries-burden-for-tech-companies-in-eu/",
+          "title": "Dutch unicorn Bird slashes European workforce as CEO decries burden for tech companies in EU",
+          "description": "Dutch communications platform Bird is cutting around 20 per cent of its global headcount. The bulk of the reductions in Europe, as founder and CEO Robert Vis openly blames the growing regulatory and…",
+          "image": "https://brusselssignal.eu/content/uploads/2026/05/cropped-WhatsApp-Image-2026-05-12-at-14.38.19-3.jpeg",
+          "siteName": "Brussels Signal"
+        }
+      ]
+    },
+    {
       "id": "51585f0f-a50c-4774-b16e-6d975be1008d",
       "date": "2025-02-10",
       "headcount": 120,
