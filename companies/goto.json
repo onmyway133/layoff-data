@@ -1,0 +1,31 @@
+{
+  "name": "GoTo",
+  "industry": "Internet / e-commerce",
+  "events": [
+    {
+      "id": "goto-2022-11-17",
+      "date": "2022-11-17",
+      "headcount": 1300,
+      "percent": 12,
+      "country": "Indonesia",
+      "reason": "cost_cutting",
+      "externalId": "curated:a84b87f540cfe2bbc70f",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/11/17/goto-cuts-1300-jobs-as-it-anticipates-uncertainties-to-linger-for-long/",
+          "title": "GoTo cuts 1,300 jobs as it anticipates 'uncertainties' to linger for long | TechCrunch",
+          "description": "GoTo Group is cutting 1,300 jobs, or 12% of its workforce, it informed staff early Friday, as Indonesia’s largest internet company attempts to trim costs and improve finances.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/11/a6b95651-21bf-484e-ba3c-1dd862325746.jpg",
+          "siteName": "TechCrunch"
+        },
+        {
+          "url": "https://www.verdict.co.uk/15-tech-firms-that-announced-layoffs-in-november/",
+          "title": "15 tech firms that suffered through mass-layoffs in November",
+          "description": "Several tech companies announced mass-layoffs in November, leaving tens of thousands of skilled workers without a job.",
+          "image": "https://www.verdict.co.uk/wp-content/uploads/2022/12/shutterstock_1974031754-scaled.jpg",
+          "siteName": "Verdict"
+        }
+      ]
+    }
+  ]
+}

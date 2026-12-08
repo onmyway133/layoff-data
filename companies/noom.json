@@ -1,0 +1,24 @@
+{
+  "name": "Noom",
+  "industry": "Consumer health app / software",
+  "events": [
+    {
+      "id": "noom-2022-10-11",
+      "date": "2022-10-11",
+      "headcount": 500,
+      "percent": 10,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:969cc26435b339c8b007",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/10/11/noom-tech-layoffs-diet-app/",
+          "title": "Noom lays off more employees amid CFO departure | TechCrunch",
+          "description": "Noom, a diet and weight loss company, has cut staff for the second time in a matter of months. The layoffs impact the company's coaches.",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/05/GettyImages-1180634612.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Talkdesk",
+  "industry": "Software",
+  "events": [
+    {
+      "id": "talkdesk-2023-09-26",
+      "date": "2023-09-26",
+      "headcount": 140,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:9f4aa3a73527faa6dbb3",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/09/26/talkdesk-conducts-third-round-of-layoffs-in-less-than-14-months/",
+          "title": "Talkdesk conducts third round of layoffs in less than 14 months | TechCrunch",
+          "description": "Talkdesk raised $230 million in Series D funding in August 2021 that more than tripled its valuation to $10 billion.",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/02/GettyImages-1188673335.jpg?resize=1200,776",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

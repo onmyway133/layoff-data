@@ -1,0 +1,24 @@
+{
+  "name": "iRobot",
+  "industry": "Consumer hardware / robotics",
+  "events": [
+    {
+      "id": "irobot-2024-11-05",
+      "date": "2024-11-05",
+      "headcount": 105,
+      "percent": 16,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:94d2656ed55ecaabe913",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/11/06/irobot-lays-off-another-105-employees",
+          "title": "iRobot lays off another 105 employees | TechCrunch",
+          "description": "Roomba maker iRobot is laying off 105 employees, about 16% of the company’s workforce, as part of its “operational restructuring plan.”",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/11/irobot-logo.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Bolt",
+  "industry": "Fintech",
+  "events": [
+    {
+      "id": "bolt-2022-05-25",
+      "date": "2022-05-25",
+      "headcount": 250,
+      "percent": 33,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:831b088553041f705ea7",
+      "sources": [
+        {
+          "url": "https://fortune.com/2022/05/26/bolt-layoffs-employees-vent-frustrations-startup-axes-jobs/",
+          "title": "'We got shafted': Bolt employees vent frustrations after $11 billion tech startup axes jobs | Fortune",
+          "description": "The checkout payments startup is shedding around a third of its workforce as tech ventures face an increasingly brutal market",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2022/05/Ryan-Breslow-e1653564140256.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
+    }
+  ]
+}

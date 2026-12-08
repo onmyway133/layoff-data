@@ -17,6 +17,31 @@
           "url": "https://finance.yahoo.com/news/crypto-exchange-gemini-plans-lay-143815570.html"
         }
       ]
+    },
+    {
+      "id": "gemini-2022-07-18",
+      "date": "2022-07-18",
+      "headcount": 68,
+      "percent": 7,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:54e629319d504da9fa15",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/07/18/crypto-exchange-gemini-executes-second-round-of-layoffs-less-than-two-months-after-axing-10-of-staff",
+          "title": "Crypto exchange Gemini executes second round of layoffs less than two months after axing 10% of staff | TechCrunch",
+          "description": "Just seven weeks after crypto exchange Gemini cut approximately 10% of its workforce due to “turbulent market conditions,” the startup has made a second",
+          "image": "https://techcrunch.com/wp-content/uploads/2015/05/winklevoss-brothers9.jpg",
+          "siteName": "TechCrunch"
+        },
+        {
+          "url": "https://fortune.com/2022/07/20/winklevoss-twins-gemini-layoffs-second-round-crypto-winter/",
+          "title": "Crypto winter continues at Gemini as another round of layoffs hits Winklevoss crypto exchange | Fortune",
+          "description": "The company has reportedly laid off as much as another 7% of its workforce, roughly 68 people. That comes on the heels of a 10% staff reduction in early June.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2022/07/GettyImages-104712944.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
     }
   ]
 }

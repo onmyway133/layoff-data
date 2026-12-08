@@ -1,0 +1,24 @@
+{
+  "name": "Mozilla",
+  "industry": "Software / internet",
+  "events": [
+    {
+      "id": "mozilla-2024-02-13",
+      "date": "2024-02-13",
+      "headcount": 60,
+      "percent": 5,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:42458ec23547df3d4325",
+      "sources": [
+        {
+          "url": "https://engadget.com/mozilla-is-laying-off-around-60-workers-210313813.html",
+          "title": "Mozilla is laying off around 60 workers - Engadget",
+          "description": "Mozilla is the latest notable tech company to lay off staff. It's letting go around 60 workers and prioritizing projects such as Firefox and AI recommendations.",
+          "image": "https://www.engadget.com/engadget/mozilla-is-laying-off-around-60-workers-210313813/21690370-c506-11ee-bba9-f674308144ec.jpg",
+          "siteName": "Engadget"
+        }
+      ]
+    }
+  ]
+}

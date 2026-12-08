@@ -6,6 +6,23 @@
   "icon": "x-twitter.png",
   "events": [
     {
+      "id": "x-twitter-2023-02-26",
+      "date": "2023-02-26",
+      "headcount": 200,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:b59543c724bf029efc03",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/02/26/more-layoffs-at-twitter-and-loyalist-esther-crawford-isnt-spared",
+          "title": "More layoffs at Twitter, and loyalist Esther Crawford isn't spared | TechCrunch",
+          "description": "\"This will go down as one of the most extreme layoff in entire corporate history\"",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/11/twitter-melting.jpg?resize=1200,645",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
       "id": "4342f1f9-5d01-462c-b89b-ca7614021334",
       "date": "2022-11-04",
       "headcount": 3700,

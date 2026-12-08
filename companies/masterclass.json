@@ -1,0 +1,24 @@
+{
+  "name": "MasterClass",
+  "industry": "Online education",
+  "events": [
+    {
+      "id": "masterclass-2022-06-22",
+      "date": "2022-06-22",
+      "headcount": 120,
+      "percent": 20,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:f80d3a9d83f3e899348a",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/06/24/startups-keep-laying-off-swaths-of-employees-as-the-downturn-continues",
+          "title": "Startups keep laying off swaths of employees as the downturn continues | TechCrunch",
+          "description": "It’s nearly been two months since we started this accidental weekly column about layoffs happening within startups. Workforce reductions have impacted",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-1338889969.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

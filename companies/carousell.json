@@ -1,0 +1,23 @@
+{
+  "name": "Carousell",
+  "industry": "E-commerce",
+  "events": [
+    {
+      "id": "carousell-2024-12-06",
+      "date": "2024-12-06",
+      "headcount": 76,
+      "country": "Singapore",
+      "reason": "cost_cutting",
+      "externalId": "curated:501204422c5d5d8f50b0",
+      "sources": [
+        {
+          "url": "https://dealstreetasia.com/stories/carousell-lays-off-staff-422485",
+          "title": "Singapore classifieds unicorn Carousell lays off 76 workers",
+          "description": "For the year ended Dec. 31 2023, the company’s top expense was employee benefits.",
+          "image": "https://cdn.dealstreetasia.com/uploads/2021/09/carousell-cofounders.jpg?fit=979,550",
+          "siteName": "DealStreetAsia"
+        }
+      ]
+    }
+  ]
+}

@@ -18,6 +18,24 @@
           "siteName": "Restaurant Dive"
         }
       ]
+    },
+    {
+      "id": "grubhub-2023-06-12",
+      "date": "2023-06-12",
+      "headcount": 400,
+      "percent": 15,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:9930c047ae3500ef3dd5",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2023/06/12/grubhub-layoffs-400-employees-or-15percent-of-corporate-workforce.html",
+          "title": "Grubhub lays off 15% of corporate workforce, or about 400 employees",
+          "description": "Food delivery company Grubhub said it would lay off 15% of its corporate workforce, or 400 employees, citing a need to maintain competitiveness.",
+          "image": "https://image.cnbcfm.com/api/v1/image/107048791-1650445478778-gettyimages-1240082342-RAFAPRESS_18042022-0250.jpeg?v=1686586105&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
     }
   ]
 }

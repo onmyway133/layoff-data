@@ -20,6 +20,23 @@
           "siteName": "TechCrunch"
         }
       ]
+    },
+    {
+      "id": "apple-2024-04-04",
+      "date": "2024-04-04",
+      "headcount": 614,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:8da96d5f0b3ec3409279",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2024/04/04/apple-lays-off-over-600-employees-after-shuttering-car-project.html",
+          "title": "Apple lays off over 600 California employees after shuttering car project",
+          "description": "The job cuts at Apple mark the first significant round of layoffs since before the pandemic.",
+          "image": "https://image.cnbcfm.com/api/v1/image/107299401-1694540616591-gettyimages-1660372249-APPLE_UNVEILING.jpeg?v=1712280482&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
     }
   ]
 }

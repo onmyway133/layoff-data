@@ -1,0 +1,24 @@
+{
+  "name": "Luminar",
+  "industry": "Lidar / automotive sensors",
+  "events": [
+    {
+      "id": "luminar-2024-05-03",
+      "date": "2024-05-03",
+      "headcount": 140,
+      "percent": 20,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:4d3c0371f279ba04e820",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/05/03/luminar-layoffs-reduction-restructuring-lidar/",
+          "title": "Luminar cuts 20% of staff and outsources lidar production | TechCrunch",
+          "description": "Luminar is slashing its workforce by 20% and will lean harder on its contract manufacturing partner as part of a restructuring.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/04/Screenshot-2023-04-18-at-11.23.28-AM.png",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

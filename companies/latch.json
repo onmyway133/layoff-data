@@ -1,0 +1,24 @@
+{
+  "name": "Latch",
+  "industry": "Proptech / smart access hardware",
+  "events": [
+    {
+      "id": "latch-2022-05-20",
+      "date": "2022-05-20",
+      "headcount": 130,
+      "percent": 28,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:83d7c61e029f84418e6b",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/05/23/proptech-latch-conducts-two-consecutive-weeks-of-layoffs/",
+          "title": "Latch, a proptech meets SaaS play, conducts two consecutive weeks of layoffs | TechCrunch",
+          "description": "Latch, a proptech smart lock company that raised $152 million in known private capital before debuting on the stock market through a SPAC last year, is",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/03/keys-red-lock-key.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

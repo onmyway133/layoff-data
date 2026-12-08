@@ -1,0 +1,48 @@
+{
+  "name": "Meesho",
+  "industry": "E-commerce",
+  "events": [
+    {
+      "id": "meesho-2023-05-04",
+      "date": "2023-05-04",
+      "headcount": 251,
+      "percent": 15,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:63ae5b72afef974cbf03",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/05/04/india-meesho-cuts-251-jobs/",
+          "title": "India's Meesho cuts 251 jobs to 'accelerate timeline to profitability' | TechCrunch",
+          "description": "This is the second round of job cuts at Meesho, which eliminated about 150 roles a year ago.",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/09/meesho-founders.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "id": "meesho-2022-04-12",
+      "date": "2022-04-12",
+      "headcount": 150,
+      "country": "India",
+      "reason": "restructuring",
+      "externalId": "curated:6bec27329fb8bf660fdc",
+      "sources": [
+        {
+          "url": "https://www.businesstoday.in/technology/story/popular-e-commerce-platform-meesho-lays-off-150-employees-in-india-329583-2022-04-12",
+          "title": "Popular e commerce platform Meesho lays off 150 employees in India - BusinessToday",
+          "description": "As a part of the company restructure, a Meesho spokesperson confirmed that the number of impacted employees is around 150. Read all about it.",
+          "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202204/meesho-original.jpg",
+          "siteName": "Business Today"
+        },
+        {
+          "url": "https://entrackr.com/2022/04/meesho-lays-off-over-150-employees-from-grocery-biz/",
+          "title": "Meesho lays off over 150 employees from grocery biz",
+          "description": "Social commerce platform Meesho has laid off around 150 people primarily from its grocery division Superstore (Farmiso)",
+          "image": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/post_attachments/wp-content/uploads/2022/04/unnamed-6.jpg",
+          "siteName": "Entrackr"
+        }
+      ]
+    }
+  ]
+}

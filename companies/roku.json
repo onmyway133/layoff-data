@@ -1,0 +1,42 @@
+{
+  "name": "Roku",
+  "industry": "Streaming hardware/software",
+  "events": [
+    {
+      "id": "roku-2023-09-06",
+      "date": "2023-09-06",
+      "headcount": 300,
+      "percent": 10,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:11820af9511cea9e499f",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/09/06/roku-cuts-10-of-its-workforce-impacting-300-people",
+          "title": "Roku cuts 10% of its workforce, impacting more than 300 people | TechCrunch",
+          "description": "Roku announced in an SEC filing that it plans to lay off approximately 10% of its workforce — it represents more than 300 employees.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/04/roku-logo.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "id": "roku-2023-03-30",
+      "date": "2023-03-30",
+      "headcount": 200,
+      "percent": 6,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:b679e68b1bd14d89130a",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/03/30/roku-announces-a-second-set-of-layoffs-impacting-200-employees-or-6-of-its-workforce/",
+          "title": "Roku announces a second set of layoffs impacting 200 employees, or 6% of its workforce | TechCrunch",
+          "description": "Roku is the latest tech company to announce a second round of layoffs just four months after laying off 200 employees in November 2022.",
+          "image": "https://techcrunch.com/wp-content/uploads/2016/09/roku_img_9564_remote.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

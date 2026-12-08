@@ -1,0 +1,24 @@
+{
+  "name": "Udaan",
+  "industry": "E-commerce",
+  "events": [
+    {
+      "id": "udaan-2023-12-18",
+      "date": "2023-12-18",
+      "headcount": 150,
+      "percent": 10,
+      "country": "India",
+      "reason": "restructuring",
+      "externalId": "curated:606baa34017a937479ed",
+      "sources": [
+        {
+          "url": "https://www.businesstoday.in/entrepreneurship/story/udaan-lays-off-150-employees-days-after-securing-340-mn-report-409837-2023-12-18",
+          "title": "Udaan lays off 150 employees days after securing $340 mn: Report - BusinessToday",
+          "description": "Udaan’s layoffs come because of a fundamental shift in the way it operates. The number of laid-off employees could amount to a figure higher than 150 also.",
+          "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202312/udaan_1-sixteen_nine.jpg",
+          "siteName": "Business Today"
+        }
+      ]
+    }
+  ]
+}

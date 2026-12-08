@@ -1,0 +1,31 @@
+{
+  "name": "TuSimple",
+  "industry": "Autonomous trucking technology",
+  "events": [
+    {
+      "id": "tusimple-2022-12-21",
+      "date": "2022-12-21",
+      "headcount": 350,
+      "percent": 25,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:6857f8fe25450811bcc3",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/12/21/self-driving-truck-company-tusimple-to-lay-off-25-of-workforce",
+          "title": "Self-driving truck company TuSimple to lay off 25% of workforce | TechCrunch",
+          "description": "Autonomous trucking company TuSimple will lay off 25% of staff, or 350 workers, as part of a broader restructuring plan.",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/07/TuSimple_Truck_6.jpg?resize=1200,633",
+          "siteName": "TechCrunch"
+        },
+        {
+          "url": "https://www.freightwaves.com/news/tusimple-lays-off-350-employees-as-its-fortunes-worsen",
+          "title": "TuSimple lays off 350 employees as its fortunes worsen",
+          "description": "TuSimple cut 25% of its workforce that grew too fast following the company’s public debut in 2021.",
+          "image": "https://www.freightwaves.com/wp-content/uploads/2022/12/21/103122-TuSimple-aerial.jpg?width=739&height=434",
+          "siteName": "FreightWaves"
+        }
+      ]
+    }
+  ]
+}

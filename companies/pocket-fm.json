@@ -21,6 +21,23 @@
           "siteName": "ThePeoplesBoard"
         }
       ]
+    },
+    {
+      "id": "pocket-fm-2024-07-27",
+      "date": "2024-07-27",
+      "headcount": 200,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:ef2b9aa2bbabcb49bb0e",
+      "sources": [
+        {
+          "url": "https://www.outlookbusiness.com/news/pocket-fm-lays-off-200-writers-based-in-united-states",
+          "title": "Pocket FM Lays off 200 Writers Based in United States – Outlook Business",
+          "description": "The company had parted ways with the some of the writers for the U.S. based audio series to ensures that the resources are effectively streamlined to match the demands and upcoming projects of the company.",
+          "image": "https://media.assettype.com/outlookbusiness/2024-07/acffc19a-65b4-4a72-8022-879c705725b6/O?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+          "siteName": "Outlook Business"
+        }
+      ]
     }
   ]
 }

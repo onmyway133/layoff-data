@@ -18,6 +18,23 @@
           "siteName": "TechCrunch"
         }
       ]
+    },
+    {
+      "id": "netflix-2022-05-17",
+      "date": "2022-05-17",
+      "headcount": 150,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:1153c0f7ffeb5c5d331f",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/05/17/netflix-lays-off-150-staffers-citing-slowing-revenue-growth",
+          "title": "Netflix lays off 150 staffers, citing slowing revenue growth | TechCrunch",
+          "description": "Netflix confirmed it's laid off approximately 150 primarily U.S.-based staffers as it works to rein in costs as its top-line growth has slowed down. A",
+          "image": "https://techcrunch.com/wp-content/uploads/2020/09/netflix-glitch5.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
     }
   ]
 }

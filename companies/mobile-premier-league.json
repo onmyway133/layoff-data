@@ -19,6 +19,24 @@
           "siteName": "The Times of India"
         }
       ]
+    },
+    {
+      "id": "mobile-premier-league-2023-08-08",
+      "date": "2023-08-08",
+      "headcount": 350,
+      "percent": 50,
+      "country": "India",
+      "reason": "market_downturn",
+      "externalId": "curated:b1d550049bd8f026a39c",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/08/08/mpl-layoffs/",
+          "title": "Peak XV-backed gaming startup MPL cuts workforce by 50% amid taxation changes | TechCrunch",
+          "description": "India's popular online gaming and fantasy sports startup Mobile Premier League has reduced its staff by approximately 50%.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/08/mpl.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
     }
   ]
 }

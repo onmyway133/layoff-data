@@ -17,6 +17,24 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/chime-cut-10-total-workforce-143115394.html"
         }
       ]
+    },
+    {
+      "id": "chime-2022-11-04",
+      "date": "2022-11-04",
+      "headcount": 160,
+      "percent": 12,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:92d66be31138cf12cbb7",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/amp/2022/11/09/tech-layoffs-2022.html",
+          "title": "Here's a rundown of tech companies that have announced layoffs in 2022",
+          "description": "Meta cut 11,000 jobs Wednesday in the biggest tech layoff of 2022. It's not alone.",
+          "image": "https://image.cnbcfm.com/api/v1/image/107095067-1658957443123-gettyimages-1176377340-AFP_1LI48B.jpeg?v=1713558378",
+          "siteName": "CNBC"
+        }
+      ]
     }
   ]
 }

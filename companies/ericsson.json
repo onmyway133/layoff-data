@@ -20,6 +20,23 @@
       ]
     },
     {
+      "id": "ericsson-2024-03-25",
+      "date": "2024-03-25",
+      "headcount": 1200,
+      "country": "Sweden",
+      "reason": "cost_cutting",
+      "externalId": "curated:a530a3c83b968f006cd7",
+      "sources": [
+        {
+          "url": "https://rte.ie/news/business/2024/0325/1439852-ericsson-to-cut-swedish-jobs/",
+          "title": "Ericsson cuts 1,200 jobs in Sweden in challenging market",
+          "description": "Swedish telecoms equipment giant Ericsson said today it was cutting 1,200 staff in Sweden, or 8.6% of its Swedish workforce, as it faces a \"challenging\" market for mobile networks.",
+          "image": "https://www.rte.ie/images/001bd1d1-1600.jpg",
+          "siteName": "RTE.ie"
+        }
+      ]
+    },
+    {
       "id": "0053d691-1958-487e-b46f-58eb51b26079",
       "date": "2023-02-24",
       "headcount": 8500,

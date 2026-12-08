@@ -24,6 +24,24 @@
       ]
     },
     {
+      "id": "peloton-2022-10-06",
+      "date": "2022-10-06",
+      "headcount": 500,
+      "percent": 12,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:8a71877cf2ec93526dd3",
+      "sources": [
+        {
+          "url": "https://www.engadget.com/peloton-layoffs-fourth-round-173007412.html",
+          "title": "Peloton is cutting another 500 jobs in its fourth round of layoffs this year - Engadget",
+          "description": "The company has more than halved its headcount in 2022.",
+          "image": "https://www.engadget.com/engadget/peloton-layoffs-fourth-round-173007412/f6f4ed90-88ce-11ec-8f47-aa4706bc84c4.jpg",
+          "siteName": "Engadget"
+        }
+      ]
+    },
+    {
       "id": "f9d38bfa-b88c-4873-83d6-80f52272ce22",
       "date": "2022-02-08",
       "headcount": 2800,

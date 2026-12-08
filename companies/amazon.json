@@ -143,6 +143,47 @@
       ]
     },
     {
+      "id": "amazon-2025-08-04",
+      "date": "2025-08-04",
+      "headcount": 110,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:c4d620a051af8d5ded55",
+      "sources": [
+        {
+          "url": "https://www.thestar.com.my/tech/tech-news/2025/08/05/amazon-overhauls-wondery-podcast-studio-cuts-110-jobs",
+          "title": "Amazon overhauls Wondery podcast studio, cuts 110 jobs",
+          "description": "(Reuters) -Amazon.com is restructuring the Wondery podcast studio by shifting its award-winning narrative podcasts such as \"Business Wars\" to Audible and consolidating creator-led shows into a new unit, according to a memo seen by Reuters.",
+          "image": "https://apicms.thestar.com.my/uploads/images/2025/08/05/3451359.jpg",
+          "siteName": "The Star"
+        },
+        {
+          "url": "https://www.nbcnews.com/business/business-news/amazon-lays-100-employees-wondery-unit-part-audio-business-restructuri-rcna222876",
+          "title": "Amazon lays off over 100 employees in Wondery unit as part of audio business restructuring",
+          "description": "Amazon acquired Wondery nearly five years ago as part of a push to expand its catalog of original audio content.",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2025-08/250804-wondery-app-logo-2020-ac-822p-f92176.jpg",
+          "siteName": "NBC News"
+        }
+      ]
+    },
+    {
+      "id": "amazon-2025-05-14",
+      "date": "2025-05-14",
+      "headcount": 100,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:08b9209a70c778b9454c",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2025/05/14/amazon-lays-off-about-100-employees-in-devices-and-services-unit.html",
+          "title": "Amazon lays off about 100 employees in devices and services unit",
+          "description": "Amazon is cutting jobs in its devices and services unit, which was previously hit with layoffs in 2022 and 2023.",
+          "image": "https://image.cnbcfm.com/api/v1/image/108107890-17405935162025-02-26t175625z_1468855485_rc2h2davv7ny_rtrmadp_0_amazon-com-alexa.jpeg?v=1747278045&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
+    },
+    {
       "id": "amazon-2023-11-17",
       "date": "2023-11-17",
       "country": "United States",

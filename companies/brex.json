@@ -1,0 +1,24 @@
+{
+  "name": "Brex",
+  "industry": "Fintech",
+  "events": [
+    {
+      "id": "brex-2022-10-11",
+      "date": "2022-10-11",
+      "headcount": 136,
+      "percent": 11,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:e88fbb320c6ad360481f",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/10/16/fintech-decacorn-brex/",
+          "title": "Even decacorns have their challenges | TechCrunch",
+          "description": "Despite a $12.3 billion valuation, fintech startup Brex resorts to layoffs as part of a company restructuring.",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/05/GettyImages-1264127380.jpg?resize=1200,840",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

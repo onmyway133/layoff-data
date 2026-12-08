@@ -15,6 +15,20 @@
           "url": "https://techpoint.africa/news/vendease-overhauls-compensation-strategy/"
         }
       ]
+    },
+    {
+      "id": "vendease-2024-09-30",
+      "date": "2024-09-30",
+      "headcount": 68,
+      "percent": 20,
+      "country": "Nigeria",
+      "reason": "restructuring",
+      "externalId": "curated:39a1583e9a52ad6a1c62",
+      "sources": [
+        {
+          "url": "https://techpoint.africa/2024/09/30/vendease-slashes-workforce/"
+        }
+      ]
     }
   ]
 }

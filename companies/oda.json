@@ -1,0 +1,23 @@
+{
+  "name": "Oda",
+  "industry": "E-commerce (online grocery)",
+  "events": [
+    {
+      "id": "oda-2024-06-05",
+      "date": "2024-06-05",
+      "headcount": 150,
+      "country": "Norway",
+      "reason": "restructuring",
+      "externalId": "curated:e5a1459a0fe2909e0133",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/06/05/softbank-backed-grocery-startup-oda-lays-off-150-resets-focus-on-norway-and-sweden/",
+          "title": "SoftBank-backed grocery startup Oda lays off 150, resets focus on Norway and Sweden | TechCrunch",
+          "description": "It’s not just instant-delivery startups that are struggling. Oda, the Norway-based online supermarket delivery startup, has confirmed layoffs of 150 jobs",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/06/Oda.jpg?w=1200",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

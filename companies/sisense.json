@@ -1,0 +1,24 @@
+{
+  "name": "Sisense",
+  "industry": "Software",
+  "events": [
+    {
+      "id": "sisense-2023-07-11",
+      "date": "2023-07-11",
+      "headcount": 100,
+      "percent": 15,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:554008e14f43bcc8091b",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/hyqikock2",
+          "title": "Software unicorn Sisense sacks 100 employees, 15% of workforce | CTech",
+          "description": "The current layoffs are another shock in a long series of negative developments at Sisense, beginning with the departure of senior executives last year and followed by relatively small-scale layoffs and a halt in recruitment",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2019/11/20/948736/948736_85_0_1031_580_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    }
+  ]
+}

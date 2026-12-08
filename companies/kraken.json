@@ -20,6 +20,24 @@
           "siteName": "Cointelegraph"
         }
       ]
+    },
+    {
+      "id": "kraken-2022-11-30",
+      "date": "2022-11-30",
+      "headcount": 1100,
+      "percent": 30,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:8ee9023a1dbf4fce4c9e",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/11/30/crypto-exchange-kraken-cuts-1100-jobs/",
+          "title": "Crypto exchange Kraken cuts 1,100 jobs | TechCrunch",
+          "description": "Layoffs have become commonplace in the technology market this year.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/11/kraken.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
     }
   ]
 }

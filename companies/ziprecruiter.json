@@ -1,0 +1,23 @@
+{
+  "name": "ZipRecruiter",
+  "industry": "Internet / HR tech",
+  "events": [
+    {
+      "id": "ziprecruiter-2025-09-16",
+      "date": "2025-09-16",
+      "headcount": 80,
+      "country": "Israel",
+      "reason": "cost_cutting",
+      "externalId": "curated:4c51f9e16a2c14b9eb2b",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/pwjukv20s",
+          "title": "ZipRecruiter shuts Israeli R&D center, laying off 80 employees | CTech",
+          "description": "The AI-driven recruitment firm faces rising costs amid challenging labor markets.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2018/05/29/820582/820582_0_0_1200_800_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
+    }
+  ]
+}

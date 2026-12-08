@@ -1,0 +1,24 @@
+{
+  "name": "ShareChat",
+  "industry": "Social media",
+  "events": [
+    {
+      "id": "sharechat-2023-01-15",
+      "date": "2023-01-15",
+      "headcount": 400,
+      "percent": 20,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:83371173bea8cd19e1db",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/01/15/sharechat-layoffs",
+          "title": "Google-backed ShareChat cuts 20% workforce to 'sustain through headwinds' | TechCrunch",
+          "description": "ShareChat, the Indian social media startup backed by Google, Twitter, Tiger Global and Temasek, has laid off 20% of its workforce.",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/02/GettyImages-1224020570.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

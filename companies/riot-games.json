@@ -1,0 +1,24 @@
+{
+  "name": "Riot Games",
+  "industry": "Games",
+  "events": [
+    {
+      "id": "riot-games-2024-01-22",
+      "date": "2024-01-22",
+      "headcount": 530,
+      "percent": 11,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:5a93fb33ae46c0ed1978",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/01/23/riot-games-cuts-530-jobs-shuts-down-publishing-arm-riot-forge",
+          "title": "Riot Games cuts 530 jobs, shuts down publishing arm Riot Forge | TechCrunch",
+          "description": "Riot Games is laying off about 530 employees, which represents 11% of its workforce, the Tencent-owned company announced on Monday. The League of Legends Riot Games is laying off about 530 employees, which represents 11% of its workforce.",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/01/riot-hq-street-view-2023.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

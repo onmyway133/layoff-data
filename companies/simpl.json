@@ -1,0 +1,23 @@
+{
+  "name": "Simpl",
+  "industry": "Fintech",
+  "events": [
+    {
+      "id": "simpl-2025-10-01",
+      "date": "2025-10-01",
+      "headcount": 80,
+      "country": "India",
+      "reason": "other",
+      "externalId": "curated:0c572b5afa41d725f6e0",
+      "sources": [
+        {
+          "url": "https://inc42.com/buzz/bnpl-startup-simpl-lays-off-80-employees-after-rbi-whiplash",
+          "title": "BNPL Startup Simpl Lays Off 80 Employees After RBI Whiplash",
+          "description": "In the wake of RBI clampdown, buy now pay later (BNPL) startup Simpl has laid off around 80 employees",
+          "image": "https://inc42.com/cdn-cgi/image/quality=75/https://asset.inc42.com/2025/09/games24x7-layoffs-social-.png",
+          "siteName": "Inc42 Media"
+        }
+      ]
+    }
+  ]
+}

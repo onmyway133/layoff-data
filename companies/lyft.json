@@ -21,6 +21,31 @@
           "siteName": "Business Today"
         }
       ]
+    },
+    {
+      "id": "lyft-2022-11-03",
+      "date": "2022-11-03",
+      "headcount": 683,
+      "percent": 13,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:ce878dc6eca07d74d04a",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/11/03/lyft-lays-off-13-of-workforce-as-it-tries-to-slash-operating-expenses",
+          "title": "Lyft lays off 13% of workforce as it tries to slash operating expenses | TechCrunch",
+          "description": "Lyft said Thursday it is laying off 13% of its ride-hailing workforce as it tries to reduce operating expenses.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/10/GettyImages-836662650.jpg",
+          "siteName": "TechCrunch"
+        },
+        {
+          "url": "https://www.cnbc.com/amp/2022/11/09/tech-layoffs-2022.html",
+          "title": "Here's a rundown of tech companies that have announced layoffs in 2022",
+          "description": "Meta cut 11,000 jobs Wednesday in the biggest tech layoff of 2022. It's not alone.",
+          "image": "https://image.cnbcfm.com/api/v1/image/107095067-1658957443123-gettyimages-1176377340-AFP_1LI48B.jpeg?v=1713558378",
+          "siteName": "CNBC"
+        }
+      ]
     }
   ]
 }

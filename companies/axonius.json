@@ -19,6 +19,24 @@
           "siteName": "ctech"
         }
       ]
+    },
+    {
+      "id": "axonius-2025-11-05",
+      "date": "2025-11-05",
+      "headcount": 100,
+      "percent": 10,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:0452341ce5ab317a52ee",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/sj0syry1wg",
+          "title": "Cyber unicorn Axonius cuts more than 10% of staff amid restructuring | CTech",
+          "description": "Roughly 100 employees laid off as the $2.6 billion company tightens operations.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2021/02/28/1062885/1062885_0_125_1200_676_0_large.jpg",
+          "siteName": "ctech"
+        }
+      ]
     }
   ]
 }

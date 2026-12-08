@@ -28,6 +28,24 @@
           "siteName": "TechCrunch"
         }
       ]
+    },
+    {
+      "id": "robinhood-2022-08-02",
+      "date": "2022-08-02",
+      "headcount": 780,
+      "percent": 23,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:8373b6a22c44c374fb21",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/robinhood-lays-off-23-percent-of-staff",
+          "title": "Robinhood slashes 23% of its workforce amid trading slump",
+          "description": "CEO Vlad Tenev says soaring inflation and cryptocurrency crash is discouraging customers from trading.",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2022/05/12/3c8ff52d-30eb-49dc-9535-8f65c8ad0659/thumbnail/1200x630/ab0258193e5b780679ceb7881e1dd0c6/download.jpg",
+          "siteName": "CBS News"
+        }
+      ]
     }
   ]
 }

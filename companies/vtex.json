@@ -1,0 +1,31 @@
+{
+  "name": "Vtex",
+  "industry": "E-commerce software",
+  "events": [
+    {
+      "id": "vtex-2022-05-26",
+      "date": "2022-05-26",
+      "headcount": 193,
+      "percent": 13,
+      "country": "Brazil",
+      "reason": "restructuring",
+      "externalId": "curated:9b0439abac4d7996b3a1",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/05/27/tech-layoffs-top-15k-employees-in-a-brutal-may/",
+          "title": "Tech layoffs top 15K in a brutal May",
+          "description": "Tech companies that enjoyed pandemic-related surges are facing a correction; factors include rising inflation, economic distress, war and shifting consumer taste.",
+          "image": "https://techcrunch.com/wp-content/uploads/2019/04/GettyImages-904272540.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        },
+        {
+          "url": "https://www.bloomberglinea.com/english/winter-has-arrived-in-the-south-latin-unicorns-vtex-and-bitso-make-layoffs/",
+          "title": "Winter Has Arrived in the South: LatAm Unicorns Vtex and Bitso Make Layoffs",
+          "description": "After Sequoia instructed founders to “do the cutting exercise” immediately, hundreds of tech company employees were laid off on Thursday alone",
+          "image": "https://www.bloomberglinea.com/resizer/v2/YPYUBZXFVRGTVOL7VV6QN5XGJY.png?auth=04ce8282dff4e19244aaad7297c7f0b6a9461ad56cd050b9fe93703bf90a130f&width=1200&height=630&quality=80&smart=true",
+          "siteName": "Bloomberg Línea"
+        }
+      ]
+    }
+  ]
+}

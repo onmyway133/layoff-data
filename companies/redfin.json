@@ -23,6 +23,24 @@
       ]
     },
     {
+      "id": "redfin-2023-04-13",
+      "date": "2023-04-13",
+      "headcount": 201,
+      "percent": 4,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:9b5e78eeb54ac62eab64",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/04/13/redfin-is-laying-off-more-workers-as-housing-downturn-persists/",
+          "title": "Redfin is laying off more workers as housing downturn persists | TechCrunch",
+          "description": "Redfin has laid off more workers, the third time since June that the real estate startup has reduced its workforce since June.",
+          "image": "https://techcrunch.com/wp-content/uploads/2014/12/redfin-yard-sign.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    },
+    {
       "id": "6355cea0-bb95-4e8c-a3b4-cc3c666536a0",
       "date": "2022-11-09",
       "headcount": 862,

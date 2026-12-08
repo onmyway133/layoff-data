@@ -110,6 +110,23 @@
       ]
     },
     {
+      "id": "salesforce-2024-07-15",
+      "date": "2024-07-15",
+      "headcount": 300,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:8c7ca057c48d79ecda60",
+      "sources": [
+        {
+          "url": "https://fortune.com/2024/07/15/salesforce-layoffs-job-cuts-hundreds/",
+          "title": "Salesforce slashes hundreds more jobs, rattling investors | Fortune",
+          "description": "Several other large tech companies announced major reductions this month.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2024/07/GettyImages-1787317826-e1721085467465.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
+    },
+    {
       "id": "d384ed89-528f-4240-87e7-2f044210646f",
       "date": "2023-01-04",
       "headcount": 8000,

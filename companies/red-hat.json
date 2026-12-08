@@ -1,0 +1,24 @@
+{
+  "name": "Red Hat",
+  "industry": "Software",
+  "events": [
+    {
+      "id": "red-hat-2023-04-24",
+      "date": "2023-04-24",
+      "headcount": 800,
+      "percent": 4,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:60da5bc1a01028d324b2",
+      "sources": [
+        {
+          "url": "https://www.theregister.com/2023/04/28/red_hat_layoffs_union/",
+          "title": "Red Hat layoffs prompt calls to unionize, CEO responds",
+          "description": "'Reject this capitalist logic' urges French legion within Linux slinger",
+          "image": "https://image.theregister.com/231303.jpg?imageId=231303&panox=0&panoy=0&panow=0&panoh=0&width=1200&height=683",
+          "siteName": "theregister"
+        }
+      ]
+    }
+  ]
+}

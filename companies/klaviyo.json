@@ -1,0 +1,24 @@
+{
+  "name": "Klaviyo",
+  "industry": "Software",
+  "events": [
+    {
+      "id": "klaviyo-2023-03-15",
+      "date": "2023-03-15",
+      "headcount": 140,
+      "percent": 10,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:9a54d509394ca3ae9eae",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/03/15/klaviyo-conducts-company-wide-layoffs",
+          "title": "Klaviyo conducts companywide layoffs | TechCrunch",
+          "description": "Klaviyo, an e-commerce marketing automation platform, has laid off 140 of its staff across all teams, joining the layoff wave.",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/11/GettyImages-1289189102.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

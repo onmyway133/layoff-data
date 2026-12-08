@@ -60,6 +60,24 @@
           "siteName": "ctech"
         }
       ]
+    },
+    {
+      "id": "ebay-2024-01-23",
+      "date": "2024-01-23",
+      "headcount": 1000,
+      "percent": 9,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:9dd4ab79e911f9e00251",
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/business/business-news/ebay-eliminate-1000-jobs-9-full-time-workforce-rcna135407",
+          "title": "EBay to eliminate about 1,000 jobs, or 9% of full-time workforce",
+          "description": "CEO Jamie Iannone told employees the company will “scale back the number of contracts we have within our alternate workforce over the coming months.”",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2024-01/240124-ebay-mb-0853-8300d6.jpg",
+          "siteName": "NBC News"
+        }
+      ]
     }
   ]
 }

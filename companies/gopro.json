@@ -18,6 +18,31 @@
           "siteName": "Business Insider"
         }
       ]
+    },
+    {
+      "id": "gopro-2024-08-19",
+      "date": "2024-08-19",
+      "headcount": 139,
+      "percent": 15,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:f28e62b1a4412f35e1a8",
+      "sources": [
+        {
+          "url": "https://techcentral.co.za/gopro-to-cut-15-of-workforce/249931",
+          "title": "GoPro to cut 15% of its workforce",
+          "description": "GoPro plans to cut about 15% of its workforce this year as part of a restructuring plan to reduce operating expenses.",
+          "image": "https://techcentral.co.za/wp-content/uploads/2020/04/gopro-2156-1120.jpg",
+          "siteName": "TechCentral"
+        },
+        {
+          "url": "https://www.verdict.co.uk/gopro-unveils-15-workforce-reduction/",
+          "title": "GoPro unveils 15% workforce reduction as part of restructuring plan",
+          "description": "US-based action camera company GoPro has revealed a workforce restructuring strategy that will result in a 15% reduction in jobs.",
+          "image": "https://www.verdict.co.uk/wp-content/uploads/2024/08/layoff-shutterstock_2480933359.jpg",
+          "siteName": "Verdict"
+        }
+      ]
     }
   ]
 }

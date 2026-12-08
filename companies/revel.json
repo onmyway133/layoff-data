@@ -1,0 +1,23 @@
+{
+  "name": "Revel",
+  "industry": "Ride-hailing / mobility",
+  "events": [
+    {
+      "id": "revel-2024-06-06",
+      "date": "2024-06-06",
+      "headcount": 1000,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:c36387998b681fe41970",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/06/06/revels-latest-pivot-ditching-all-employee-ride-hail-in-favor-of-gig-worker-model/",
+          "title": "Revel to lay off 1,000 staff ride-hail drivers, saying they'd rather be contractors anyway | TechCrunch",
+          "description": "New York-based Revel has made a lot of pivots since initially launching in 2018 as a dockless e-moped sharing service. The BlackRock-backed startup",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/06/GettyImages-1258562783.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Rapid (RapidAPI)",
+  "industry": "Software",
+  "events": [
+    {
+      "id": "rapid-rapidapi-2023-04-25",
+      "date": "2023-04-25",
+      "headcount": 115,
+      "percent": 50,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:3b102209f37de170ad1a",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/04/25/rapidapi-valued-at-1-billion-last-year-cuts-staff-by-50/",
+          "title": "RapidAPI, valued at $1 billion last year, cuts staff by 50% | TechCrunch",
+          "description": "The layoffs are believed to have impacted 115 people, or 50% of staff, across Europe, Tel Aviv and San Francisco.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-896761626.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

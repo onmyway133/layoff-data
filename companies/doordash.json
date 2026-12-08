@@ -1,0 +1,30 @@
+{
+  "name": "DoorDash",
+  "industry": "E-commerce / food delivery",
+  "events": [
+    {
+      "id": "doordash-2022-11-30",
+      "date": "2022-11-30",
+      "headcount": 1250,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:7ac1f56af0c3ce425e33",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2022/11/30/doordash-lays-off-1250-employees.html",
+          "title": "DoorDash lays off 1,250 employees",
+          "description": "Doordash became the latest tech company to lay off staff, with CEO Tony Xu announcing that over 1,200 workers would be laid off as part of broad cost cuts.",
+          "image": "https://image.cnbcfm.com/api/v1/image/106796142-1605276224238-gettyimages-1177742114-WSJ-TECH-LIVE.jpg?v=1748564623&w=1920&h=1080",
+          "siteName": "CNBC"
+        },
+        {
+          "url": "https://www.foxbusiness.com/markets/kraken-cuts-1100-workers-crypto-winter",
+          "title": "Kraken cuts 1,100 workers in 'crypto winter'",
+          "description": "Cryptocurrency exchange Kraken on Wednesday announced it is cutting its workforce by 30% as part of efforts to weather what it called a 'crypto winter.'",
+          "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2022/08/0/0/SEC-image2.gif?ve=1&tl=1",
+          "siteName": "Fox Business"
+        }
+      ]
+    }
+  ]
+}

@@ -6,6 +6,24 @@
   "icon": "docusign.png",
   "events": [
     {
+      "id": "docusign-2024-02-06",
+      "date": "2024-02-06",
+      "headcount": 440,
+      "percent": 6,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:9bc394251b21f6f1f199",
+      "sources": [
+        {
+          "url": "https://www.techradar.com/pro/docusign-is-laying-off-hundreds-of-workers",
+          "title": "DocuSign is laying off hundreds of workers",
+          "description": "More than 400 DocuSign workers are being laid off",
+          "image": "https://cdn.mos.cms.futurecdn.net/MUAHVBCBpxuF4TnTf3qRYi-1583-80.jpg",
+          "siteName": "TechRadar"
+        }
+      ]
+    },
+    {
       "id": "7cc8862e-9b9c-49da-a461-dc6eb423abbd",
       "date": "2023-02-16",
       "headcount": 700,
@@ -29,6 +47,24 @@
           "description": "Shares of the e-signature company rose as management announced a round of layoffs.",
           "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F721182%2Fbusiness-partners-collaboration-team-work.jpg&w=1200&op=resize",
           "siteName": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "docusign-2022-09-28",
+      "date": "2022-09-28",
+      "headcount": 670,
+      "percent": 9,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:d21bcfb55c6e56e531d2",
+      "sources": [
+        {
+          "url": "https://www.computerworld.com/article/1614926/tech-layoffs-in-2022-a-timeline.html",
+          "title": "Tech layoffs in 2022: A timeline",
+          "description": "As inflation, supply-chain problems, and geopolitical turmoil curb revenue growth for tech companies, they have resorted to reducing headcount—some with massive layoffs—to bolster their balance sheets. Here's an updated timeline of the more notable layoffs.",
+          "image": "https://www.computerworld.com/wp-content/uploads/2025/02/1614926-0-93042000-1738695187-leading_through_layoffs-100572554-orig.jpg?quality=50&strip=all&w=1024",
+          "siteName": "Computerworld"
         }
       ]
     }

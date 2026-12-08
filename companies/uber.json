@@ -40,6 +40,23 @@
           "siteName": "The Star"
         }
       ]
+    },
+    {
+      "id": "uber-2024-02-06",
+      "date": "2024-02-06",
+      "headcount": 168,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:4e52335dd716530243d7",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/boston/news/drizly-layoffs-uber-warn-notice-boston-alcohol-delivery",
+          "title": "Uber laying off 168 employees at Boston-based Drizly",
+          "description": "Uber said last month it would be shutting down alcohol delivery service Drizly.",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2024/02/06/48eab7b5-0374-43c6-b241-6c9c3c562633/thumbnail/1200x630/0e744d1a0e05f743e2ce18fd766047ff/drizly-uber-eats.jpg",
+          "siteName": "CBS News"
+        }
+      ]
     }
   ]
 }

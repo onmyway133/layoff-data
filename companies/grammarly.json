@@ -1,0 +1,23 @@
+{
+  "name": "Grammarly",
+  "industry": "Software",
+  "events": [
+    {
+      "id": "grammarly-2024-02-09",
+      "date": "2024-02-09",
+      "headcount": 230,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:5fb40cb0fe32783f4679",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/02/09/grammarly-lays-off-230-employees-as-part-of-a-business-restructuring",
+          "title": "Grammarly lays off 230 employees as part of a 'business restructuring' | TechCrunch",
+          "description": "Grammarly is laying off 230 employees as part of a \"business restructuring,\" the company announced this week.",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/11/Grammarly-Abstract.jpg?resize=1200,632",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

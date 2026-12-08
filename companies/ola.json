@@ -1,0 +1,23 @@
+{
+  "name": "Ola",
+  "industry": "Ride-hailing / internet",
+  "events": [
+    {
+      "id": "ola-2024-04-29",
+      "date": "2024-04-29",
+      "headcount": 180,
+      "country": "India",
+      "reason": "cost_cutting",
+      "externalId": "curated:3bd8715c452fec671309",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/04/29/indian-ride-hailing-giant-ola-cuts-180-jobs-in-profitability-push",
+          "title": "India's Ola removes CEO in four months, cuts 180 jobs in profitability push | TechCrunch",
+          "description": "India's Ola has let go its chief executive, Hemant Bakshi, merely four months after appointing him to the post, and is cutting about 180 jobs.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/07/GettyImages-1245162077.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

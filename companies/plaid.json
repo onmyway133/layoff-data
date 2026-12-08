@@ -1,0 +1,23 @@
+{
+  "name": "Plaid",
+  "industry": "Fintech",
+  "events": [
+    {
+      "id": "plaid-2022-12-07",
+      "date": "2022-12-07",
+      "headcount": 260,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:c56db963bff0f9a2d71d",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2022/12/07/techs-pandemic-hiring-boom-continues-to-bust-as-plaid-adds-to-layoffs.html",
+          "title": "Tech's pandemic hiring boom continues to bust as fintech Plaid adds to mounting layoffs",
+          "description": "Fintech firm Plaid is laying off about 260 employees, adding to the recent wave of cuts from tech companies like Meta, Twitter and Coinbase.",
+          "image": "https://image.cnbcfm.com/api/v1/image/106825249-1610725988772-gettyimages-1197857097-SILICON_SLOPES_SUMMIT.jpeg?v=1743630100&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
+    }
+  ]
+}

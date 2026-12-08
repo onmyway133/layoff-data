@@ -1,0 +1,24 @@
+{
+  "name": "Nutanix",
+  "industry": "Software",
+  "events": [
+    {
+      "id": "nutanix-2022-08-12",
+      "date": "2022-08-12",
+      "headcount": 270,
+      "percent": 4,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:ce78c148950d1df3fbd7",
+      "sources": [
+        {
+          "url": "https://siliconangle.com/2022/08/12/infrastructure-specialist-nutanix-lay-off-270-workers/",
+          "title": "Infrastructure specialist Nutanix to lay off 270 workers - SiliconANGLE",
+          "description": "Infrastructure specialist Nutanix to lay off 270 workers - SiliconANGLE",
+          "image": "https://images.siliconangle.com/blogs.dir/1/files/2022/08/nutanix.png",
+          "siteName": "SiliconANGLE"
+        }
+      ]
+    }
+  ]
+}

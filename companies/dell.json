@@ -1,0 +1,24 @@
+{
+  "name": "Dell",
+  "industry": "Hardware",
+  "events": [
+    {
+      "id": "dell-2023-02-06",
+      "date": "2023-02-06",
+      "headcount": 6650,
+      "percent": 5,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:2b84a14019e612f6bac2",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2023/02/06/dell-to-lay-off-6650-workers-or-5percent-of-its-workforce.html",
+          "title": "Dell to lay off 6,650 workers, or 5% of its workforce",
+          "description": "Dell on Monday announced plans to lay off more than 6,650 employees, or about 5% of its workforce.",
+          "image": "https://image.cnbcfm.com/api/v1/image/105927659-1558537836009gettyimages-181792558.jpeg?v=1702929865&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Nuro",
+  "industry": "Autonomous vehicles / software",
+  "events": [
+    {
+      "id": "nuro-2023-05-12",
+      "date": "2023-05-12",
+      "headcount": 340,
+      "percent": 30,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:7b8b5b5d6c693f62a9b5",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/05/12/autonomous-delivery-startup-nuro-to-lay-off-30-of-workforce/embed/",
+          "title": "Autonomous delivery startup Nuro to lay off 30% of workforce | TechCrunch"
+        }
+      ]
+    },
+    {
+      "id": "nuro-2022-11-18",
+      "date": "2022-11-18",
+      "headcount": 300,
+      "percent": 20,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:037cc4c18abb321164d2",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2022/11/19/ok-i-take-back-what-i-said-about-tech-layoffs/",
+          "title": "OK, I take back what I said about tech layoffs | TechCrunch",
+          "description": "Per layoffs.fyi data, 2022 workforce reductions has increased 46% in the number of known people impacted over the course of a few weeks.",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/11/GettyImages-1271178084-e1737153559746.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        },
+        {
+          "url": "https://www.verdict.co.uk/15-tech-firms-that-announced-layoffs-in-november/",
+          "title": "15 tech firms that suffered through mass-layoffs in November",
+          "description": "Several tech companies announced mass-layoffs in November, leaving tens of thousands of skilled workers without a job.",
+          "image": "https://www.verdict.co.uk/wp-content/uploads/2022/12/shutterstock_1974031754-scaled.jpg",
+          "siteName": "Verdict"
+        }
+      ]
+    }
+  ]
+}

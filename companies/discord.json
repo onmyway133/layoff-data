@@ -1,0 +1,24 @@
+{
+  "name": "Discord",
+  "industry": "Internet / Software",
+  "events": [
+    {
+      "id": "discord-2024-01-11",
+      "date": "2024-01-11",
+      "headcount": 170,
+      "percent": 17,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:63efbfa3c3f78cb976be",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/01/11/discord-lays-off-170-people-blames-growing-too-quickly",
+          "title": "Discord lays off 170 people, blames growing too quickly | TechCrunch",
+          "description": "Discord has become a mainstay for many online communities in recent years, but its relative success hasn't shielded the platform from the financial woes Discord is laying off 17% of staff, or 170 people.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/01/discord-gas.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

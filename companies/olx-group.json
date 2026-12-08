@@ -1,0 +1,23 @@
+{
+  "name": "Olx Group",
+  "industry": "Online marketplaces",
+  "events": [
+    {
+      "id": "olx-group-2023-06-20",
+      "date": "2023-06-20",
+      "headcount": 800,
+      "country": "Netherlands",
+      "reason": "cost_cutting",
+      "externalId": "curated:f2e9b5d48af299098d3e",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/06/20/olx-group-layoffs/",
+          "title": "Olx Group cuts 800 jobs as it shuts down some markets | TechCrunch",
+          "description": "Olx Group, the online marketplace and classifieds business arm of Prosus, has cut around 800 jobs globally as it started to close operations of its automotive business unit Olx Autos in some markets after long exploring potential buyers and investors.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/06/GettyImages-1233944654.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

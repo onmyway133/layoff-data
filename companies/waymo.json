@@ -1,0 +1,24 @@
+{
+  "name": "Waymo",
+  "industry": "Self-driving technology",
+  "events": [
+    {
+      "id": "waymo-2023-03-01",
+      "date": "2023-03-01",
+      "headcount": 209,
+      "percent": 8,
+      "country": "United States",
+      "reason": "cost_cutting",
+      "externalId": "curated:337ee1046743e6158c2e",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/03/01/waymo-cuts-200-employees-after-second-round-of-layoffs/",
+          "title": "Waymo cuts 200 employees after second round of layoffs | TechCrunch",
+          "description": "Waymo has cut a total 8%, or 209, staffers in 2023. Investors are concerned there's been too much investment and not enough return.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/11/IMG_5618.jpeg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

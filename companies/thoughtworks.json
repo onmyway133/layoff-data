@@ -1,0 +1,24 @@
+{
+  "name": "Thoughtworks",
+  "industry": "IT services",
+  "events": [
+    {
+      "id": "thoughtworks-2023-03-01",
+      "date": "2023-03-01",
+      "headcount": 500,
+      "percent": 4,
+      "country": "United States",
+      "reason": "market_downturn",
+      "externalId": "curated:6b6c75e4dc4f5a62f606",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/03/01/thoughtworks-layoffs-economic-slowdown/",
+          "title": "Thoughtworks lays off around 500 employees amid ongoing slowdown | TechCrunch",
+          "description": "The software consultancy firm said it laid off about four percent of its global workforce, despite a surge in quarterly revenue.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/03/thoughtworks-getty.jpg",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

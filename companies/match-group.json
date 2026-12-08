@@ -1,0 +1,24 @@
+{
+  "name": "Match Group",
+  "industry": "Internet / online dating",
+  "events": [
+    {
+      "id": "match-group-2025-05-08",
+      "date": "2025-05-08",
+      "headcount": 325,
+      "percent": 13,
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:f87c85e3ee6bd55a001c",
+      "sources": [
+        {
+          "url": "https://fortune.com/2025/05/08/match-group-layoffs-spencer-rascoff/",
+          "title": "Match Group's new CEO says he's cutting 13% of staff in a bid to turn around the floundering dating-app company | Fortune",
+          "description": "That works out to about 325 employees.",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2025/05/GettyImages-1205178352-e1746716303999.jpg?resize=1200,600",
+          "siteName": "Fortune"
+        }
+      ]
+    }
+  ]
+}

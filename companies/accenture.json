@@ -1,0 +1,24 @@
+{
+  "name": "Accenture",
+  "industry": "IT services",
+  "events": [
+    {
+      "id": "accenture-2023-03-23",
+      "date": "2023-03-23",
+      "headcount": 19000,
+      "percent": 2.5,
+      "country": "Ireland",
+      "reason": "cost_cutting",
+      "externalId": "curated:5d1fd5143a36d9e8c29d",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2023/03/23/accenture-to-cut-19000-jobs/",
+          "title": "Accenture to cut 19,000 jobs | TechCrunch",
+          "description": "Tech consultancy giant Accenture plans to cut 19,000 jobs, or 2.5% of its workforce, and has lowered its annual revenue and profit forecasts.",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1247904344.jpg?resize=1200,800",
+          "siteName": "TechCrunch"
+        }
+      ]
+    }
+  ]
+}

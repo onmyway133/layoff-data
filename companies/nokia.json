@@ -39,6 +39,23 @@
       ]
     },
     {
+      "id": "nokia-2025-11-19",
+      "date": "2025-11-19",
+      "headcount": 700,
+      "country": "France",
+      "reason": "cost_cutting",
+      "externalId": "curated:8954e1103753f3b34eca",
+      "sources": [
+        {
+          "url": "https://www.lightreading.com/business-transformation/nokia-cuts-700-jobs-in-france-and-germany",
+          "title": "Nokia cuts 700 jobs in France and Germany",
+          "description": "Around 400 jobs will be cut at Nokia's French facilities after 300 were slashed in Germany under cost-saving plans.",
+          "image": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt70ce866c1766c6bf/680f8bc7e23e8656913d55a8/Nokia_booth_at_MWC_Barcelonad_2025.jpg?disable=upscale&width=1200&height=630&fit=crop",
+          "siteName": "Light Reading"
+        }
+      ]
+    },
+    {
       "id": "0892327d-52fb-45c1-aa8f-624d06c33a3c",
       "date": "2023-10-19",
       "headcount": 14000,
