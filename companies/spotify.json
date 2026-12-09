@@ -6,6 +6,37 @@
   "icon": "spotify.png",
   "events": [
     {
+      "id": "spotify-2026-12-09",
+      "date": "2026-12-09",
+      "headcount": 400,
+      "percent": 5,
+      "country": "Sweden",
+      "reason": "restructuring",
+      "externalId": "curated:71cb379933e878feeb26",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+          "title": "Spotify lays off 400 people as part of broad restructuring exercise | TechCrunch",
+          "description": "Spotify is proposing structural changes that may impact 250 roles next year",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/02/spotify-logo-phone-GettyImages-2236404299.jpg?w=1024",
+          "siteName": "TechCrunch"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy"
+        },
+        {
+          "url": "https://www.euronews.com/2026/12/09/spotify-to-cut-400-jobs-and-plans-to-close-dutch-office"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+          "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+          "description": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+          "image": "https://image.cnbcfm.com/api/v1/image/108359673-1788866740719-gettyimages-2294072315-33a6549_spotify02_09072026.jpeg?v=1790698547&w=1920&h=1080",
+          "siteName": "CNBC"
+        }
+      ]
+    },
+    {
       "id": "506b0585-dbb3-4b06-87eb-2a7ba26638d8",
       "date": "2023-12-04",
       "headcount": 1500,
