@@ -3,6 +3,22 @@
   "industry": "Fintech / digital mortgage",
   "events": [
     {
+      "id": "better-com-2026-10-27",
+      "date": "2026-10-27",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:a900f583864530157bc4",
+      "sources": [
+        {
+          "url": "https://www.housingwire.com/articles/better-com-q3-2026-loss/",
+          "title": "Better expands AI use, eliminates jobs amid Q3 loss",
+          "description": "Better reported a Q3 loss, cut managers and loan support roles it says are permanently replaced by AI, and detailed costs from a proxy fight.",
+          "image": "https://www.housingwire.com/wp-content/uploads/2025/08/Better-down-arrow.jpg",
+          "siteName": "HousingWire"
+        }
+      ]
+    },
+    {
       "id": "better-com-2022-03-08",
       "date": "2022-03-08",
       "headcount": 3000,
