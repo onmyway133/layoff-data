@@ -5,6 +5,23 @@
   "icon": "linkedin.png",
   "events": [
     {
+      "id": "linkedin-2026-12-02",
+      "date": "2026-12-02",
+      "headcount": 70,
+      "country": "United States",
+      "reason": "other",
+      "externalId": "curated:58a4b6dadacef3104b54",
+      "sources": [
+        {
+          "url": "https://nypost.com/2026/12/02/us-news/tech-layoffs-hit-bay-area-as-cisco-linkedin-slash-252-jobs/",
+          "title": "Bay Area tech giants announce job cuts as Silicon Valley layoffs deepen",
+          "description": "The cuts add to an already brutal 2026 for the state’s technology sector.",
+          "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/TECH-.jpg?quality=75&strip=all&w=1200",
+          "siteName": "California Post"
+        }
+      ]
+    },
+    {
       "id": "d1d40746-3402-458e-b908-bc42945877b9",
       "date": "2026-05-13",
       "headcount": 875,

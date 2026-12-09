@@ -8,6 +8,7 @@
     {
       "id": "cisco-2026-11-20",
       "date": "2026-11-20",
+      "headcount": 182,
       "country": "United States",
       "reason": "restructuring",
       "externalId": "curated:8578669b44e365a6950f",
@@ -18,6 +19,13 @@
           "description": "The company says the latest round involves less than 1% of its 82,400 employees, but has not disclosed the exact number. Its headcount has fallen nearly 9% in two years, even as revenue surged 24% in its latest quarter.",
           "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2023/09/21/SJ3lOatJa/SJ3lOatJa_0_16_1000_563_0_large.jpg",
           "siteName": "ctech"
+        },
+        {
+          "url": "https://nypost.com/2026/12/02/us-news/tech-layoffs-hit-bay-area-as-cisco-linkedin-slash-252-jobs/",
+          "title": "Bay Area tech giants announce job cuts as Silicon Valley layoffs deepen",
+          "description": "The cuts add to an already brutal 2026 for the state’s technology sector.",
+          "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/TECH-.jpg?quality=75&strip=all&w=1200",
+          "siteName": "California Post"
         }
       ]
     },
