@@ -1455,6 +1455,11 @@
     "region": "United States"
   },
   {
+    "domain": "nypost.com",
+    "label": "New York Post",
+    "region": "United States"
+  },
+  {
     "domain": "theverge.com",
     "label": "The Verge",
     "region": "United States"
