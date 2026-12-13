@@ -18,6 +18,23 @@
           "siteName": "HOY ARAGÓN"
         }
       ]
+    },
+    {
+      "id": "masterd-davante-2026-10-19-2",
+      "date": "2026-10-19",
+      "headcount": 197,
+      "country": "Spain",
+      "reason": "other",
+      "externalId": "ailayoffs:d3b759efa8e4127cbfa0",
+      "sources": [
+        {
+          "url": "https://www.hoyaragon.es/aragon/masterd-ere/20261205095857154954.html",
+          "title": "MasterD cierra su ERE con 197 despidos, 34 menos de los previstos: 89 en Zaragoza, con 33 días por año y salidas el 15 de diciembre",
+          "description": "La plantilla ratifica con un 95% la última propuesta de la empresa: 33 días por año, prioridad a las bajas voluntarias y salidas el 15 de diciembre.",
+          "image": "https://www.hoyaragon.es/media/hoyaragon/images/2026/12/05/2026120509560735012.jpg",
+          "siteName": "HOY ARAGÓN"
+        }
+      ]
     }
   ]
 }
