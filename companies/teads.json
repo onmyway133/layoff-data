@@ -3,6 +3,30 @@
   "industry": "Ad tech",
   "events": [
     {
+      "id": "teads-2026-12-04",
+      "date": "2026-12-04",
+      "headcount": 289,
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:6f8c67333ef94beca7cb",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/qjhufnzjx",
+          "title": "Teads cuts 17% of workforce as debt and declining revenue deepen crisis | CTech",
+          "description": "The former Outbrain is eliminating approximately 260 jobs after revenue fell 26% in the third quarter and a $272 million goodwill impairment contributed to a $325 million loss. The company expects its restructuring plan to save $60 million annually.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2024/08/01/rkyDDZYtA/rkyDDZYtA_0_557_2979_1678_0_large.jpg",
+          "siteName": "ctech"
+        },
+        {
+          "url": "https://www.ice.co.il/finance/news/article/1140263",
+          "title": "בעקבות המשבר: ענקית הפרסום הישראלית מפטרת מאות עובדים",
+          "description": "חברת הפרסום הדיגיטלי טידס, לשעבר אאוטבריין, יוצאת במהלך התייעלות נרחב ותצמצם 17% מכוח האדם שלה – כ-220 עד 290 עובדים, בהתאם להיקף מצבת העובדים שעליו מבוססים הדיווחים. החברה מקווה לחסוך יותר מ-60 מיליון דולר בשנה, לאחר שרשמה הפסד של 325 מיליון דולר ברבעון השלישי",
+          "image": "https://img.ice.co.il/giflib/news/Onyx%20Attention%20-%20Nasdaq.%20Photo%20by%20Outbrain.jpg",
+          "siteName": "ice"
+        }
+      ]
+    },
+    {
       "id": "teads-2025-12-10",
       "date": "2025-12-10",
       "headcount": 180,
