@@ -1,0 +1,23 @@
+{
+  "name": "Cabify",
+  "industry": "Ride-hailing",
+  "events": [
+    {
+      "id": "cabify-2026-12-03",
+      "date": "2026-12-03",
+      "headcount": 130,
+      "country": "Spain",
+      "reason": "other",
+      "externalId": "ailayoffs:2fa05d9451f4fbed6cc5",
+      "sources": [
+        {
+          "url": "https://theobjective.com/economia/2026-12-03/cabify-ere-espana-afectara-maximo-130-trabajadores/",
+          "title": "Cabify anuncia un ERE en España que afectará a un máximo de 130 trabajadores",
+          "description": "Cabify España ha comunicado este jueves un expediente de regulación de empleo (ERE) a los sindicatos y a sus empleados que afectará a un máximo de 130",
+          "image": "https://theobjective.com/wp-content/uploads/2026/12/cabify-lee-gratis.jpg",
+          "siteName": "The Objective"
+        }
+      ]
+    }
+  ]
+}

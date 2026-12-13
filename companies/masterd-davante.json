@@ -5,7 +5,7 @@
     {
       "id": "masterd-davante-2026-10-19",
       "date": "2026-10-19",
-      "headcount": 231,
+      "headcount": 197,
       "country": "Spain",
       "reason": "other",
       "externalId": "ailayoffs:e8f86a183eae6ad76613",
@@ -15,6 +15,13 @@
           "title": "La empresa Davante-Master D plantea despedir hasta 231 personas, el 19% de su plantilla: crisis en su modelo comercial afincado en Zaragoza",
           "description": "La compañía lo vincula a una revisión de sus modelos operativos y anuncia a la vez un cambio en el modelo retributivo del equipo comercial; no se conoce cuán...",
           "image": "https://www.hoyaragon.es/media/hoyaragon/images/2026/10/19/2026101917262244124.jpg",
+          "siteName": "HOY ARAGÓN"
+        },
+        {
+          "url": "https://www.hoyaragon.es/aragon/masterd-ere/20261205095857154954.html",
+          "title": "MasterD cierra su ERE con 197 despidos, 34 menos de los previstos: 89 en Zaragoza, con 33 días por año y salidas el 15 de diciembre",
+          "description": "La plantilla ratifica con un 95% la última propuesta de la empresa: 33 días por año, prioridad a las bajas voluntarias y salidas el 15 de diciembre.",
+          "image": "https://www.hoyaragon.es/media/hoyaragon/images/2026/12/05/2026120509560735012.jpg",
           "siteName": "HOY ARAGÓN"
         }
       ]
