@@ -5,6 +5,30 @@
   "icon": "ibm.png",
   "events": [
     {
+      "id": "ibm-2026-12-08",
+      "date": "2026-12-08",
+      "headcount": 230,
+      "country": "Costa Rica",
+      "reason": "restructuring",
+      "externalId": "curated:d20781fad2df77950bd3",
+      "sources": [
+        {
+          "url": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/",
+          "title": "IBM despide a 230 personas de dos unidades de negocio en Costa Rica",
+          "description": "En lo que va del año se han visto afectados 5.600 empleos por diferentes razones, según un informe de la Universidad Nacional.",
+          "image": "https://observador.cr/wp-content/uploads/2023/01/IBM.jpg.webp",
+          "siteName": "El Observador CR"
+        },
+        {
+          "url": "https://crhoy.com/economia/ibm-despide-empleados-de-su-oficina-local/",
+          "title": "IBM despide empleados de su oficina local | CR Hoy",
+          "description": "Empleados de IBM confirmaron a este medio despidos en la oficina ubicada en Heredia donde operan un centro de servicios tecnológicos y outsourcing para clientes internacionales. Se trataría de unas 200 personas de las áreas de soporte a ejecutivos y consultoría, parte de las cuales llevaba hasta 15 años laborando en la transnacional de servicios de […]",
+          "image": "https://images.hoy.cr/wp-content/uploads/2026/12/edidicio-ibm-en-heredia.jpeg",
+          "siteName": "CR Hoy | Periodico Digital | Costa Rica Noticias 24/7"
+        }
+      ]
+    },
+    {
       "id": "ibm-2026-01-27",
       "date": "2026-01-27",
       "headcount": 57,

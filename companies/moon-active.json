@@ -2,6 +2,37 @@
   "name": "Moon Active",
   "events": [
     {
+      "id": "moon-active-2026-12-09",
+      "date": "2026-12-09",
+      "headcount": 200,
+      "percent": 10,
+      "country": "Israel",
+      "reason": "restructuring",
+      "externalId": "curated:153dc361e724772dc2a1",
+      "sources": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm",
+          "title": "Gaming unicorn Moon Active lays off 200 employees despite generating billions in revenue | CTech",
+          "description": "The Israeli gaming company is conducting its third round of cuts this year, bringing the number of positions eliminated since January to approximately 365. Moon Active says revenue is expected to hit a new record this year and surpass it again in 2027.",
+          "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2020/12/23/1046343/1046343_0_31_1200_676_0_large.jpg",
+          "siteName": "ctech"
+        },
+        {
+          "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue/",
+          "title": "Coin Master maker Moon Active is cutting 200 staff despite record revenue",
+          "description": "Israeli tech title CTech says the studio is making its third round of layoffs this year, even as management expects a best-ever year. It has forecast an even bigger 2027, too.",
+          "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2025/01/moon-active-coin-master.jpg?fit=1193%2C494&ssl=1",
+          "siteName": "Mobilegamer.biz"
+        },
+        {
+          "url": "https://www.pocketgamer.biz/coin-master-developer-moon-active-to-lay-off-200-staff/",
+          "title": "Coin Master developer Moon Active to lay off 200 staff",
+          "description": "Coin Master developer Moon Active is set to lay off around 200 staff, according to a report.",
+          "image": "https://media.pocketgamer.biz/images/134572/90472/coin-master-board-adventure-header_l890.jpg"
+        }
+      ]
+    },
+    {
       "id": "a5c5db6a-d704-4298-96b4-4c31109eccee",
       "date": "2026-01-27",
       "headcount": 110,
