@@ -1,0 +1,24 @@
+{
+  "name": "Vertex Inc.",
+  "industry": "Tax software",
+  "events": [
+    {
+      "id": "vertex-inc-2026-04-28",
+      "date": "2026-04-28",
+      "headcount": 170,
+      "percent": 9,
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:fffbb7c6d19af73e6ff8",
+      "sources": [
+        {
+          "url": "https://patch.com/pennsylvania/norristown/amp/34125066/ai-leads-to-170-layoffs-at-king-of-prussia-tech-company",
+          "title": "AI Leads To 170 Layoffs At Montco Tech Company",
+          "description": "As developers continue to push intensely unpopular AI data centers in the region, job losses due to the technology are mounting.",
+          "image": "https://patch.com/img/cdn20/shutterstock/22848544/20260514/020424/styles/patch_image/public/shutterstock-artificialintelligence-datacenters___14140305426.jpg",
+          "siteName": "Norristown, PA Patch"
+        }
+      ]
+    }
+  ]
+}
