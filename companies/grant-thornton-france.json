@@ -1,0 +1,23 @@
+{
+  "name": "Grant Thornton France",
+  "industry": "Audit and consulting",
+  "events": [
+    {
+      "id": "grant-thornton-france-2026-11-06",
+      "date": "2026-11-06",
+      "headcount": 70,
+      "country": "France",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:a873be73f8d0c04a46ed",
+      "sources": [
+        {
+          "url": "https://www.maitredata.com/app/accords-entreprise/grant-thornton/409967",
+          "title": "Accord d’entreprise GRANT THORNTON (T09226064338)",
+          "description": "ACCORD COLLECTIF PORTANT RUPTURE CONVENTIONNELLE COLLECTIVE - Accord d’entreprise GRANT THORNTON (T09226064338)",
+          "image": "https://www.maitredata.com/img/signature/logo_long-min.jpg",
+          "siteName": "MaitreData"
+        }
+      ]
+    }
+  ]
+}

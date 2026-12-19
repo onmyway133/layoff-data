@@ -1,0 +1,24 @@
+{
+  "name": "SK Telecom",
+  "industry": "Telecommunications",
+  "events": [
+    {
+      "id": "sk-telecom-2026-11-23",
+      "date": "2026-11-23",
+      "headcount": 700,
+      "percent": 15,
+      "country": "South Korea",
+      "reason": "other",
+      "externalId": "ailayoffs:0e9be18aeb24b0f8a8b3",
+      "sources": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261218027300008",
+          "title": "IBK증권 \"SK텔레콤 4분기 적자전환 전망…희망퇴직 비용탓\" | 연합뉴스",
+          "description": "(서울=연합뉴스) 황철환 기자 = IBK투자증권은 SK텔레콤[017670]의 2026년 4분기 연결 기준 영업이익이 적자전환할 것으로 전망된다고...",
+          "image": "https://img7.yna.co.kr/photo/cms/2015/03/10/01/C0A8CA3D0000014C2D7355D0001D844_P4.jpeg",
+          "siteName": "연합뉴스"
+        }
+      ]
+    }
+  ]
+}
