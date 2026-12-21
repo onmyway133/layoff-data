@@ -1,0 +1,32 @@
+{
+  "name": "UPS",
+  "industry": "Logistics",
+  "events": [
+    {
+      "id": "ups-2025-10-28",
+      "date": "2025-10-28",
+      "country": "United States",
+      "reason": "other",
+      "externalId": "ailayoffs:ec2c4d5db6d3e78d91ca",
+      "sources": [
+        {
+          "url": "https://www.aol.com/finance/ups-stock-rallies-company-discloses-180929562.html",
+          "title": "UPS stock rallies after company discloses 48,000 layoffs in multibillion-dollar savings push - AOL",
+          "description": "UPS joins Amazon, Meta, Target, and Starbucks in the latest round of layoffs.",
+          "image": "https://hermes.media.transform.aol.com/8b3b3f7b3aef5636e221887ff1d15cf6c119e74e/w_1200,c_scale,f_auto,q_auto/https://media.zenfs.com/en/aol_yahoo_finance_433/2e0c10a4fd82201ed36e28541db2a3b8",
+          "siteName": "AOL.com"
+        },
+        {
+          "url": "https://www.hcamag.com/us/news/general/ups-lays-off-48000-as-restructuring-accelerates/554582",
+          "title": "UPS lays off 48,000 as restructuring accelerates",
+          "description": "HR leaders weigh lessons from massive transformation",
+          "image": "https://cdn-res.keymedia.com/cms/images/us/035/0357_638972627866207222.png",
+          "siteName": "Human Resources Director"
+        },
+        {
+          "url": "https://finance.yahoo.com/news/ups-eliminates-48-000-jobs-103000881.html"
+        }
+      ]
+    }
+  ]
+}
