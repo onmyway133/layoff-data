@@ -483,6 +483,18 @@
     "date": "2026-10-12"
   },
   {
+    "externalId": "ailayoffs:f4cca7746d0a5fe6ce29",
+    "company": "F-Secure",
+    "date": "2026-10-01",
+    "note": "Duplicate: the opening estimate (up to 145) of the round that ended in 108 cuts, ailayoffs:4173a0255b1fa42b9ad0."
+  },
+  {
+    "externalId": "ailayoffs:f7e56c4480f9248b5552",
+    "company": "Block (Square)",
+    "date": "2026-11-05",
+    "note": "Duplicate: same layoff as curated:6d3d2004cbb9b1c17552 (Block, 2026-11-04)."
+  },
+  {
     "externalId": "ailayoffs:f843c2a5c0a2b97899da",
     "company": "British American Tobacco",
     "date": "2026-06-29"
@@ -513,6 +525,12 @@
     "company": "Even Healthcare",
     "date": "2026-08-27",
     "note": "Out of scope: not a tech company (Even Healthcare, health insurance and clinics)."
+  },
+  {
+    "externalId": "curated:34b843675def131bccad",
+    "company": "Zomato (Eternal)",
+    "date": "2026-08-31",
+    "note": "Duplicate: same layoff as ailayoffs:b752fc05ca2c0ebb11b8 (Zomato, 2026-08-31)."
   },
   {
     "externalId": "curated:591f4988041b0c6ee926",
