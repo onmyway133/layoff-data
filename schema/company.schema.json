@@ -61,6 +61,10 @@
               "other"
             ]
           },
+          "unconfirmed": {
+            "type": "boolean",
+            "const": true
+          },
           "externalId": {
             "type": "string",
             "pattern": "^[a-z-]+:[0-9a-f]+$"

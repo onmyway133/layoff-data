@@ -162,6 +162,12 @@ function isSameLayoff(a, b) {
 
 // ---- Cross-file checks (mirror checkDataset in layoff-tracker's packages/shared/src/data.ts) ----
 
+/** Name without a parenthetical and legal form (companyKey in packages/shared/src/slug.ts). */
+const slugify = (s) => s.toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
+const companyKey = (name) =>
+  slugify(name.replace(/\([^)]*\)/g, ' ').replace(/[\s,]+(inc|corp|corporation|ltd|llc|plc)\.?\s*$/i, '')) || slugify(name)
+
+const companyKeys = new Map()
 const eventIds = new Map()
 const externalIds = new Map()
 const rejectedIds = new Set((rejected ?? []).map((r) => r.externalId))
@@ -171,6 +177,10 @@ for (const { slug, file } of companies) {
   if (!SLUG.test(slug)) add(where, 'file name must be a slug (a-z, 0-9, dashes)')
   if (!file) continue // schema errors already reported
   checkText(where, '', file, ['name', 'industry', 'hqCountry'])
+  const key = companyKey(file.name)
+  const sameCompany = companyKeys.get(key)
+  if (sameCompany) add(where, `same company as ${sameCompany} (${file.name}); keep one file`)
+  else companyKeys.set(key, where)
   if (file.icon && !iconFiles.has(file.icon)) add(where, `icon ${file.icon} is not in icons/`)
   file.events.forEach((event, index) => {
     const at = `event ${event.id}`

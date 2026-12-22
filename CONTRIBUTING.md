@@ -105,6 +105,9 @@ npm run validate
   (`United States`, `Germany`).
 - `reason` is one of `cost_cutting`, `restructuring`, `ai_automation`,
   `market_downturn`, `acquisition`, `other`.
+- `unconfirmed` is `true` when the press reports a plan the company hasn't
+  confirmed ("weighs 10,000 job cuts"). The layoff is listed with a badge and
+  counts toward no total. Remove it once the company confirms.
 - `sources` needs at least one press link. `title`, `description`, `image` and
   `siteName` are the link preview; maintainers' tools fill them in, so you can
   leave them out.
