@@ -1,0 +1,30 @@
+{
+  "name": "Monte Carlo",
+  "industry": "data observability software",
+  "events": [
+    {
+      "id": "monte-carlo-2026-03-25",
+      "date": "2026-03-25",
+      "percent": 30,
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:e464dfb440eca1bbac54",
+      "sources": [
+        {
+          "url": "https://www.themarker.com/technation/2026-03-31/ty-article/.premium/0000019d-430a-d991-affd-cf8e703d0000",
+          "title": "החד־קרן מונטה קרלו פיטר 30% מהעובדים: \"AI מאפשרת יעילות גבוהה יותר\"",
+          "description": "חברת הסטארט-אפ הישראלית-אמריקאית מונטה קרלו מפטרת כ-65 עובדים, מתוכם בודדים בישראל ■ מנכ\"לית החברה: \"הבינה המלאכותית (AI) מאפשרת לקבוצות קטנות וממוקדות יותר לעבוד מהר וביעילות גבוהה\"",
+          "image": "https://img.haarets.co.il/bs/0000019d-430a-d991-affd-cf8e703d0000/d3/04/6cdedbfd4e2ba1e8f3c135e86c54/704124.jpg?precrop=1238,720,x382,y357&width=1200&height=630&cmsprod",
+          "siteName": "TheMarker"
+        },
+        {
+          "url": "https://www.ice.co.il/digital-140/news/article/1108137",
+          "title": "טלטלה בחברה הישראלית ששווה מיליארדים: כשליש מהעובדים יפוטרו",
+          "description": "חברת מונטה קרלו הודיעה על פיטורי כ-30% מכוח האדם, כ-65 עובדים מתוך 220. המנכ\"לית בר מוזס מסבירה כי המעבר ל-AI מאפשר צוותים קטנים, מהירים ויעילים יותר",
+          "image": "https://img.ice.co.il/giflib/news/3103202261301.jpg",
+          "siteName": "ice"
+        }
+      ]
+    }
+  ]
+}
