@@ -111,11 +111,18 @@
       "date": "2026-01-28",
       "headcount": 16000,
       "country": "United States",
-      "reason": "other",
+      "reason": "restructuring",
       "externalId": "ailayoffs:6e9c794e6fe43ebba42b",
       "sources": [
         {
           "url": "https://www.channelweb.co.uk/news/2026/amazon-layoffs"
+        },
+        {
+          "url": "https://techcrunch.com/2026/01/28/amazon-says-it-is-laying-off-16000-employees",
+          "title": "Amazon says it is laying off 16,000 employees | TechCrunch",
+          "description": "This is Amazon's second layoff after the company cut 14,000 corporate jobs in October.",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/09/amazon-logo.jpg?resize=1200,653",
+          "siteName": "TechCrunch"
         }
       ]
     },
@@ -124,7 +131,7 @@
       "date": "2025-10-28",
       "headcount": 14000,
       "country": "United States",
-      "reason": "other",
+      "reason": "restructuring",
       "externalId": "ailayoffs:05a5b17d6bb4609b2764",
       "sources": [
         {

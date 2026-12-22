@@ -10,7 +10,8 @@
       "date": "2026-11-26",
       "headcount": 10000,
       "country": "Germany",
-      "reason": "other",
+      "reason": "ai_automation",
+      "unconfirmed": true,
       "externalId": "ailayoffs:7994f6f5fc5d213a170b",
       "sources": [
         {
