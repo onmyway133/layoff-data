@@ -1,0 +1,24 @@
+{
+  "name": "Dorset Council",
+  "industry": "Local government",
+  "events": [
+    {
+      "id": "dorset-council-2025-01-28",
+      "date": "2025-01-28",
+      "headcount": 386,
+      "percent": 18,
+      "country": "United Kingdom",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:9176d69e667eb1487443",
+      "sources": [
+        {
+          "url": "https://www.hellorayo.co.uk/hits-radio/dorset/news/dorset-council-job-cuts",
+          "title": "Dorset Council set to cut up to 300 jobs to save cash",
+          "description": "Dorset Council is planning to cut £12.5million from its pay bill – losing...",
+          "image": "https://cdn.apollo.audio/one/media/6494/81c9/392d/8f05/a383/6e6a/Dorset%20Council.jpg?quality=80&format=jpg&width=1200",
+          "siteName": "Hits Radio (Dorset)"
+        }
+      ]
+    }
+  ]
+}

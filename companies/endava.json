@@ -1,0 +1,29 @@
+{
+  "name": "Endava",
+  "industry": "IT services and consulting",
+  "events": [
+    {
+      "id": "endava-2026-12-22",
+      "date": "2026-12-22",
+      "headcount": 1300,
+      "country": "United Kingdom",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:bbb08da75dde4ea7eb9b",
+      "sources": [
+        {
+          "url": "https://ca.investing.com/news/stock-market-news/endava-completes-audit-probe-plans-credit-facility-amendment-93CH-5025652"
+        },
+        {
+          "url": "https://www.tipranks.com/news/the-fly/endava-targets-net-headcount-reduction-of-at-least-1300-employees-by-fy27-end-thefly-news"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/22/endava-gives-investors-3-reasons-to-celebrate/",
+          "title": "Endava Gives Investors 3 Reasons to Celebrate | The Motley Fool",
+          "description": "The audit investigation is officially wrapped up, and there were no nasty last-minute surprises.",
+          "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7f401aa54af1e53862352fd533795e91b37bc9ec-2121x1414.jpg&w=1200&op=resize",
+          "siteName": "The Motley Fool"
+        }
+      ]
+    }
+  ]
+}

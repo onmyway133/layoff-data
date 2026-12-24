@@ -1,0 +1,38 @@
+{
+  "name": "Westminster City Council",
+  "industry": "Local government",
+  "events": [
+    {
+      "id": "westminster-city-council-2026-10-20",
+      "date": "2026-10-20",
+      "headcount": 420,
+      "percent": 11.75,
+      "country": "United Kingdom",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:d17dd26bef363db080f5",
+      "sources": [
+        {
+          "url": "https://www.lgcplus.com/politics/workforce/borough-expects-to-cut-more-than-500-jobs-20-10-2026/",
+          "title": "Borough expects to cut more than 500 jobs",
+          "description": "Westminster City Council is looking to make 520 jobs redundant in a bid to save the London borough £29m. This equates to around 14% of the 3,720",
+          "image": "https://cdn.ps.emap.com/wp-content/uploads/sites/2/2026/05/Westminster-Council-House-editorial-only-shutterstock_2639272471-1024x683.webp",
+          "siteName": "Local Government Chronicle (LGC)"
+        },
+        {
+          "url": "https://www.aol.co.uk/articles/westminster-jobs-cull-could-hit-135458000.html",
+          "title": "Westminster jobs cull could hit staff tasked with supporting local communities - AOL",
+          "description": "Staff credited with making Westminster City Council services more accessible to residents are understood to be facing redundancy as the authority prepares to axe more than 500 posts. The Conservative-run council this week announced plans to cut 520 of its 3,720 roles, nearly 14 per cent of its workforce, as it attempts to close a widening budget gap. While the council has yet to reveal where the cuts will fall, employees from the former Communities Department are believed to be in the firing line. The department, which focused on neighbourhood engagement and community support, has already been broken up and absorbed into other parts of the organisation. The job losses form part of a wider programme of savings after Westminster warned it faces losing £100 million in government funding over the next four years under changes to local government finance. Staff were informed of the plans at a meeting in City Hall on Tuesday led by chief executive Stuart Love. The cuts are expected to save the council £29 million in 2026-27, with redundancies due to take place between April and December next year following a consultation process. Labour opposition leader Ellie Ormsby said the proposals raised questions about the council's commitment to residents and community groups. “520 council jobs are at risk in Westminster, including roles that support our local communities,” she said. “The proposed cuts to the already disbanded Communities Department raise particular concerns about the council’s commitment to supporting residents, voluntary organisations and neighbourhoods across Westminster.” The council insists frontline services will be protected. Councillor Paul Fisher, cabinet member for finance, said the focus would be on management roles rather than frontline posts. “Westminster needs to protect taxpayer money, become leaner and look to more commercial opportunities to generate revenue,” he said. Unison described the plans as “deeply concerning”, warning that job losses could place further pressure on already stretched staff and services. A Westminster City Council spokesperson said work was still underway to determine where the cuts would be made and it was unable to comment further at this stage. Read More Oxford Street pedestrianisation: Maps, timings and restrictions Westminster council to lay off over 500 staff in most brutal-ever cuts London office block approved despite concerns over 'harm' to Westminster Abbey",
+          "image": "https://hermes.media.static.aol.com/media/2026/10/24/38cb9520-368a-3ce6-85e9-050fce14397b/25b47e91-229a-4ffe-9cc8-965cb2764905.png",
+          "siteName": "AOL.com"
+        },
+        {
+          "url": "https://fitzrovianews.com/2026/10/20/westminster-council-to-cut-over-500-jobs-to-address-government-funding-reduction/",
+          "title": "Westminster Council to cut over 500 jobs to address government funding reduction - The Fitzrovia News",
+          "description": "Westminster City Council is cutting more than 500 jobs from its workforce as it attempts to plug a shortfall created by the Government’s Fair Funding reforms.",
+          "image": "https://fitzrovianews.com/wp-content/uploads/2023/11/westminster-city-hall-64-victoria-2000px.jpg",
+          "siteName": "The Fitzrovia News"
+        }
+      ]
+    }
+  ]
+}

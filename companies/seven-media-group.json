@@ -3,6 +3,34 @@
   "industry": "Media (television, radio and newspapers)",
   "events": [
     {
+      "id": "seven-media-group-2026-06-11",
+      "date": "2026-06-11",
+      "headcount": 250,
+      "country": "Australia",
+      "reason": "other",
+      "externalId": "ailayoffs:5fc906a50bc0f0316caa",
+      "sources": [
+        {
+          "url": "https://www.bandt.com.au/southern-cross-to-cut-up-to-300-roles-in-cost-reset-blaming-weak-tv-ad-market/",
+          "title": "Southern Cross To Cut Up To 300 Roles In ‘Cost Reset’, Blames Weak TV Ad Market",
+          "description": "It's tough times at Southern Cross.",
+          "image": "https://www.bandt.com.au/information/uploads/2026/05/Southern-Cross-Media-Groups-MD-CEO-Rohan-Lund-scaled.jpg",
+          "siteName": "B&T"
+        },
+        {
+          "url": "https://www.indailysa.com.au/news/just-in/2026/06/11/knife-out-at-tv-network-as-sa-radio-ratings-reveal-slow-burn-for-kiis",
+          "title": "Knife out at TV network as SA radio ratings reveal slow burn for KIIS - News | InDaily, Inside South Australia",
+          "description": "Media is set for another shakeup as latest Radio Ratings data for SA rates KIIS newest recruits and Channel Seven faces national job cuts.",
+          "image": "https://wp.solsticemedia.com.au/wp-content/uploads/2026/06/1200x800_RadioRatings-11-June-2026.jpg?w=1024"
+        },
+        {
+          "url": "https://www.mediaweek.com.au/southern-cross-media-rohan-lund-ai-redundancies/",
+          "title": "'Bloodbath': SCA cuts up to 300 jobs amid TV ad slump",
+          "description": "Southern Cross Media CEO Rohan Lund praised staff weeks ago. Now an AI tool is live, and 300 jobs are set to go."
+        }
+      ]
+    },
+    {
       "id": "seven-media-group-2025-10-10",
       "date": "2025-10-10",
       "country": "Australia",
