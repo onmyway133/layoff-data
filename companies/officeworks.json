@@ -1,0 +1,21 @@
+{
+  "name": "Officeworks",
+  "industry": "Retail",
+  "events": [
+    {
+      "id": "officeworks-2026-05-29",
+      "date": "2026-05-29",
+      "country": "Australia",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:9cf99f393b91e2a7a203",
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-05-29/nsw-officeworks-to-offshore-hundreds-of-jobs/106733660",
+          "title": "Officeworks to offshore hundreds of jobs in search for white-collar workers",
+          "description": "The Australian office products retailer is planning to offshore hundreds of jobs to India and the Philippines, joining a growing trend of businesses hoping to find more highly skilled white-collar workers overseas.",
+          "image": "https://live-production.wcms.abc-cdn.net.au/e1030846e92eb01f122097d78358069c?impolicy=wcms_watermark_news&cropH=1081&cropW=1921&xPos=21&yPos=130&width=862&height=485&imformat=generic"
+        }
+      ]
+    }
+  ]
+}

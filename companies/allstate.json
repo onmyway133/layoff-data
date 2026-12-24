@@ -1,0 +1,23 @@
+{
+  "name": "Allstate",
+  "industry": "Insurance",
+  "events": [
+    {
+      "id": "allstate-2026-11-13",
+      "date": "2026-11-13",
+      "headcount": 400,
+      "country": "United States",
+      "reason": "other",
+      "externalId": "ailayoffs:8020c9a809e673cc236e",
+      "sources": [
+        {
+          "url": "https://www.repairerdrivennews.com/2026/11/17/allstate-planning-round-of-layoffs-in-restructuring-with-ai-push/",
+          "title": "Allstate planning round of layoffs in restructuring with AI push",
+          "description": "P&C Specialist reports Allstate plans to lay off up to 10% of its employees under a company restructuring “aimed at streamlining operations in an AI-driven efficiency push.” Sources…",
+          "image": "https://www.repairerdrivennews.com/wp-content/uploads/2026/11/Allstate_OutsideAllstateSign_Far-1024x683-1.jpeg",
+          "siteName": "Repairer Driven News"
+        }
+      ]
+    }
+  ]
+}

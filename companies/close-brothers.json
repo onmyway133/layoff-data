@@ -1,0 +1,23 @@
+{
+  "name": "Close Brothers",
+  "industry": "Banking",
+  "events": [
+    {
+      "id": "close-brothers-2026-03-17",
+      "date": "2026-03-17",
+      "headcount": 600,
+      "percent": 23,
+      "country": "United Kingdom",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:57e58a12741564d5f01f",
+      "sources": [
+        {
+          "url": "https://www.investegate.co.uk/announcement/rns/close-brothers-group--cbg/half-year-report-for-six-months-to-31-january-2026/9476982",
+          "title": "Half-year Report for six months to 31 January 2026 | Company Announcement | Investegate",
+          "description": "Comprehensive details of regulatory and non regulatory announcements from FTSE 100, 250, AIM and techMARK quoted companies",
+          "image": "https://assets.investegate.co.uk/public/assets/images/linkedin-investegate-logo.jpg"
+        }
+      ]
+    }
+  ]
+}

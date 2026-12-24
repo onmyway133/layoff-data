@@ -1,0 +1,21 @@
+{
+  "name": "Seven Media Group",
+  "industry": "Media (television, radio and newspapers)",
+  "events": [
+    {
+      "id": "seven-media-group-2025-10-10",
+      "date": "2025-10-10",
+      "country": "Australia",
+      "reason": "other",
+      "externalId": "ailayoffs:13fca136585a0922f803",
+      "sources": [
+        {
+          "url": "https://www.mediaweek.com.au/exclusive-ai-efficiencies-linked-to-recently-announced-sca-newsroom-cuts",
+          "title": "Exclusive: AI linked to recently announced SCA newsroom cuts",
+          "description": "Southern Cross Austereo’s recent newsroom cuts are linked to the rollout of AI tools designed to streamline bulletin production.",
+          "image": "https://images-r2.thebrag.com/mw/uploads/2025%2F10%2Fsca1310.jpg?v=1783928265054"
+        }
+      ]
+    }
+  ]
+}

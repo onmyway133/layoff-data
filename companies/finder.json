@@ -1,0 +1,23 @@
+{
+  "name": "Finder",
+  "industry": "Financial comparison website",
+  "events": [
+    {
+      "id": "finder-2026-04-22",
+      "date": "2026-04-22",
+      "headcount": 54,
+      "country": "Australia",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:23c46b2bed8c9be55380",
+      "sources": [
+        {
+          "url": "https://anz.peoplemattersglobal.com/news/ai-and-emerging-tech/australia-white-collar-job-cuts-surge-amid-ai-shift-in-tech-insurance-and-betting-49540",
+          "title": "Australia white collar job cuts surge amid AI shift in tech, insurance and betting",
+          "description": "White collar job cuts rise in Australia as AI, offshoring and competition reshape employment across key sectors",
+          "image": "https://asset.peoplematters.in/images/8e07e45b-701b-4eb7-aa3b-a079ce099fb9.jpg",
+          "siteName": "People Matters"
+        }
+      ]
+    }
+  ]
+}

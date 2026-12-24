@@ -3,6 +3,23 @@
   "industry": "Software",
   "events": [
     {
+      "id": "nutanix-2026-08-04",
+      "date": "2026-08-04",
+      "headcount": 418,
+      "percent": 5,
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:a92e02f1601e954053f5",
+      "sources": [
+        {
+          "url": "https://www.sdxcentral.com/news/nutanix-to-slash-5-of-global-workforce-as-part-of-business-structure-review/",
+          "title": "Nutanix to slash 5% of global workforce as part of ‘business structure’ review",
+          "description": "The cuts will include up to $43 million in pre-tax charges and are expected to be completed by the end of October",
+          "image": "https://media.datacenterdynamics.com/media/images/Nutanix_orb.2e16d0ba.fill-1200x630.jpg"
+        }
+      ]
+    },
+    {
       "id": "nutanix-2022-08-12",
       "date": "2022-08-12",
       "headcount": 270,

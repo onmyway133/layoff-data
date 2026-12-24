@@ -1,0 +1,23 @@
+{
+  "name": "Morrisons",
+  "industry": "Retail (supermarkets)",
+  "events": [
+    {
+      "id": "morrisons-2026-04-13",
+      "date": "2026-04-13",
+      "headcount": 200,
+      "country": "United Kingdom",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:2c9fdfacf5e80bdff3b8",
+      "sources": [
+        {
+          "url": "https://www.retail-insight-network.com/news/morrisons-puts-head-office-roles-risk/",
+          "title": "Morrisons puts head office roles at risk amid AI and automation drive",
+          "description": "Morrisons has placed several head office roles at risk of redundancy as part of a wider restructuring focused on AI, data and automation.",
+          "image": "https://www.retail-insight-network.com/wp-content/uploads/sites/18/2026/04/shutterstock_1081281443.jpg",
+          "siteName": "Retail Insight Network"
+        }
+      ]
+    }
+  ]
+}

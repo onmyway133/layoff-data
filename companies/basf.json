@@ -1,0 +1,22 @@
+{
+  "name": "BASF",
+  "industry": "Chemicals",
+  "events": [
+    {
+      "id": "basf-2026-02-11",
+      "date": "2026-02-11",
+      "headcount": 2000,
+      "percent": 70,
+      "country": "Germany",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:f36c062193cc9a708423",
+      "sources": [
+        {
+          "url": "https://www.boerse-online.de/dpa-afx/basf-beschaeftigte-demonstrieren-gegen-indien-plaene-573762.html",
+          "title": "BÖRSE ONLINE: Börsennachrichten & Aktienanalysen",
+          "description": "Seit 1987 hilft BÖRSE ONLINE Anlegern Woche für Woche bei ihren Investmententscheidungen."
+        }
+      ]
+    }
+  ]
+}

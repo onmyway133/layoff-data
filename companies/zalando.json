@@ -1,0 +1,38 @@
+{
+  "name": "Zalando",
+  "industry": "Retail",
+  "events": [
+    {
+      "id": "zalando-2026-10-28",
+      "date": "2026-10-28",
+      "headcount": 340,
+      "country": "Germany",
+      "reason": "other",
+      "externalId": "ailayoffs:0a3e9b55f03f26de1010",
+      "sources": [
+        {
+          "url": "https://live.euronext.com/en/financial-news/fashions-ai-era-face-swaps-and-digital-clones",
+          "title": "Fashion's AI era: face swaps and digital clones | live",
+          "description": "(Corrects paragraph 22 to remove reference to models) By Helen Reid"
+        }
+      ]
+    },
+    {
+      "id": "zalando-2026-07-20",
+      "date": "2026-07-20",
+      "headcount": 200,
+      "country": "Germany",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:104f9c43e8a00e624894",
+      "sources": [
+        {
+          "url": "https://www.berliner-zeitung.de/article/zalando-jobs-erfurt-berlin-bukarest-verlagerung-10217488",
+          "title": "Zalando-Umbau: Weitere Stellen in Berlin laut Bericht in Gefahr",
+          "description": "Weiterer Umbau bei Zalando: Neben dem Aus für Erfurt droht laut einem Bericht neuer Stellenabbau in Berlin. Parallel entsteht ein neuer Standort in Rumänien.",
+          "image": "https://berliner-zeitung-msp-prod.imgix.net/2026/07/06/535d91fe-3845-48c4-9d35-92a9e86d60fd.jpg?rect=0,551,5605,3153&w=1200&h=630&fit=crop&auto=format&auto=compress",
+          "siteName": "Berliner Zeitung"
+        }
+      ]
+    }
+  ]
+}

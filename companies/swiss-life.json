@@ -1,0 +1,24 @@
+{
+  "name": "Swiss Life",
+  "industry": "Insurance",
+  "events": [
+    {
+      "id": "swiss-life-2026-09-01",
+      "date": "2026-09-01",
+      "headcount": 600,
+      "percent": 5,
+      "country": "Switzerland",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:3de5fbae25fa273710b8",
+      "sources": [
+        {
+          "url": "https://www.cash.ch/news/top-news/swiss-life-streicht-fast-jeden-20-job-trotz-gewinnanstieg-965087",
+          "title": "Swiss Life streicht fast jeden 20. Job – trotz Gewinnanstieg",
+          "description": "Die Versicherungsgesellschaft Swiss Life greift zum Sparhammer: Sie streicht 600 der knapp 11'000 Stellen. Sie macht dies, obwohl sie mit allen mittelfristigen Finanzzielen auf Kurs ist.",
+          "image": "https://www.cash.ch/fp/1200/675/1052/600/sites/default/files/images/library/swiss_life_5.jpg",
+          "siteName": "cash.ch"
+        }
+      ]
+    }
+  ]
+}

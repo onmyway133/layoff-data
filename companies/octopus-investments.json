@@ -1,0 +1,24 @@
+{
+  "name": "Octopus Investments",
+  "industry": "Asset management",
+  "events": [
+    {
+      "id": "octopus-investments-2026-03-25",
+      "date": "2026-03-25",
+      "headcount": 130,
+      "percent": 21,
+      "country": "United Kingdom",
+      "reason": "other",
+      "externalId": "ailayoffs:2a972203cb52f77d2bd8",
+      "sources": [
+        {
+          "url": "https://www.digit.fyi/ai-drive-sparks-redundancies-at-octopus-investments/",
+          "title": "AI Drive Sparks Redundancies at Octopus Investments",
+          "description": "Octopus Investments expected to cut a fifth of its workforce in order to keep up with rapid AI development.",
+          "image": "https://www.digit.fyi/wp-content/uploads/2026/03/Untitled-design-52.jpg",
+          "siteName": "DIGIT"
+        }
+      ]
+    }
+  ]
+}

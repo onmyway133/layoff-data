@@ -1,0 +1,24 @@
+{
+  "name": "Telefónica",
+  "industry": "Telecommunications",
+  "events": [
+    {
+      "id": "telef-nica-2025-11-17",
+      "date": "2025-11-17",
+      "headcount": 5500,
+      "percent": 32,
+      "country": "Spain",
+      "reason": "other",
+      "externalId": "ailayoffs:80bbe5108ceff04ca8b8",
+      "sources": [
+        {
+          "url": "https://www.telefonica.com/es/sala-comunicacion/prensa/telefonica-firma-sindicatos-convenios-colectivos-hasta-2030-planes-salidas-siete-empresas-grupo-espana/",
+          "title": "Telefónica firma con los sindicatos los convenios colectivos hasta 2030 y planes de salidas en siete empresas del grupo en España",
+          "description": "La provisión estimada es de 2.500 millones de euros (antes de impuestos) y ahorros anuales medios de 560 millones de euros a partir de 2028.",
+          "image": "https://www.telefonica.com/es/wp-content/uploads/sites/4/2021/11/logo-telefonica.jpg",
+          "siteName": "Telefónica"
+        }
+      ]
+    }
+  ]
+}

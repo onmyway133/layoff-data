@@ -1,0 +1,22 @@
+{
+  "name": "SEEK",
+  "industry": "Online job listings",
+  "events": [
+    {
+      "id": "seek-2026-11-23",
+      "date": "2026-11-23",
+      "headcount": 140,
+      "country": "Australia",
+      "reason": "other",
+      "externalId": "ailayoffs:3a177131caa8df84e6a0",
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496#live-blog-post-366010",
+          "title": "ASX shrugs off weak GDP figures as oil bubbles up — as it happened",
+          "description": "The ASX enjoyed a solid gain despite GDP slowing across the September quarter. Follow the day's events and insights from our business reporters on the ABC News markets blog.",
+          "image": "https://live-production.wcms.abc-cdn.net.au/c02e24810e9fb5291f2eeda6e5044544?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic"
+        }
+      ]
+    }
+  ]
+}

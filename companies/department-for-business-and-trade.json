@@ -1,0 +1,24 @@
+{
+  "name": "Department for Business and Trade",
+  "industry": "Government (central civil service)",
+  "events": [
+    {
+      "id": "department-for-business-and-trade-2025-09-12",
+      "date": "2025-09-12",
+      "headcount": 1500,
+      "percent": 19,
+      "country": "United Kingdom",
+      "reason": "other",
+      "externalId": "ailayoffs:1c92fda9dea29f259509",
+      "sources": [
+        {
+          "url": "https://www.civilserviceworld.com/professions/article/dbt-job-cuts-1500-office-closures-bristol-leeds-glasgow-pcs-union",
+          "title": "DBT’s plans for 1,500 job cuts and office closures dubbed ‘irrational’",
+          "description": "PCS union says department’s Bristol base is set to shut, with five other outposts also at risk",
+          "image": "https://www.civilserviceworld.com/siteimg/share/ugc-1/fullnews/news/30927/34178_original.jpg",
+          "siteName": "Civil Service World"
+        }
+      ]
+    }
+  ]
+}
