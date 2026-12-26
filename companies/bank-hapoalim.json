@@ -1,0 +1,23 @@
+{
+  "name": "Bank Hapoalim",
+  "industry": "Banking",
+  "events": [
+    {
+      "id": "bank-hapoalim-2026-12-25",
+      "date": "2026-12-25",
+      "headcount": 600,
+      "country": "Israel",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:8c15a3f61b6ba592af0b",
+      "sources": [
+        {
+          "url": "https://www.i24news.tv/he/news/economic/bank-hapoalim-efficiency-plan-1450-employees",
+          "title": "תוכנית ההתייעלות של בנק הפועלים מתרחבת: 1450 עובדים יפרשו מרצון עד סוף 2028; הוועד מאיים בשביתה - i24NEWS",
+          "description": "הבנק הודיע כי היקף תוכנית ההתייעלות הנוכחית תתרחב ל-850 עובדים • תוכנית נוספת תחל בשנה הבאה ותכלול 600 עובדים • סך החיסכון בשתי התוכניות: 700 מיליון שקל - בין…",
+          "image": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2025/08/13/e25191c0-bacb-11f1-815f-8b53a6fa9c9b__h449_w799.jpg",
+          "siteName": "i24NEWS"
+        }
+      ]
+    }
+  ]
+}

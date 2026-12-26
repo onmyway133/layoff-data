@@ -1,0 +1,23 @@
+{
+  "name": "UK Civil Service",
+  "industry": "Government (central civil service)",
+  "events": [
+    {
+      "id": "uk-civil-service-2025-03-26",
+      "date": "2025-03-26",
+      "headcount": 8500,
+      "country": "United Kingdom",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:52fc3a9e6dee2f4e4036",
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/speeches/spring-statement-2025-speech",
+          "title": "Spring Statement 2025 speech",
+          "description": "Spring Statement 2025 speech as delivered by Chancellor Rachel Reeves.",
+          "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+          "siteName": "GOV.UK"
+        }
+      ]
+    }
+  ]
+}
