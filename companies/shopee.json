@@ -1,0 +1,28 @@
+{
+  "name": "Shopee",
+  "industry": "E-commerce",
+  "events": [
+    {
+      "id": "shopee-2026-06-08",
+      "date": "2026-06-08",
+      "country": "Singapore",
+      "reason": "restructuring",
+      "externalId": "curated:bc0766c04e020d6b2903",
+      "sources": [
+        {
+          "url": "https://mothership.sg/2026/06/shopee-developer-job-cuts/",
+          "title": "Shopee cuts hundreds of developer jobs worldwide, some employees in S'pore affected",
+          "description": "About 8% of developer jobs are affected worldwide, according to Bloomberg.",
+          "image": "https://static.mothership.sg/1/2026/06/shopee-job-cuts.png"
+        },
+        {
+          "url": "https://vulcanpost.com/911697/shopee-layoffs-singapore-2026/",
+          "title": "Shopee lays off staff globally, S’pore cuts reportedly hit product & engineering teams",
+          "description": "The layoffs reportedly affect around 8% of Shopee's developer workforce worldwide.",
+          "image": "https://vulcanpost.com/wp-content/uploads/2026/06/shopee-office-sign.jpeg",
+          "siteName": "Vulcan Post"
+        }
+      ]
+    }
+  ]
+}

@@ -46,6 +46,18 @@
       ]
     },
     {
+      "id": "oracle-2026-03-31",
+      "date": "2026-03-31",
+      "country": "India",
+      "reason": "restructuring",
+      "externalId": "curated:06e850579dcf5143f5d8",
+      "sources": [
+        {
+          "url": "https://www.business-standard.com/industry/news/global-tech-layoffs-oracle-tcs-amazon-microsoft-intel-meta-it-job-cut-126040100376_1.html"
+        }
+      ]
+    },
+    {
       "id": "oracle-2025-09-04",
       "date": "2025-09-04",
       "headcount": 101,

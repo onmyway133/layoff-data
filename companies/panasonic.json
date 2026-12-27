@@ -1,0 +1,30 @@
+{
+  "name": "Panasonic",
+  "industry": "Consumer electronics",
+  "events": [
+    {
+      "id": "panasonic-2026-07-27",
+      "date": "2026-07-27",
+      "headcount": 541,
+      "country": "Malaysia",
+      "reason": "restructuring",
+      "externalId": "curated:65a81c3580f23f59f696",
+      "sources": [
+        {
+          "url": "https://www.malaymail.com/news/malaysia/2026/08/10/hr-ministry-541-panasonic-workers-facing-retrenchment-to-get-govt-help-finding-new-jobs/230864",
+          "title": "HR Ministry: 541 Panasonic workers facing retrenchment to get govt help finding new jobs",
+          "description": "PUTRAJAYA, Aug 10 — The Ministry of Human Resources (Kesuma) is deploying early interventions to ensure that 541 employees of Panasonic AVC Networks Kuala Lumpur Malaysia...",
+          "image": "https://www.malaymail.com/malaymail/uploads/images/2026/08/10/356422.jpg",
+          "siteName": "Malay Mail"
+        },
+        {
+          "url": "https://www.humanresourcesonline.net/kesuma-steps-in-to-support-541-workers-affected-by-panasonic-avc-networks-closure",
+          "title": "KESUMA steps in to support 541 workers affected by Panasonic AVC Networks closure",
+          "description": "Panasonic has committed to pay the affected employees their respective entitlements, including salaries, notice pay, annual leave payments, and termination benefits. The total payout is estimated at RM64.38mn.",
+          "image": "https://humanresourcesonline-assets.b-cdn.net/article_images/kesuma-steps-in-to-support-541-workers-affected-by-panasonic-avc-networks-closure/1786520746_sarah_aug_2026_panasonic_tv.jpg",
+          "siteName": "Human Resources Online"
+        }
+      ]
+    }
+  ]
+}

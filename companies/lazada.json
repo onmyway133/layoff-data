@@ -1,0 +1,30 @@
+{
+  "name": "Lazada",
+  "industry": "E-commerce",
+  "events": [
+    {
+      "id": "lazada-2026-06-23",
+      "date": "2026-06-23",
+      "percent": 5,
+      "country": "Singapore",
+      "reason": "restructuring",
+      "externalId": "curated:e021cf7e9254342e7ae4",
+      "sources": [
+        {
+          "url": "https://vulcanpost.com/911933/lazada-southeast-asia-singapore-layoffs-2026/",
+          "title": "Lazada cuts 5% of jobs across Southeast Asia markets, including S'pore roles",
+          "description": "Lazada said on Jun 23 that it has laid off about 5% of its workforce across Southeast Asia, including roles in Singapore.",
+          "image": "https://vulcanpost.com/wp-content/uploads/2026/06/lazada-cover-image.jpg",
+          "siteName": "Vulcan Post"
+        },
+        {
+          "url": "https://www.asiaone.com/singapore/lazada-singapore-job-cuts",
+          "title": "Lazada retrenches 5% of staff in the region, including roles in Singapore",
+          "description": "Lazada has retrenched 5 per cent of its Southeast Asian workforce, including an undisclosed number of employees in Singapore.On Tuesday (June 23), a Lazada spokesperson told AsiaOne that the e-commerce platform is \"reviewing selected roles across Southeast Asia\". The company did not disclose which roles were affected in the exercise, but said the review is in line with its \"continued...",
+          "image": "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Jun2026/20260623_Lazada%20HQ_Fitri_3.jpg?itok=zq-nO2W3",
+          "siteName": "AsiaOne"
+        }
+      ]
+    }
+  ]
+}
