@@ -1,0 +1,22 @@
+{
+  "name": "PowerSchool",
+  "industry": "Education software",
+  "events": [
+    {
+      "id": "powerschool-2026-12-08",
+      "date": "2026-12-08",
+      "country": "United States",
+      "reason": "restructuring",
+      "externalId": "curated:837872e39e8044f4eb06",
+      "sources": [
+        {
+          "url": "https://marketbrief.edweek.org/strategy-operations/powerschools-latest-restructuring-brings-more-layoffs-under-bain-capital/2026/12",
+          "title": "PowerSchool’s Latest Restructuring Brings More Layoffs Under Bain Capital",
+          "description": "A shifting K-12 market and disappointing business results are driving a broader overhaul of the education software giant.",
+          "image": "https://epe.brightspotcdn.com/dims4/default/a729937/2147483647/strip/true/crop/900x504+0+0/resize/900x504!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F4e%2F69%2F6c79cb437f9092d0e6dbf50c0bfd%2Fmb-k-12-ed-tech-layoffs.jpg",
+          "siteName": "Marketbrief"
+        }
+      ]
+    }
+  ]
+}
