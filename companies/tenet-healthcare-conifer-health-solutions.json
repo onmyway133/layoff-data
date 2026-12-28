@@ -1,0 +1,23 @@
+{
+  "name": "Tenet Healthcare (Conifer Health Solutions)",
+  "industry": "Healthcare revenue cycle management",
+  "events": [
+    {
+      "id": "tenet-healthcare-conifer-health-solutions-2026-09-02",
+      "date": "2026-09-02",
+      "headcount": 1037,
+      "country": "United States",
+      "reason": "other",
+      "externalId": "ailayoffs:418dae5820a25a448d44",
+      "sources": [
+        {
+          "url": "https://www.accountsrecovery.net/2026/09/11/conifer-to-lay-off-1037-workers-as-commonspirit-contract-ends/",
+          "title": "Conifer to Lay Off 1,037 Workers as CommonSpirit Contract Ends",
+          "description": "Conifer Health Solutions, the revenue cycle management subsidiary of Tenet Healthcare, plans to permanently lay off 1,037 employees following the",
+          "image": "https://i0.wp.com/www.accountsrecovery.net/wp-content/uploads/2020/04/Empty-Office-Layoffs.png?fit=560%2C315&ssl=1&quality=75",
+          "siteName": "AccountsRecovery.net"
+        }
+      ]
+    }
+  ]
+}
