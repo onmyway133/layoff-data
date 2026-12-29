@@ -1,0 +1,24 @@
+{
+  "name": "Basis Technologies",
+  "industry": "Advertising technology",
+  "events": [
+    {
+      "id": "basis-technologies-2026-10-20",
+      "date": "2026-10-20",
+      "headcount": 79,
+      "percent": 10,
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:067bed8d690f0907a467",
+      "sources": [
+        {
+          "url": "https://digiday.com/media-buying/ad-tech-briefing-stagwells-freestar-deal-brings-buying-and-selling-under-one-roof/",
+          "title": "Ad Tech Briefing: Stagwell’s Freestar deal brings buying and selling under one roof",
+          "description": "The acquisition expands Stagwell's publisher monetization business, making fees, incentives and inventory selection a test of transparency.",
+          "image": "https://digiday.com/wp-content/uploads/sites/3/2018/12/consolidation.jpg",
+          "siteName": "Digiday"
+        }
+      ]
+    }
+  ]
+}
