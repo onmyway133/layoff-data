@@ -1,0 +1,23 @@
+{
+  "name": "CorroHealth",
+  "industry": "Healthcare analytics and medical coding",
+  "events": [
+    {
+      "id": "corrohealth-2026-07-03",
+      "date": "2026-07-03",
+      "headcount": 850,
+      "country": "India",
+      "reason": "other",
+      "externalId": "ailayoffs:31db39b9d3a218fa8872",
+      "sources": [
+        {
+          "url": "https://thefederal.com/category/states/south/kerala/kerala-govt-intervenes-1100-job-losses-corrohealth-talrop-250099",
+          "title": "Mass AI downsizings in Kerala spark legal row over new labour codes; state govt intervenes",
+          "description": "With CorroHealth citing new Central codes to avoid government notices, Kerala government steps in forcefully to enforce existing state protections, shield tech professionals",
+          "image": "https://thefederal.com/h-upload/2026/07/13/624629-cms-who-stoile-the-jobs-1.jpg",
+          "siteName": "The Federal"
+        }
+      ]
+    }
+  ]
+}
