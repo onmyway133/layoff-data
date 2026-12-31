@@ -1,0 +1,21 @@
+{
+  "name": "KULR Technology Group",
+  "industry": "Battery and energy systems",
+  "events": [
+    {
+      "id": "kulr-technology-group-2026-11-10",
+      "date": "2026-11-10",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:a1664e1bf93f93b884ec",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kulr-technology-group-inc-kulr-070442354.html"
+        },
+        {
+          "url": "https://business-news-today.com/kulr-technology-reports-7-4m-revenue-but-4-gross-margin-raises-profitability-questions/"
+        }
+      ]
+    }
+  ]
+}
