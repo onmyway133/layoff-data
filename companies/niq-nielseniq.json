@@ -1,0 +1,18 @@
+{
+  "name": "NIQ (NielsenIQ)",
+  "industry": "Consumer data and market research",
+  "events": [
+    {
+      "id": "niq-nielseniq-2026-02-27",
+      "date": "2026-02-27",
+      "country": "United States",
+      "reason": "ai_automation",
+      "externalId": "ailayoffs:283589f1163dabef11ad",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/news/niq-global-intelligence-plc-niq-210428317.html"
+        }
+      ]
+    }
+  ]
+}
